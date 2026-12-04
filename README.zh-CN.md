@@ -4,14 +4,74 @@
 
 [走进展厅](https://yuchi-wang02.github.io/ink-and-motion/) · [用自己的图试一次](#用自己的图试一次) · [English](README.md)
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/">
+## 日常的形状
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/opening-mobile.webp">
-  <img src="docs/media/readme/opening.webp" alt="近处是剪短的黑发，隔着珊瑚红墙，镜子的下沿刚刚露出一双眼睛。另一幅小画里，一只米白的小狗蜷在赭色楼梯投下的靛蓝阴影中。">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-room-mobile.webp">
+  <img src="docs/media/readme/open-air-room.webp" alt="镜沿上露出眼睛，楼梯的影子里蜷着一只小狗。夜车的一排窗还亮着，另一端有一只握着吊环的手。">
 </picture>
 </a>
 
-[《镜沿》](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror)与[《阶下》](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps)
+《镜沿》《阶下》《夜车》。画《镜沿》第一稿时，附上的参考就是这幅《夜车》。[看当时的原稿](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror)
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-afternoon-mobile.webp">
+  <img src="docs/media/readme/open-air-afternoon.webp" alt="水边的一点黑发和一双珊瑚色拖鞋。绿场上落着一颗黄球，高椅上披着外套。下方三片天空里，雨燕、翅尖和低月依次出现。">
+</picture>
+</a>
+
+《泳池四点》《夜场》《屋檐上》。[播放六秒的三格天空](https://yuchi-wang02.github.io/ink-and-motion/works/eaves.html)
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-market-mobile.webp">
+  <img src="docs/media/readme/open-air-market.webp" alt="银鱼盛在蓝盆里，一条托在手心。柿子停在桌沿。河堤上的人影很远，伏向一边的草叶近在眼前。">
+</picture>
+</a>
+
+《鱼市的蓝》《桌沿的柿子》《河堤有风》
+
+## 潮汐湖
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-gestures-mobile.webp">
+  <img src="docs/media/readme/tidal-gestures.webp" alt="两只手将车推入或拉离车桩。红衣骑手从大片淡紫树影旁经过。暮色里的湖岸只露出半个车座。">
+</picture>
+</a>
+
+《借与还的手势》《树影过隙》《湖畔暮色》。并排看两只前轮，青色车轮与空桩之间露着一线白。
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-impressions-mobile.webp">
+  <img src="docs/media/readme/tidal-impressions.webp" alt="朱红的轮缘挨着淡紫水面，旁边三次套印从赭色、错开的灰青，到两道轮缘落在一起。">
+</picture>
+</a>
+
+《车轮落进湖面》《两色轮印》。[把两层油墨拉到同一处](https://yuchi-wang02.github.io/ink-and-motion/plates.html#two-ink-wheel)
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-paper-mobile.webp">
+  <img src="docs/media/readme/tidal-paper.webp" alt="六张纸上小画，一条折起来的街，三层花枝印迹，一把分规，铃声折成的纸鸟，墨蓝里镂空的车，以及一排空桩。">
+</picture>
+</a>
+
+轻轻翻开街景，时间往前走一小时。看过墨蓝里镂空的自行车，再回头看湖岸，就会发现那一长排车桩都空着。[翻过一小时](https://yuchi-wang02.github.io/ink-and-motion/plates.html#paper-hour)
+
+## 留下的白 · 余颤
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#white">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/white-tremor-mobile.webp">
+  <img src="docs/media/readme/white-tremor.webp" alt="木夹投在蓝墙上，邮票留下细小齿痕。一把微斜的钥匙之后，同一根弦先向上、再向下，最后回到一条直线。">
+</picture>
+</a>
+
+《[留下的白](https://yuchi-wang02.github.io/ink-and-motion/#white)》《[余颤](https://yuchi-wang02.github.io/ink-and-motion/#tremor)》
 
 ## 把视点拉远
 

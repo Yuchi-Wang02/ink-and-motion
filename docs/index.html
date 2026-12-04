@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbfaf5">
   <title>Selected works · Ink &amp; Motion</title>
-  <meta name="description" content="Illustrated studies, short films and the art-direction decisions behind them. A glance in a mirror meets a hand on a night bus.">
+  <meta name="description" content="A scrolling collection of illustrated works. Nine everyday moments lead to Washington’s Tidal Basin, then a clothes peg, a postage stamp and the last vibration of a string.">
   <link rel="canonical" href="https://yuchi-wang02.github.io/ink-and-motion/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yuchi-wang02.github.io/ink-and-motion/">
   <meta property="og:title" content="Selected works · Ink &amp; Motion">
-  <meta property="og:description" content="Illustrated studies, short films and the art-direction decisions behind them. A glance in a mirror meets a hand on a night bus.">
+  <meta property="og:description" content="A scrolling collection of illustrated works. Nine everyday moments lead to Washington’s Tidal Basin, then a clothes peg, a postage stamp and the last vibration of a string.">
   <meta property="og:image" content="https://yuchi-wang02.github.io/ink-and-motion/media/catalogue/mirror-preview.jpg">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
@@ -32,44 +32,105 @@
       if (anchors.includes(legacy)) location.replace(page + location.search + location.hash);
     }
   </script>
-  <script src="gallery.js" defer></script>
+  <link rel="stylesheet" href="scroll-gallery.css">
+  <script src="scroll-gallery.js" defer></script>
 </head>
-<body>
-<a class="skip" href="#content">Skip to works</a>
+<body class="scroll-edition">
+<a class="skip" href="#collections">Skip to the collection</a>
 <header class="mast">
-  <a class="wordmark" href="index.html">Ink &amp; Motion</a>
-  <nav aria-label="Gallery"><a href="index.html#collections">Works</a><a href="notebook.html">Notebook</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion#try-the-skill">Use the skill</a></nav>
+  <a class="wordmark" href="./">Ink &amp; Motion</a>
+  <nav aria-label="Project"><a href="notebook.html">Notebook</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion#try-the-skill">Use the skill</a></nav>
 </header>
-<main id="content">
-  <section class="opening" aria-label="Two selected works">
-    <figure>
-      <a class="pic" href="works/mirror.html" aria-label="View The mirror’s edge"><img src="media/open-air/glance.webp" width="1568" height="672" alt="Black hair against coral. A small face rises into the lower edge of a green mirror."></a>
-      <figcaption><h1><a class="title-link" href="works/mirror.html">The mirror’s edge</a></h1><a class="text-link" href="notebook.html#mirror">See the revisions</a></figcaption>
-    </figure>
-    <figure class="night">
-      <a class="pic" href="works/night.html" aria-label="See the complete Night bus"><img src="media/open-air/night-hand.webp" width="329" height="703" alt="One pale hand holds a bus strap against a nearly black window."></a>
-      <figcaption><h2><a class="title-link" href="works/night.html">Night bus</a></h2><p class="detail">Detail</p></figcaption>
-    </figure>
+<main id="collections">
+  <h1 class="sr">Selected works</h1>
+  <nav class="series-index" aria-label="Jump to a series">
+    <a href="#open-air">Open-air studies</a><a href="#tidal-basin">At the Tidal Basin</a><a href="#white">What the white holds</a><a href="#tremor">After the tremor</a>
+  </nav>
+  <section class="series everyday" id="open-air" aria-labelledby="day-title">
+<header class="series-heading"><h2 id="day-title">Open-air studies</h2><span lang="zh-Hans">日常的形状</span></header>
+<div class="spread-row mirror-bus">
+  <figure class="print"><img src="media/open-air/glance.webp" width="1568" height="672" alt="Black hair against coral. A small face rises into the lower edge of a green mirror." fetchpriority="high" decoding="async"><figcaption><a href="works/mirror.html">The mirror’s edge</a> <span lang="zh-Hans">镜沿</span></figcaption></figure>
+  <figure class="print"><img src="media/open-air/night.webp" width="1310" height="707" alt="A strip of lit bus windows low in a dark field. In the facing panel, one pale hand holds a strap." loading="eager" decoding="auto"><figcaption><a href="works/night.html">Night bus</a> <span lang="zh-Hans">夜车</span></figcaption></figure>
+</div>
+<div class="spread-row pool-court">
+  <figure class="print"><img src="media/open-air/pool.webp" width="1376" height="768" alt="A swimmer’s dark head touches the edge of turquoise water; across the gap, two coral sandals point apart." loading="lazy" decoding="async"><figcaption><a href="works/pool.html">Four at the pool</a> <span lang="zh-Hans">泳池四点</span></figcaption></figure>
+  <figure class="print"><img src="media/open-air/steps.webp" width="1376" height="768" alt="Three ochre steps cast a long indigo shadow. A small cream dog sleeps inside it." loading="lazy" decoding="async"><figcaption><a href="works/steps.html">Under the steps</a> <span lang="zh-Hans">阶下</span></figcaption></figure>
+  <figure class="print"><img src="media/open-air/court.webp" width="1292" height="688" alt="A yellow ball beside the white court line, beside a blue jacket on an empty umpire’s chair." loading="lazy" decoding="async"><figcaption><a href="works/court.html">The night court</a> <span lang="zh-Hans">夜场</span></figcaption></figure>
+</div>
+<div class="spread-row at-the-market">
+  <figure class="print"><img src="media/open-air/fish.webp" width="1550" height="905" alt="A basin of silver fish opposite the small drawing of one fish in a hand." loading="lazy" decoding="async"><figcaption><a href="works/fish.html">Blue at the fish market</a> <span lang="zh-Hans">鱼市的蓝</span></figcaption></figure>
+  <figure class="print"><img src="media/open-air/fruit.webp" width="1318" height="709" alt="An orange persimmon at a table edge across from fruit on a cropped blue saucer." loading="lazy" decoding="async"><figcaption><a href="works/fruit.html">Persimmons at the edge</a> <span lang="zh-Hans">桌沿的柿子</span></figcaption></figure>
+</div>
+<div class="spread-row skyline">
+  <figure class="print"><img src="media/open-air/grass.webp" width="1792" height="592" alt="A red figure at the top of a green bank, beside a close view of bent grass blades." loading="lazy" decoding="async"><figcaption><a href="works/grass.html">Wind on the bank</a> <span lang="zh-Hans">河堤有风</span></figcaption></figure>
+</div>
+<div class="spread-row eaves-and-film">
+  <figure class="print"><img src="media/open-air/swift.webp" width="1720" height="530" alt="Three skies. A swift clears a red roof, a wingtip crosses a strip of pink, and a low moon hangs above distant hills." loading="lazy" decoding="async"><figcaption><a href="works/eaves.html">Above the eaves</a> <span lang="zh-Hans">屋檐上</span></figcaption></figure>
+  <figure class="film-leaf">
+  <video controls muted playsinline preload="none" width="656" height="460" poster="media/open-air/eaves-first.webp" aria-label="A six-second silent film of a swift, a passing wingtip and a low moon">
+    <source src="media/open-air/swift.mp4" type="video/mp4">
+    <a href="media/open-air/swift.mp4">Watch the six-second film</a>
+  </video>
+  <figcaption>Silent film <span>6 s</span></figcaption>
+</figure>
+</div>
+<p class="series-note"><a href="notebook.html#mirror">Open-air drawing notes <span aria-hidden="true">↗</span></a></p>
   </section>
-  <section class="film-strip" aria-labelledby="eaves-title">
-    <a class="pic" href="works/eaves.html" aria-label="View all three skies"><img src="media/open-air/swift.webp" width="1720" height="530" alt="Three skies. A swift clears a red roof, a wingtip crosses a strip of pink, and a low moon hangs above distant hills." loading="lazy"></a>
-    <header><h2 id="eaves-title"><a class="title-link" href="works/eaves.html">Above the eaves</a></h2><a class="text-link" data-film href="media/open-air/swift.mp4">Play 6 s</a></header>
+<section class="series tidal" id="tidal-basin" aria-labelledby="tidal-title">
+<header class="series-heading"><h2 id="tidal-title">At the Tidal Basin</h2><span lang="zh-Hans">潮汐湖</span></header>
+<div class="spread-row hands-shadow">
+  <figure class="print"><img src="media/plates/hands.webp" width="1376" height="768" alt="A rust bicycle meets its lock on the left. On the right a strip of bare paper separates the blue bicycle from its dock." loading="lazy" decoding="async"><figcaption><a href="plates.html#dock-gestures">Two gestures</a> <span lang="zh-Hans">借与还的手势</span></figcaption></figure>
+  <figure class="print"><img src="media/plates/shadow.webp" width="1376" height="768" alt="A little red rider appears beside the branching lilac shadow. Four dark docks stand across the paper." loading="lazy" decoding="async"><figcaption><a href="plates.html#shadow-passage">Through the shade</a> <span lang="zh-Hans">树影过隙</span></figcaption></figure>
+</div>
+<div class="spread-row lake-inks">
+  <figure class="print"><img src="media/plates/water.webp" width="1376" height="768" alt="A vermilion rim meets concentric ripples in lavender water, with a tiny dome on the far bank." loading="lazy" decoding="async"><figcaption><a href="plates.html#opening">Wheel into water</a> <span lang="zh-Hans">车轮落进湖面</span></figcaption></figure>
+  <figure class="print"><img src="media/plates/dusk.webp" width="1376" height="768" alt="A bicycle saddle breaks the lower-right corner of a blue lake. A pale strip of shore separates it from indigo sky." loading="lazy" decoding="async"><figcaption><a href="plates.html#twilight">Saddle at dusk</a> <span lang="zh-Hans">湖畔暮色</span></figcaption></figure>
+  <figure class="print"><img src="media/plates/register.webp" width="1440" height="611" alt="Three impressions of one wheel on cream paper: rust, an offset teal rim, then the dark registered wheel." loading="lazy" decoding="async"><figcaption><a href="plates.html#two-ink-wheel">Two inks, one wheel</a> <span lang="zh-Hans">两色轮印</span></figcaption></figure>
+</div>
+<div class="spread-row hour-leaf">
+  <figure class="print"><img src="media/plates/fold.webp" width="1376" height="768" alt="A paper theatre holds the same two stations at different hours, with a pull-tab on the right." loading="lazy" decoding="async"><figcaption><a href="plates.html#paper-hour">Turn one hour</a> <span lang="zh-Hans">翻过一小时</span></figcaption></figure>
+  <div class="tide-reading">
+  <table>
+    <caption>Jefferson Drive <span>March 29, 2025</span></caption>
+    <thead><tr><th scope="col">Net trips</th><th scope="col">3–4 pm</th><th scope="col">4–5 pm</th></tr></thead>
+    <tbody><tr><th scope="row">14th Street</th><td>+17</td><td>+26</td></tr><tr><th scope="row">12th Street</th><td>+1</td><td>−12</td></tr></tbody>
+  </table>
+  <p>Returns minus departures at each station.</p>
+</div>
+</div>
+<div class="spread-row spring-tools">
+  <figure class="print"><img src="media/plates/weekends.webp" width="1376" height="768" alt="Three sprigs of different colors show through the tracing paper." loading="lazy" decoding="async"><figcaption>Three weekends <span lang="zh-Hans">比较的底稿</span></figcaption></figure>
+  <figure class="print"><img src="media/plates/dividers.webp" width="1376" height="768" alt="The points of brass dividers stand over the two ends of a printed street." loading="lazy" decoding="async"><figcaption>Between two stations <span lang="zh-Hans">分规之间</span></figcaption></figure>
+  <figure class="print"><img src="media/plates/bell.webp" width="1376" height="768" alt="Little paper birds open along the diagonal leading away from a green bicycle bell." loading="lazy" decoding="async"><figcaption>The sound of a bell <span lang="zh-Hans">铃声的形状</span></figcaption></figure>
+</div>
+<div class="spread-row material-studies">
+  <figure class="print"><img src="media/plates/weave.webp" width="1376" height="768" alt="A dark cyclist rides along a pale diagonal woven through a deep blue textile." loading="lazy" decoding="async"><figcaption><a href="plates.html#crossing">Woven crossing</a> <span lang="zh-Hans">挂毯上的骑行者</span></figcaption></figure>
+  <figure class="print"><img src="media/plates/cut.webp" width="1376" height="768" alt="A vermilion cyclist follows the yellow curve around a flat blue field." loading="lazy" decoding="async"><figcaption><a href="plates.html#crossing">The cut-paper bend</a> <span lang="zh-Hans">彩纸的弯道</span></figcaption></figure>
+  <figure class="print"><img src="media/plates/line.webp" width="1376" height="768" alt="A slender pen line crosses an almost-white page from the distant memorial to the bicycle." loading="lazy" decoding="async"><figcaption><a href="plates.html#crossing">One fine line</a> <span lang="zh-Hans">一根细线</span></figcaption></figure>
+</div>
+<div class="spread-row empty-docks">
+  <figure class="print"><img src="media/plates/cutout.webp" width="1377" height="768" alt="The bare paper forms the wheels and frame of a bicycle inside a dark ink field, above tiny docks and a red person." loading="lazy" decoding="async"><figcaption><a href="plates.html#last-print">The missing bicycle</a> <span lang="zh-Hans">空位 · 镂空</span></figcaption></figure>
+  <figure class="print"><img src="media/plates/docks.webp" width="1376" height="768" alt="A row of empty docking posts recedes along the edge of the lake. A pointing hand enters at the left." loading="lazy" decoding="async"><figcaption>Along the docks <span lang="zh-Hans">空位 · 湖岸</span></figcaption></figure>
+</div>
+<p class="series-note"><a href="notebook.html#tidal">Tidal Basin drawing notes <span aria-hidden="true">↗</span></a></p>
   </section>
-  <section class="shelf" id="collections" aria-labelledby="works-title">
-    <h2 id="works-title">Works</h2>
-    <ol>
-    <li><a href="works/open-air.html"><span class="set-name">Open-air studies</span><span lang="zh-Hans" class="cn">日常的形状</span></a></li>
-    <li><a href="works/white.html"><span class="set-name">What the white holds</span><span lang="zh-Hans" class="cn">留下的白</span></a></li>
-    <li><a href="works/tremor.html"><span class="set-name">After the tremor</span><span lang="zh-Hans" class="cn">余颤</span></a></li>
-    <li><a href="works/tidal.html"><span class="set-name">At the Tidal Basin</span><span lang="zh-Hans" class="cn">潮汐湖</span></a></li>
-    </ol>
+<section class="series intervals" id="white" aria-labelledby="white-title">
+<header class="series-heading"><h2 id="white-title">What the white holds</h2><span lang="zh-Hans">留下的白</span></header>
+<div class="spread-row peg-leaf">
+  <figure class="print"><img src="media/intervals/peg.webp" width="263" height="273" alt="A wooden peg grips a clothesline against a patch of blue wall." loading="lazy" decoding="async"><figcaption>On the line <span lang="zh-Hans">木夹</span></figcaption></figure>
+  <figure class="print"><img src="media/intervals/stamp.webp" width="189" height="319" alt="A row of pale scallops is all that remains of a postage stamp." loading="lazy" decoding="async"><figcaption>Where the stamp was <span lang="zh-Hans">齿痕</span></figcaption></figure>
+</div>
+<p class="series-note"><a href="works/white.html">Turn the two leaves <span aria-hidden="true">↗</span></a></p>
+  </section>
+<section class="series intervals" id="tremor" aria-labelledby="tremor-title">
+<header class="series-heading"><h2 id="tremor-title">After the tremor</h2><span lang="zh-Hans">余颤</span></header>
+<div class="spread-row last-leaf">
+  <figure class="print"><img src="media/intervals/key.webp" width="298" height="381" alt="A brass key hangs at a slant on a grey-blue door." loading="lazy" decoding="async"><figcaption>At the door <span lang="zh-Hans">门边</span></figcaption></figure>
+  <figure class="print string-leaf"><div class="three-strings"><img src="media/intervals/vib1.webp" width="271" height="165" alt="A plucked string bows above its two fixed ends." loading="lazy" decoding="async"><img src="media/intervals/vib2.webp" width="271" height="164" alt="The same string dips below the resting line." loading="lazy" decoding="async"><img src="media/intervals/vib3.webp" width="270" height="165" alt="The string comes to rest." loading="lazy" decoding="async"></div><figcaption>Three impressions <span lang="zh-Hans">弦印</span></figcaption></figure>
+</div>
+<p class="series-note"><a href="works/tremor.html">Play the three impressions <span aria-hidden="true">↗</span></a></p>
   </section>
 </main>
-<dialog id="film-view" aria-labelledby="film-title">
-  <header><h2 id="film-title">Above the eaves</h2><button type="button" data-close autofocus>Close</button></header>
-  <video controls preload="none" playsinline aria-label="Six-second silent sequence of a swift, a wingtip and a low moon"></video>
-  <button class="film-end" type="button" data-replay hidden>Replay the film</button>
-</dialog>
 <footer class="colophon">
   <p>Ink &amp; Motion</p>
   <nav aria-label="Project"><a href="https://github.com/Yuchi-Wang02/ink-and-motion">GitHub</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/README.zh-CN.md" lang="zh-Hans">中文</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/ink-and-motion/ASSET-CREDITS.md">Artwork credits</a></nav>

@@ -1,0 +1,58 @@
+.album { max-width: 1150px; }
+.album .album-row {
+  display: grid;
+  gap: clamp(1.5rem, 5vw, 4.25rem);
+  align-items: end;
+  margin-block: clamp(2.5rem, 6.5vw, 6.6rem);
+}
+.left-wide { grid-template-columns: 3fr 2fr; }
+.right-wide { grid-template-columns: 2fr 3fr; }
+.balanced { grid-template-columns: 1fr 1fr; }
+.single-wide { width: 81%; margin-inline: auto; }
+.solo { width: 54%; margin-inline-start: auto; }
+.album-work { min-width: 0; scroll-margin-top: 1.5rem; }
+.album-work h2 { font: 400 clamp(1.55rem, 2.6vw, 2.4rem)/1.08 var(--serif); }
+.album-work figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: .8rem;
+  row-gap: .25rem;
+  margin-top: .65rem;
+}
+.album-work h2 a { text-decoration: none; }
+.album-work h2 a:hover { text-decoration: underline; }
+.album .album-heading {
+  padding-top: clamp(1.5rem, 3vw, 2.75rem);
+  border-top: 1px solid var(--rule);
+  font-size: clamp(2rem, 4vw, 3.75rem);
+}
+.album-heading small { margin-inline-start: .4em; }
+.hours { max-width: 23rem; align-self: center; }
+.hours table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.hours caption { text-align: left; padding-bottom: .75rem; }
+.hours td, .hours th { padding: .45rem 0; text-align: right; }
+.hours th { font-weight: 500; }
+.hours tr { border-bottom: 1px solid var(--rule); }
+.hours th:first-child { text-align: left; }
+.hours p, .hours a, .album-postscript a { font: .9rem/1.55 var(--sans); }
+.hours p { margin: .55rem 0 .35rem; color: var(--quiet); }
+.album-postscript {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1.5rem;
+  padding: 1.15rem 0;
+  border-block: 1px solid var(--rule);
+}
+@media (max-width: 680px) {
+  .album .album-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.1rem;
+    width: 100%;
+    margin-block: 2.1rem;
+  }
+  .album .hours { width: 100%; margin-top: -.8rem; }
+  .solo .album-work { width: 90%; justify-self: end; }
+  .album-work figcaption { column-gap: .55rem; margin-top: .5rem; }
+  .album-work .cn { font-size: .85rem; }
+}

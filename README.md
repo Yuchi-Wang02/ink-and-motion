@@ -4,14 +4,74 @@ An art direction skill for turning visual references into illustrations and smal
 
 [Open the gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Try the skill](#try-the-skill) · [中文](README.zh-CN.md)
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/">
+## Open-air studies
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/opening-mobile.webp">
-  <img src="docs/media/readme/opening.webp" alt="A dark bob fills the foreground. Across a coral wall, a pair of eyes just clears the mirror’s edge. In the smaller drawing, a cream dog sleeps in the indigo shadow beneath three ochre steps.">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-room-mobile.webp">
+  <img src="docs/media/readme/open-air-room.webp" alt="A black bob and two glancing eyes in a green mirror. A cream dog curls in the blue shadow under ochre steps. Beside the lit windows of a night bus, a hand closes around a strap.">
 </picture>
 </a>
 
-*[The mirror’s edge](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror)* and *[Under the steps](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps)*
+*The mirror’s edge · Under the steps · Night bus*. The bus drawing went into the first mirror prompt. [See the working drawings](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror)
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-afternoon-mobile.webp">
+  <img src="docs/media/readme/open-air-afternoon.webp" alt="A swimmer’s head and coral sandals by the blue pool. A yellow ball on a green court, a jacket on the high chair. Three skies hold a swift, a wingtip and a pale moon.">
+</picture>
+</a>
+
+*Four at the pool · The night court · Above the eaves*. [Play the six-second sky study](https://yuchi-wang02.github.io/ink-and-motion/works/eaves.html)
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-market-mobile.webp">
+  <img src="docs/media/readme/open-air-market.webp" alt="Silver sardines fill a blue basin, one rests in a hand. A persimmon tips against a table edge. A distant figure and bent grass share a green bank.">
+</picture>
+</a>
+
+*Blue at the fish market · Persimmons at the edge · Wind on the bank*
+
+## At the Tidal Basin
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-gestures-mobile.webp">
+  <img src="docs/media/readme/tidal-gestures.webp" alt="Two hands guide bicycles at the docks. A tiny red cyclist slips past a broad lilac tree shadow. A cropped saddle interrupts the blue shore at dusk.">
+</picture>
+</a>
+
+*At the docks · Through the shade · Last light*. In the docking pair, look at the sliver of paper between the blue bicycle and the empty post.
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-impressions-mobile.webp">
+  <img src="docs/media/readme/tidal-impressions.webp" alt="A cropped vermilion wheel touches lavender water. Three impressions of the same wheel move from rust ink through offset blue-green to an aligned rim.">
+</picture>
+</a>
+
+*Wheel into water · Into register*. [Pull the two inks together](https://yuchi-wang02.github.io/ink-and-motion/plates.html#two-ink-wheel)
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-paper-mobile.webp">
+  <img src="docs/media/readme/tidal-paper.webp" alt="Six paper studies. A folding street, three spring tracings, a pair of dividers, birds rising from a bell, a bicycle cut from dark ink, and a long row of empty docks.">
+</picture>
+</a>
+
+A street folds forward one hour. A bicycle appears twice more, once as a cutout and once as the long row of docks left empty. [Turn the hour](https://yuchi-wang02.github.io/ink-and-motion/plates.html#paper-hour)
+
+## Two shorter sequences
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#white">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/readme/white-tremor-mobile.webp">
+  <img src="docs/media/readme/white-tremor.webp" alt="An empty peg on a blue wall and the perforated edge left by a stamp. A hanging key is followed by the same string bowed upward, downward and finally straight.">
+</picture>
+</a>
+
+*[What the white holds](https://yuchi-wang02.github.io/ink-and-motion/#white) · [After the tremor](https://yuchi-wang02.github.io/ink-and-motion/#tremor)*
 
 ## A change of scale
 
