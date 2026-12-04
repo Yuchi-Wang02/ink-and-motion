@@ -1,0 +1,77 @@
+.dock-room {
+  display: grid;
+  grid-template-columns: minmax(0, .28fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(22px, 3.6vw, 70px);
+  padding: clamp(62px, 8.5vw, 156px) var(--edge);
+  background: #f2ecde;
+  color: #46323f;
+}
+.dock-margin { padding-bottom: 44px; }
+.dock-margin h2 { font-size: clamp(60px, 7.45vw, 142px); letter-spacing: -.048em; }
+.dock-margin h2 em { display: block; color: #803e32; font-weight: 400; }
+.dock-margin p { margin-top: clamp(18px, 2.5vw, 40px); font: italic clamp(19px, 1.8vw, 32px)/1.12 var(--serif); }
+.dock-proof { position: relative; min-width: 0; }
+.dock-spread { position: relative; display: flex; width: 100%; aspect-ratio: 1376 / 768; background: #f9f3df; }
+.dock-page { display: block; position: relative; overflow: hidden; width: 50%; }
+.dock-zoom {
+  position: absolute;
+  inset: 0;
+  transform-origin: var(--fitting-x) var(--fitting-y);
+  transition: transform 720ms cubic-bezier(.22,.76,.23,1);
+}
+.dock-return { --fitting-x: 40%; --fitting-y: 45%; }
+.dock-take { --fitting-x: 38%; --fitting-y: 49%; }
+.dock-zoom img { position: absolute; top: 0; width: 200%; max-width: none; height: 100%; }
+.dock-return img { left: 0; }
+.dock-take img { right: 0; }
+.dock-proof[data-detail] .dock-zoom {
+  transform: translate(calc(50% - var(--fitting-x)), calc(50% - var(--fitting-y))) scale(2.25);
+}
+.dock-proof[data-detail] .dock-spread::after {
+  content: ''; position: absolute; top: 0; bottom: 0; left: 50%;
+  border-left: 1px solid #69544542; pointer-events: none;
+}
+.dock-colophon { display: flex; align-items: stretch; justify-content: space-between; }
+.dock-colophon button, .dock-colophon a {
+  display: inline-flex; min-height: 44px; align-items: center; gap: 10px;
+  padding: 4px 0; border: 0; background: transparent; color: inherit; font-size: 14px;
+}
+.dock-colophon button[hidden] { display: none; }
+.dock-colophon button::after {
+  content: ''; position: absolute; inset: 0 0 auto; aspect-ratio: 1376 / 768;
+  cursor: zoom-in;
+}
+.dock-proof[data-detail] button::after { cursor: zoom-out; }
+.dock-colophon button:hover .dock-action, .dock-colophon a:hover { text-decoration: underline; text-underline-offset: .22em; }
+.dock-colophon a { margin-left: auto; }
+.dock-glass {
+  display: inline-grid; place-items: center; position: relative; width: 18px; height: 18px;
+  margin: 0 2px 3px 1px; border: 1px solid; border-radius: 50%; color: #803e32;
+  font: 14px/1 Arial, sans-serif;
+}
+.dock-glass::before { content: '+'; }
+.dock-proof[data-detail] .dock-glass::before { content: '−'; }
+.dock-glass::after {
+  content: ''; position: absolute; top: 15px; left: 14px; width: 7px;
+  border-top: 1px solid; transform: rotate(45deg); transform-origin: left;
+}
+@media (max-width: 760px) {
+  .dock-room { display: block; padding: 43px 0 29px; }
+  .dock-margin {
+    display: flex; align-items: end; justify-content: space-between; gap: 12px;
+    padding: 0 var(--edge); margin-bottom: 15px;
+  }
+  .dock-margin h2 { font-size: clamp(42px, 9.5vw, 72px); }
+  .dock-margin h2 em { display: inline; }
+  .dock-margin p { margin: 0; font-size: clamp(16px, 3.6vw, 21px); }
+  .dock-colophon { margin: 1px var(--edge) 0; }
+  .dock-colophon button, .dock-colophon a { font-size: 13px; }
+}
+@media (max-width: 360px) {
+  .dock-margin h2 { font-size: 38px; }
+  .dock-margin p { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dock-zoom { transition: none; }
+}

@@ -39,3 +39,9 @@ A visitor to the Ink & Motion gallery can pull a tab, watch an edge move and dec
 GitHub 首页可以让人一眼核对作品做到了什么。凯莉·安德森把手机与纸相机拍下的同一面墙放在一起；这里可以用同尺寸的两张票面，让读者直接核对 **+5** 怎样变成 **−7**。展示灯光与纸白自行车时，则要保住两者共有的边。裁掉灯源只剩下车轮，读者就很难发现这张画最有意思的关系。
 
 本次查看了创作者的原始画面、书籍实拍、工作室记录、直接访谈与馆藏说明。网页案例依据录制片段和作者文档，纸本案例依据摊页照片。以上对本项目的取舍与测试均是建议，尚无读者实验结果。
+
+## A crease, a hold and the next impression
+
+Yale's interactive edition of Josef Albers's *Interaction of Color* lets a reader lift a flap, move a colored piece against another ground and return it to its place. The foundation describes his exercises as comparisons in which a viewer can isolate one relationship. In our docking diptych, enlarge both fittings together. A zoom on only the blue lock would break the comparison with the rust-colored fitting across the gutter. The two original pages supply everything needed for the close study. [Yale’s interactive edition](https://yupnet.org/interactionofcolor/) · [The Albers Foundation’s account of the exercises](https://www.albersfoundation.org/alberses/teaching/interaction-of-color)
+
+Norman McLaren’s technical notes for *Blinkity Blank* describe clusters of engraved frames separated by intervals of blank film. He selected the intervals as part of the animation. In our printing sequence the visitor can hold the offset impression, examine the split rim, then bring the two colors together on a fixed hub. This is a much slower rhythm. The pause gives the colored edges time to read. [McLaren’s 1955 notes at the National Film Board of Canada](https://www3.nfb.ca/archives_mclaren/notech/NT04EN.pdf) · [Try the two-ink proof](https://yuchi-wang02.github.io/ink-and-motion/plates.html#two-ink-wheel)

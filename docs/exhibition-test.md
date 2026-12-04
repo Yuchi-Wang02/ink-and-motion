@@ -15,3 +15,19 @@ The English and Chinese README candidates were rendered inside GitHub’s articl
 In a local Chromium build, desktop mouse and emulated phone touch both opened the complete wheel. **Next** reached the lifted shore, **Previous** returned, and closing the viewer restored focus to its opener. We followed the room links, opened the lifted shore by its caption, selected **Cut paper** and opened its matching print, moved the evening comparison, then opened the missing bicycle by its caption. Both tested widths fit without horizontal scrolling.
 
 A separate trial gave the previous and revised skills the same curatorial brief and compared the selections they made. [Curating an exhibition](field-test/curating-an-exhibition.md)
+
+## Three works in motion · December 4
+
+The exhibition now takes the visitor from the wheel touching water directly to a two-colour impression, a pair of hands and a branching shadow. The studio keeps the earlier workshops and prompts. The catalogue has a new facing spread on desktop and a stacked version on phones. A 14-second silent film presents the same gestures in sequence. Each shot comes from the running gallery. We held the intermediate impressions a little longer for the edit. [Play the film or open the prints](https://yuchi-wang02.github.io/ink-and-motion/plates.html#motion-film)
+
+| Work | What we operated | What we observed |
+| --- | --- | --- |
+| Two inks, one wheel | Draw a pass across the sheet, reverse the drag, pause, resume and choose a single impression with the keyboard | The hub holds as the offset rims converge. The 2.89-second run holds the double rim for 490 milliseconds. The three resting frames are crops of the Gemini proof. The intervening frames are authored animation. |
+| Two gestures | Open the diptych, press the paper or the caption control, reverse the enlargement and use reduced motion | Both fittings enlarge by the same factor, 2.25. The rust lock stays engaged, the blue lock stays clear. Closing the detail restores the printed gutter and both hands. |
+| Through the shade | Lift the tracing from the right by mouse or touch, hold the curl halfway, reverse, cancel and use the separate keyboard control | The underside shows a pale reverse impression. The rider and docks stay on the street at the two endpoints. Reduced motion switches between complete states. |
+| Turn one hour | Drag partway, return before release, pull decisively in each direction, cancel a touch and tap again | Partway through the pull the pocket still shows the starting observation. Released on the next hour, 12th Street changes from +1 to −12. The text below the miniature repeats the selected hour and both signed readings at phone size. |
+| The missing bicycle | Choose the row of docks, open its full print, close and return to the cutout | Image, caption and full-size viewer all follow the selection. Both compositions remain reachable. |
+
+The hourly counts were checked against the project's Capital Bikeshare station-hour table for March 29, 2025. At 14th Street, 21 returns and 4 departures give +17, then 30 and 4 give +26. At 12th Street, 30 and 29 give +1, then 32 and 44 give −12. These values describe station activity during each hour.
+
+We used Chromium with a desktop mouse and keyboard at 1366 px and emulated touch at 390 and 320 px. In the integrated exhibition all eight contents links resolved, 18 original prints decoded in the complete-print viewer, and the page fit all three widths. The shadow and printmaking adaptations were also tested as isolated works. Viewing-size choices are editorial judgments. Physical phones and human audience responses were outside these checks.

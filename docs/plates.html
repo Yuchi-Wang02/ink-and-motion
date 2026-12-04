@@ -17,6 +17,11 @@
   window.addEventListener('hashchange', restoreOldAddress);
 </script>
 <link rel="stylesheet" href="exhibition.css">
+<link rel="stylesheet" href="works/register.css">
+<link rel="stylesheet" href="works/hands.css">
+<link rel="stylesheet" href="works/shadow.css">
+<link rel="stylesheet" href="works/hour.css">
+<noscript><style>.hour-ear, .hour-instructions, .empty-choices { display: none; }</style></noscript>
 <meta property="og:type" content="website">
 <meta property="og:title" content="At the waterline · Ink &amp; Motion">
 <meta property="og:description" content="An illustrated ride around Washington’s Tidal Basin, in ink, paper and woven thread.">
@@ -43,9 +48,87 @@
     </div>
     <div id="works" class="cover-band">
       <p><i><a href="media/plates/water.webp" data-print="water">Wheel into water</a></i> <span>Washington, D.C.</span></p>
-      <nav aria-label="Exhibition works"><a href="#paper-shore">Paper shore</a><a href="#crossing">Crossings</a><a href="#twilight">Last light</a><a href="#last-print">The missing bicycle</a></nav>
+      <nav aria-label="Exhibition works"><a href="#two-ink-wheel">Two inks</a><a href="#dock-gestures">Two gestures</a><a href="#shadow-passage">Tree shadow</a><a href="#paper-shore">Paper shore</a><a href="#crossing">Crossings</a><a href="#paper-hour">Paper theatre</a><a href="#twilight">Last light</a><a href="#last-print">The missing bicycle</a></nav>
     </div>
   </section>
+
+<section id="two-ink-wheel" class="register-room" aria-labelledby="register-heading">
+  <div class="register-layout">
+    <header class="register-heading">
+      <h2 id="register-heading">Two inks, <em>one wheel.</em></h2>
+      <p>Rust shows at one edge, blue-green at the other. Keep your eye on the hub.</p>
+    </header>
+    <figure class="register-work">
+      <div class="register-mount">
+        <div class="register-pinned-sheet" role="img" aria-label="The rust and blue-green wheel rims are slightly out of register.">
+          <img class="register-rest" src="media/demo-wheel-1.webp" width="441" height="336" alt="">
+          <canvas class="register-pull" width="441" height="336" aria-hidden="true" hidden></canvas>
+        </div>
+        <button class="register-paper-action" type="button" aria-label="Print the next impression" hidden></button>
+      </div>
+      <div class="register-track" hidden>
+        <input id="register-travel" type="range" min="0" max="200" step="1" value="100" aria-label="Drag through the two ink pulls" aria-valuetext="Offset inks">
+        <div class="register-stops" role="group" aria-label="Wheel impressions">
+          <button type="button" data-register-pass="0" aria-pressed="false">Rust</button>
+          <button type="button" data-register-pass="1" aria-pressed="true">Offset</button>
+          <button type="button" data-register-pass="2" aria-pressed="false">In register</button>
+        </div>
+      </div>
+    </figure>
+    <div class="register-actions">
+      <button class="register-play" type="button" hidden><span class="register-play-mark" aria-hidden="true"></span><span class="register-play-label">Run the press</span></button>
+      <a href="media/plates/register.webp" data-print="register">Original triptych <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+<section id="dock-gestures" class="dock-room" aria-labelledby="dock-title">
+  <header class="dock-margin">
+    <h2 id="dock-title">Two <em>gestures</em></h2>
+    <p>One palm presses in.<br>One hand draws away.</p>
+  </header>
+  <figure class="dock-proof">
+    <div class="dock-spread" id="dock-spread" role="img" aria-label="A double-page print. A hand presses a rust-red bicycle against the left lock. On the right a rider holds a blue bicycle apart from its dock.">
+      <span class="dock-page dock-return" aria-hidden="true"><span class="dock-zoom"><img src="media/plates/hands.webp" width="1376" height="768" loading="lazy" alt=""></span></span>
+      <span class="dock-page dock-take" aria-hidden="true"><span class="dock-zoom"><img src="media/plates/hands.webp" width="1376" height="768" loading="lazy" alt=""></span></span>
+    </div>
+    <figcaption class="dock-colophon">
+      <button type="button" id="dock-loupe" aria-controls="dock-spread" aria-expanded="false" hidden>
+        <span class="dock-glass" aria-hidden="true"></span><span class="dock-action">Compare the locks</span>
+      </button>
+      <a href="media/plates/hands.webp" data-print="hands" aria-label="View the complete Return and take print">Full print&nbsp;↗</a>
+    </figcaption>
+  </figure>
+</section>
+<section id="shadow-passage" class="shadow-room" aria-labelledby="shadow-title">
+    <div class="shadow-mount">
+      <div class="shadow-stage">
+        <div class="shadow-sheet">
+          <img class="shadow-ground" src="media/shadow-edition/street.webp" width="1376" height="768" alt="" aria-hidden="true">
+          <img class="shadow-impression" src="media/plates/shadow.webp" width="1376" height="768" alt="A lilac branch shadow forks across warm paving. A tiny red cyclist rides beside its edge, above four grey docks.">
+          <div class="shadow-reverse" aria-hidden="true"><img src="media/shadow-edition/verso.webp" width="1376" height="768" alt=""></div>
+          <div class="shadow-curl" aria-hidden="true"></div>
+        </div>
+        <button class="shadow-pull" type="button" aria-label="Lift the tracing" aria-pressed="false" hidden><span class="shadow-ear" aria-hidden="true"></span></button>
+      </div>
+      <h2 id="shadow-title">Through <em>the shade</em></h2>
+    </div>
+    <div class="shadow-foot">
+      <button class="shadow-toggle" type="button" aria-pressed="false" hidden>Lift the tracing</button>
+      <span class="shadow-status" role="status"></span>
+      <a href="media/plates/shadow.webp" data-print="shadow">Full print</a>
+    </div>
+  </section>
+
+  <details id="motion-film" class="screening">
+    <summary><span>Three works in <i>motion</i></span><span class="screening-action">Silent film · 14 sec</span></summary>
+    <figure>
+      <video controls muted playsinline preload="none" width="1280" height="720" poster="media/catalogue/motion-proofs-poster.jpg" aria-label="Silent film of the three interactive prints" aria-describedby="screen-caption">
+        <source src="media/motion-proofs.mp4" type="video/mp4">
+        <a href="media/motion-proofs.mp4">Open the silent film</a>
+      </video>
+      <figcaption id="screen-caption">A doubled rim settles into one wheel. Two locks come closer. A sheet of shadow lifts off the street.</figcaption>
+    </figure>
+  </details>
 
   <section id="paper-shore" class="paper-room" aria-labelledby="shore-title">
     <header class="shore-heading"><h2 id="shore-title">The <em>paper shore</em></h2><p>One red rider takes the shoreline<br>over the water.</p></header>
@@ -70,6 +153,29 @@
     </figure>
   </section>
 
+<section id="paper-hour" class="hour-room" aria-labelledby="hour-heading">
+  <header class="hour-heading"><h2 id="hour-heading">Turn <em>one hour.</em></h2><p>Jefferson Drive, Washington, D.C.<br>Saturday, March 29, 2025</p></header>
+  <figure class="hour-print">
+    <div class="hour-sheet">
+      <img src="media/plates/fold.webp" width="1376" height="768" alt="A paper theatre stands open. The same tree and docks fill its two leaves. A tab sticks out on the right.">
+      <span class="hour-tab-ink" aria-hidden="true"></span>
+      <div class="hour-pocket" aria-hidden="true"><i data-pocket="time">3–4 pm</i><span>14th <b data-pocket="west">+17</b></span><span>12th <b data-pocket="east">+1</b></span></div>
+      <button type="button" class="hour-ear" aria-label="Pull the tab to show 4–5 pm" aria-controls="hour-reading"><span aria-hidden="true">→</span></button>
+    </div>
+    <figcaption>
+      <div class="hour-instructions"><p>Pull the paper tab.</p><div class="hour-times" role="group" aria-label="Choose the hour"><button type="button" data-hour-choice="0" aria-pressed="true">3–4 pm</button><button type="button" data-hour-choice="1" aria-pressed="false">4–5 pm</button></div></div>
+      <p id="hour-reading" aria-live="polite" aria-atomic="true">3–4 pm · 14th Street +17 · 12th Street +1</p>
+      <p class="hour-key">Net trips = returns minus departures. <a href="media/plates/fold.webp" data-print="fold">Full print</a></p>
+    </figcaption>
+    <noscript><p>4–5 pm · 14th Street +26 · 12th Street −12</p></noscript>
+  </figure>
+  <div class="paper-companions" aria-label="Companion prints">
+    <figure><a class="print-link" href="media/plates/weekends.webp" data-print="weekends"><img loading="lazy" width="1376" height="768" src="media/plates/weekends.webp" alt="Three printed sprigs lie one above another as a hand lifts the tracing paper."></a><figcaption><a href="studio.html#weekend-proof">Three weekends&nbsp;↗</a></figcaption></figure>
+    <figure><a class="print-link" href="media/plates/dividers.webp" data-print="dividers"><img loading="lazy" width="1376" height="768" src="media/plates/dividers.webp" alt="Two brass points touch opposite ends of a small tree-lined street."></a><figcaption><a href="studio.html#divider-proof">Between two stations&nbsp;↗</a></figcaption></figure>
+    <figure><a class="print-link" href="media/plates/bell.webp" data-print="bell"><img loading="lazy" width="1376" height="768" src="media/plates/bell.webp" alt="A hand sounds a bicycle bell. Small folded birds carry the sound up across the paper."></a><figcaption><a href="media/plates/bell.webp" data-print="bell">The sound of a bell</a></figcaption></figure>
+  </div>
+</section>
+
   <section id="twilight" class="twilight-room" aria-labelledby="twilight-title">
     <header class="light-heading"><h2 id="twilight-title">Last <em>light</em></h2><p>Two near corners.<br>One distant shoreline.</p></header>
     <div id="horizon" class="horizon" style="--seam:56%">
@@ -83,8 +189,9 @@
 
   <section id="last-print" class="last-room" aria-labelledby="missing-title">
     <header class="last-heading"><h2 id="missing-title">The missing <em>bicycle.</em></h2></header>
-    <figure class="last-work"><a class="print-link" href="media/plates/cutout.webp" data-print="cutout" aria-label="View The missing bicycle in full"><img src="media/plates/cutout.webp" width="1377" height="768" alt="A huge bicycle-shaped patch of bare paper in dark green ink. A tiny figure in vermilion stands beside empty docks below."></a>
-      <figcaption><i><a href="media/plates/cutout.webp" data-print="cutout">Cut through</a></i><a href="media/plates/beam.webp" data-print="beam">Companion print · Lamplight</a></figcaption>
+    <figure class="last-work"><div class="empty-choices" role="group" aria-label="Two impressions of absence"><button type="button" data-absence="cutout" aria-pressed="true">Cut through</button><button type="button" data-absence="docks" aria-pressed="false">Along the docks</button></div><a class="print-link" href="media/plates/cutout.webp" data-print="cutout" aria-label="View The missing bicycle in full"><img src="media/plates/cutout.webp" width="1377" height="768" alt="A huge bicycle-shaped patch of bare paper in dark green ink. A tiny figure in vermilion stands beside empty docks below."></a>
+      <figcaption><i><a id="last-caption" href="media/plates/cutout.webp" data-print="cutout">Cut through</a></i><a href="media/plates/beam.webp" data-print="beam">Companion print · Lamplight</a></figcaption>
+      <noscript><a href="media/plates/docks.webp">Along the docks · second impression</a></noscript>
     </figure>
   </section>
 </main>
@@ -98,5 +205,9 @@
   </div>
 </dialog>
 <script src="exhibition.js"></script>
+<script src="works/register.js"></script>
+<script src="works/hands.js"></script>
+<script src="works/shadow.js"></script>
+<script src="works/hour.js"></script>
 </body>
 </html>

@@ -9,6 +9,15 @@
 
 *《车轮落进湖面》*　轮子近得超出了画框。水面一道细纹往左荡开，对岸的纪念堂小得只剩一个白点。
 
+<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#dock-gestures">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/catalogue/three-gestures-mobile.jpg">
+  <img alt="摊开的纸页上，两只手一还一借，三道轮印由赭红合成墨紫。隔页的树影下有个小小的红衣骑手。点图看《借与还的手势》。" src="docs/media/catalogue/three-gestures.jpg">
+</picture>
+</a>
+
+左页的赭红色锁头抵着车桩，右页的青色锁头前露着一线纸白。再往树下走，刚才伸手就够得着的人，已经小得像一片落叶。[《借与还的手势》看两把锁](https://yuchi-wang02.github.io/ink-and-motion/plates.html#dock-gestures) · [《树影过隙》掀开影子](https://yuchi-wang02.github.io/ink-and-motion/plates.html#shadow-passage) · [《两色轮印》亲手套印](https://yuchi-wang02.github.io/ink-and-motion/plates.html#two-ink-wheel) · [看三幅画的无声短片](https://yuchi-wang02.github.io/ink-and-motion/plates.html#motion-film)
+
 <a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#crossing">
 <picture>
   <source media="(max-width: 620px)" srcset="docs/media/catalogue/shore-to-thread-mobile.jpg">

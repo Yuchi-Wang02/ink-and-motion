@@ -9,6 +9,15 @@
 
 *At the waterline.* The rim touches the water. Its hub is clipped by the top edge of the page. The dome of the Jefferson Memorial is a few pen strokes wide on the opposite bank.
 
+<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#dock-gestures">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/catalogue/three-gestures-mobile.jpg">
+  <img alt="Two hands at the docks, three impressions of a wheel, and a tiny cyclist in an expanse of lilac tree shadow. Open the docking diptych." src="docs/media/catalogue/three-gestures.jpg">
+</picture>
+</a>
+
+At one lock, the rust-colored bicycle meets the dark post. At the other, a strip of bare paper lets the blue bicycle go. Farther down the street the rider is barely larger than a leaf. [Bring the locks closer](https://yuchi-wang02.github.io/ink-and-motion/plates.html#dock-gestures) · [Peel back the shadow](https://yuchi-wang02.github.io/ink-and-motion/plates.html#shadow-passage) · [Pull two inks into register](https://yuchi-wang02.github.io/ink-and-motion/plates.html#two-ink-wheel). [Watch the short film](https://yuchi-wang02.github.io/ink-and-motion/plates.html#motion-film)
+
 <a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#crossing">
 <picture>
   <source media="(max-width: 620px)" srcset="docs/media/catalogue/shore-to-thread-mobile.jpg">

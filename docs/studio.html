@@ -53,7 +53,7 @@ section{scroll-margin-top:12px}.hero-frame{position:relative;margin-top:20px;iso
 </div></section>
 <section id="measures" class="shell"><header class="chapter"><p class="kicker">III · The measure</p><h2>Turn the paper.</h2><p class="lead">First hold the station names still and change the hour. The other leaves let you change the weekend baseline or measure the distance between the same two stations.</p></header>
 <div class="press"><figure><img id="measure-art" class="press-image" src="media/plates/fold.webp" width="1376" height="768" alt="Two shallow folds on an ivory paper theatre show the same street beside a pull tab."></figure><div class="margin"><h3 id="measure-title">Two faces of the street</h3><p id="measure-caption">A fold gives the street two faces. Compare net returns at the two stations on March 29, 2025.</p><div class="ledger" id="ledger"></div><p><a class="small-link" id="measure-link" href="index.html#hour">Pull the working paper tab</a></p></div></div>
-<div class="choices press-nav" role="group" aria-label="Choose a measuring instrument" data-choice="measure"><button data-key="fold" aria-pressed="true">A fold</button><button data-key="tree" aria-pressed="false">A shadow</button><button data-key="weekends" aria-pressed="false">A baseline</button><button data-key="dividers" aria-pressed="false">A pair of dividers</button></div>
+<div class="choices press-nav" role="group" aria-label="Choose a measuring instrument" data-choice="measure"><button data-key="fold" aria-pressed="true">A fold</button><button data-key="tree" aria-pressed="false">A shadow</button><button id="weekend-proof" data-key="weekends" aria-pressed="false">A baseline</button><button id="divider-proof" data-key="dividers" aria-pressed="false">A pair of dividers</button></div>
 </section>
 <section class="night" id="absence"><div class="shell"><header class="chapter"><p class="kicker">IV · The absence</p><h2>Where was the bicycle?</h2><p class="lead">The first drawing shows a line of empty docks. In the second, the missing bicycle takes up most of the page. Read the two impressions together.</p></header>
 <div class="spread"><figure><img width="1376" height="768" src="media/plates/docks.webp" alt="A row of empty docks recedes along the park."><figcaption class="caption"><b>Empty docks.</b> A hand points at a gap in the row.</figcaption></figure><figure><img width="1377" height="768" src="media/plates/cutout.webp" alt="A cream bicycle-shaped opening in dark ink dwarfs a small red person to its left."><figcaption class="caption"><b>Cut through.</b> The wheels, frame and handlebar are the colour of the paper.</figcaption></figure></div>
@@ -189,6 +189,7 @@ document.querySelector('.idea-options').addEventListener('click',event=>{
 function openLinkedLeaf(){
  const linked=document.getElementById(location.hash.slice(1));
  if(linked?.matches('details')){linked.open=true;linked.scrollIntoView({block:'start'})}
+ if(linked?.id==='weekend-proof'||linked?.id==='divider-proof'){linked.click();$('measures').scrollIntoView({block:'start'})}
  if(linked?.id==='dock-gap'){linked.click();$('marks').scrollIntoView({block:'start'})}
 }
 openLinkedLeaf();window.addEventListener('hashchange',openLinkedLeaf);
