@@ -1,7 +1,13 @@
 <!doctype html>
 <html lang="en">
 <head>
-<script>if (!location.hash) location.replace("plates.html");</script>
+<script>
+  const exhibitionPaths = ['opening','works','paper-shore','crossing','twilight','last-print'];
+  const studioPaths = ['composition','riders','picture-ideas','waterline-intro','waterline','wire','marks','dock-gap','materials','measures','absence'];
+  const start = location.hash.slice(1);
+  if (!start || exhibitionPaths.includes(start)) location.replace("plates.html" + location.search + location.hash);
+  else if (studioPaths.includes(start)) location.replace("studio.html" + location.search + location.hash);
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6f2e8">
@@ -26,6 +32,14 @@
 @media (max-width:670px){.wrap{padding-inline:16px}.layout{grid-template-columns:1fr;gap:20px}.mast{min-height:59px}.mastnav{gap:13px}.mastnav a{font-size:12px}.mastnav .install{padding:8px 13px}.spread-heading{padding:17px 0 5px}.spread-heading h1{font-size:44px}.spread-heading .colophon{display:none}.study-nav{gap:0;justify-content:space-between;margin:4px 0 16px}.study-nav a{font-size:12px;min-height:42px;padding:0 1px 5px;gap:5px}.title{font-size:39px;max-width:none}.lede{max-width:48ch;margin-top:8px}.tools{margin-top:12px;padding-top:12px}.read{min-height:0}.source{margin-top:12px}.study{margin-bottom:24px}.footer{font-size:12px;display:block}.footer a{display:block;width:fit-content;margin-top:8px}.caption{font-size:12px;padding:7px 0 9px}.corner-label{bottom:5px;font-size:8px}.corner-label.left{left:5px}.corner-label.right{right:5px}.seam b{width:30px;height:30px}.ledger{font-size:clamp(10px,2.5vw,16px)}.wheel-index{font-size:14px;left:9px;top:9px}}
 @media (prefers-reduced-motion:no-preference){.study-nav a,.choices button,.mastnav a{transition:color .14s,background-color .14s}.theatre:after{transition:left .2s ease-in-out}.wheel-rule i{transition:left .15s ease-out}}
 </style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="At the waterline · Ink &amp; Motion">
+<meta property="og:description" content="An illustrated ride around Washington’s Tidal Basin, in ink, paper and woven thread.">
+<meta property="og:image" content="https://yuchi-wang02.github.io/ink-and-motion/media/catalogue/exhibition-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="A vermilion wheel touches lavender water beside the Ink &amp; Motion wordmark.">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body><div class="wrap">
 <header class="mast"><a class="wordmark" href="#flower">Ink &amp; Motion</a>

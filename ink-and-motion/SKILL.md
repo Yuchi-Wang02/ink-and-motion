@@ -1,7 +1,7 @@
 ---
 name: ink-and-motion
 license: MIT for project-authored text and scripts. Visual credits and separate image-use terms are in ASSET-CREDITS.md.
-description: Art-direct illustrations and small interactions from visual references. Use when an image feels generic, crowded with requested elements, or wrong for the story, even when well rendered. Develop a visual idea and composition, continue an established style, direct a local edit, or build and test an interaction.
+description: Art-direct illustrations and small interactions from visual references. Use when an image feels generic, crowded with requested elements, or wrong for the story, even when well rendered. Develop a visual idea and composition, continue an established style, direct a local edit, sequence an illustrated portfolio or exhibition, or build and test an interaction.
 ---
 
 # Ink & Motion
@@ -13,6 +13,10 @@ Start with the reader and the scene. What should someone see first? What should 
 For “AI 味”, “堆元素”, “太写实但不对味”, or “it looks like stock art”, begin with the composition. Describe how the eye travels through the actual draft and what the subject does there. Work out which additions merely repeat the topic and which relationship gives the reader something to discover. A realistic drawing can tell a precise story, and a flat illustration can still feel generic.
 
 If the scene needs a new idea, propose distinct compositions in plain language. Change what happens between the forms, what the frame leaves out or what the viewpoint lets the reader learn. Show what to retain from the draft, remove a cue on purpose, and try the idea at thumbnail size. Bring the ink, color and rendering instructions back after the scene works. The [composition walkthrough](references/from-ingredients-to-a-scene.md) compares three early drafts with a lifted shoreline, a paper-white bicycle and a fixed street that changes hour.
+
+## When the work is ready to show
+
+For a portfolio, exhibition or public collection, begin with a finished work the visitor can enter. Try two openings at actual viewing size. Choose by what can be seen in the first image and what that image prepares the eye to find in the next. Give process notes, alternate drafts and installation their own discoverable route. A workshop or critique can open directly on a draft. For sequencing, print proofs and the first screen on a phone, use [hang a collection](references/hang-a-collection.md).
 
 ## Choose the reference
 

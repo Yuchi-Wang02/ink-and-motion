@@ -1,44 +1,36 @@
-# Ink & Motion
-
-An art-direction skill for Claude, Codex and other visual agents. Use it when a drawing contains everything in the brief and you still cannot say what the picture is trying to show.
-
-**[Open the composition study](https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition)** · [Install the skill](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip) · [中文](README.zh-CN.md)
-
-<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#opening">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/composition-spread-mobile.jpg">
-  <img alt="Two drawings of the same ride. A cyclist follows a Washington waterfront path in the first. In the second, the shore lifts off the water as a paper road carrying a tiny rider." src="docs/media/composition-spread.jpg">
+  <source media="(max-width: 620px)" srcset="docs/media/catalogue/at-the-waterline-mobile.jpg">
+  <img alt="Ink & Motion. A vermilion bicycle wheel meets the water. Its ripples travel toward a tiny monument on the far shore. Open the exhibition." src="docs/media/catalogue/at-the-waterline.jpg">
 </picture>
 </a>
 
-In the first picture the cyclist follows a path beside the water. In the second, the shoreline lifts off the lake and **becomes the road**. The tiny rider on the raised edge tells you how to read that impossible shape.
+**[Enter the gallery ↗](https://yuchi-wang02.github.io/ink-and-motion/plates.html)** · [Use the skill](#install) · [中文](README.zh-CN.md)
 
-## How we got there
+*At the waterline.* The rim touches the water. Its hub is clipped by the top edge of the page. The dome of the Jefferson Memorial is a few pen strokes wide on the opposite bank.
 
-Our first prompt specified the blossoms, the Washington landmark, a shared bicycle, the paper and the engraving. The result could illustrate a spring travel guide. Cover the parked bicycle and the landscape still feels complete. In a later draft we put the viewer just behind a rider with a backpack. Then we pulled the camera back until the entire bicycle was easy to see. Those choices changed the sense of speed and distance. Both frames still told the story of a scenic ride. [See the three actual early pictures](https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition)
+<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#crossing">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/catalogue/shore-to-thread-mobile.jpg">
+  <img alt="A little cyclist rides the lip of a pink paper shore. In the facing woven impression a larger, dark rider crosses one band of peach thread." src="docs/media/catalogue/shore-to-thread.jpg">
+</picture>
+</a>
 
-Two reference frames from makemepulse’s *Nomadic Tribe* gave us a different starting point. A solitary shape could hold a broad field of color. A very small figure could give a much larger form its scale. We put those observations to work in one sentence about the lifted shore and its rider. A sliver of daylight beneath the pink edge makes the lift legible. Only once that scene worked did we adjust individual details. [Original references](ink-and-motion/references/source-frames.md) · [Prompts in their actual order](ink-and-motion/references/prompt-history.md)
+*The lifted shore / Woven crossing.* A pink edge lifts out of the lake and takes the rider with it. In the next print that edge runs through the cloth. The rider changes scale. The line carries on. [See the paper and woven works](https://yuchi-wang02.github.io/ink-and-motion/plates.html#paper-shore)
 
-**Try it on your own draft**
+<p align="right"><a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#last-print"><img width="74%" alt="A tiny red figure waits at the foot of an ink field. A whole bicycle has been cut out of the dark plate. Open the last print." src="docs/media/plates/cutout.webp"></a></p>
 
-> Use Ink & Motion. Here is my brief and the image it produced. What story does it currently tell? Point to the visible evidence. Give me two different compositions for the story I want. For each, what would the reader discover, and what single removal would make that discovery disappear? Write the next image prompt for the stronger choice.
+*Empty dock.* At the end of the ride the bicycle is the color of the paper. [Evening light](https://yuchi-wang02.github.io/ink-and-motion/plates.html#twilight) · [The last print](https://yuchi-wang02.github.io/ink-and-motion/plates.html#last-print)
 
-## When the idea changes the picture
+## Inside the studio
 
-| In the work | The decision you can inspect |
-| --- | --- |
-| [Borrowing and returning](https://yuchi-wang02.github.io/ink-and-motion/plates.html#dock-gap) | Two wheels face their docks. A narrow strip of paper between one wheel and its dock makes the action readable. View both figures at rest. |
-| [An hour at the same stations](https://yuchi-wang02.github.io/ink-and-motion/plates.html#measures) | Pull the hour forward. The street remains recognizable while one station changes sign. Hold halfway and check which hour owns each number. |
-| [A missing bicycle](https://yuchi-wang02.github.io/ink-and-motion/plates.html#absence) | A row of empty docks becomes a bicycle-shaped opening in dark ink. The missing object gives the page its outline. |
-| [The evening wire](https://yuchi-wang02.github.io/ink-and-motion/plates.html#wire) | Follow a strip of evening light to the basket. Compare the first drawing, the junction marked on the guide and the line Gemini drew through the mesh. |
+Ink & Motion is an illustrated ride around Washington’s Tidal Basin and an art-direction skill for Claude, Codex and other visual agents. The studio keeps the drawings, the actual Gemini prompts and the working paper theatre together.
 
-For another subject or art form, attach your own references and ask what makes their scenes work. The skill can carry a chosen direction into stills, motion and working controls, or start a separate style study. [Choose among the plates](ink-and-motion/references/choose-a-plate.md) · [Learn a new style](ink-and-motion/references/learn-a-style.md) · [Art-direction workflow](ink-and-motion/references/from-ingredients-to-a-scene.md)
+Give it a brief, a drawing or a set of finished works. For a new collection, try this:
 
-## What we actually tested
+> These prints belong together. Choose an opening work and show me which shape the eye can follow into the next one. Let me see the uncaptioned sequence before we write the wall text.
 
-A fresh session used the revised composition workflow on an after-hours library return. It proposed two points of view: a book hanging between a fingertip and a chute, and the wet footprints of someone who already left. [See the brief, first Gemini image and observed defect](docs/field-test/composition-transfer.md)
-
-We ran the old and revised skills on a night-ferry brief, sent their prompts to fresh Gemini chats and kept both first images. We also ran Anthropic frontend-design, Emil Kowalski’s gestures and Impeccable on working pages or screenshots. A halfway drag exposed an outgoing **+5** beside an incoming hour. That observation became a browser check in the skill. The reports preserve the outputs, failures and follow-up on the original bicycle artwork. [Matched field test](docs/field-test/README.md) · [Three external skill runs](docs/field-test/external/README.md) · [Seven-repository research notes](docs/design-skill-benchmarks.md)
+[Visit the studio](https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition) · [Read the original prompts](ink-and-motion/references/prompt-history.md) · [Study another style](ink-and-motion/references/learn-a-style.md)
 
 ## Install
 
@@ -56,6 +48,10 @@ mkdir -p ~/.codex/skills && cp -R ink-and-motion/ink-and-motion ~/.codex/skills/
 
 Start a new session and ask to use `ink-and-motion`. For any other Agent Skills-compatible client, point it at the directory containing [SKILL.md](ink-and-motion/SKILL.md). The installed skill uses Markdown and local images. Optional Python helpers restore the two publisher-hosted references and compare registered revisions. The comparison helper uses Pillow; ordinary prompting has no runtime dependency. [Agent Skills specification](https://agentskills.io/specification)
 
-## Sources and license
+## Field notes
 
-The built-in ink-and-paper study began with *Nomadic Tribe* by makemepulse. Original skill text, project-authored prompts and scripts use MIT. The case illustrations, visual proofs and publisher reference frames carry their own credits and terms. [Original making-of](https://www.awwwards.com/nomadic-tribe-by-makemepulse-wins-site-of-the-month-february.html) · [MIT license](LICENSE) · [Visual credits](ink-and-motion/ASSET-CREDITS.md)
+The exhibition draws on an interactive tale, an illustrator’s working sketchbook and the physical folds of an artist’s book. [Sources and observations](docs/exhibition-research.md) · [Opening studies and browser tests](docs/exhibition-test.md)
+
+The earlier studies remain available in the studio. [Seven design repositories](docs/design-skill-benchmarks.md) · [Three external skills put to work](docs/field-test/external/README.md) · [Matched image and interaction tests](docs/field-test/README.md) · [A new subject after closing](docs/field-test/composition-transfer.md)
+
+[Original references](ink-and-motion/references/source-frames.md) · [Visual credits](ink-and-motion/ASSET-CREDITS.md) · [MIT license](LICENSE)
