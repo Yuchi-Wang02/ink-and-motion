@@ -5,7 +5,7 @@
   const exhibitionPaths = ['opening','works','two-ink-wheel','dock-gestures','shadow-passage','motion-film','paper-hour','paper-shore','crossing','twilight','last-print'];
   const studioPaths = ['composition','riders','picture-ideas','waterline-intro','waterline','wire','marks','dock-gap','materials','measures','absence'];
   const start = location.hash.slice(1);
-  if (!start || exhibitionPaths.includes(start)) location.replace("plates.html" + location.search + location.hash);
+  if (!start || exhibitionPaths.includes(start)) location.replace("plates.html" + (location.search || "?edition=041") + location.hash);
   else if (studioPaths.includes(start)) location.replace("studio.html" + location.search + location.hash);
 </script>
 <meta charset="utf-8">
@@ -43,7 +43,7 @@
 </head>
 <body><div class="wrap">
 <header class="mast"><a class="wordmark" href="#flower">Ink &amp; Motion</a>
-<nav class="mastnav" aria-label="Project links"><a href="https://github.com/Yuchi-Wang02/ink-and-motion">GitHub</a><a class="install" href="https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip">Get the skill ↓</a><a href="plates.html">Picture room</a></nav></header>
+<nav class="mastnav" aria-label="Project links"><a href="https://github.com/Yuchi-Wang02/ink-and-motion">GitHub</a><a class="install" href="https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip">Get the skill ↓</a><a href="plates.html?edition=041">Picture room</a></nav></header>
 <main>
 <div class="spread-heading"><h1>Working proofs</h1><span class="colophon">An art-direction sketchbook</span></div>
 <nav class="study-nav" aria-label="Choose a study"><a href="#flower" data-view="flower">Flower edit</a><a href="#wheel" data-view="wheel">Wheel registration</a><a href="#hour" data-view="hour">Paper theatre</a></nav>

@@ -1,6 +1,6 @@
 # Choosing the exhibition entrance
 
-At v0.2.1, the live GitHub README opened with two waterfront drawings and an invitation to study their composition. The Pages site opened with a parked bicycle and a control to cover it. We captured both on desktop and phone before the exhibition redesign. The new entrance hangs a finished print first. The exercise is still available in the studio. [Earlier README](https://github.com/Yuchi-Wang02/ink-and-motion/blob/1623b3fd683bf8dd472ef1ef7221fa33b4de5aa1/README.md) · [Earlier Pages source](https://github.com/Yuchi-Wang02/ink-and-motion/blob/1623b3fd683bf8dd472ef1ef7221fa33b4de5aa1/docs/plates.html) · [Visit the exhibition](https://yuchi-wang02.github.io/ink-and-motion/plates.html)
+At v0.2.1, the live GitHub README opened with two waterfront drawings and an invitation to study their composition. The Pages site opened with a parked bicycle and a control to cover it. We captured both on desktop and phone before the exhibition redesign. The new entrance hangs a finished print first. The exercise is still available in the studio. [Earlier README](https://github.com/Yuchi-Wang02/ink-and-motion/blob/1623b3fd683bf8dd472ef1ef7221fa33b4de5aa1/README.md) · [Earlier Pages source](https://github.com/Yuchi-Wang02/ink-and-motion/blob/1623b3fd683bf8dd472ef1ef7221fa33b4de5aa1/docs/plates.html) · [Visit the exhibition](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041)
 
 ## Three prints at the door
 
@@ -18,7 +18,7 @@ A separate trial gave the previous and revised skills the same curatorial brief 
 
 ## Three works in motion · December 4
 
-The exhibition now takes the visitor from the wheel touching water directly to a two-colour impression, a pair of hands and a branching shadow. The studio keeps the earlier workshops and prompts. The catalogue has a new facing spread on desktop and a stacked version on phones. A 14-second silent film presents the same gestures in sequence. Each shot comes from the running gallery. We held the intermediate impressions a little longer for the edit. [Play the film or open the prints](https://yuchi-wang02.github.io/ink-and-motion/plates.html#motion-film)
+The exhibition now takes the visitor from the wheel touching water directly to a two-colour impression, a pair of hands and a branching shadow. The studio keeps the earlier workshops and prompts. The catalogue has a new facing spread on desktop and a stacked version on phones. A 14-second silent film presents the same gestures in sequence. Each shot comes from the running gallery. We held the intermediate impressions a little longer for the edit. [Play the film or open the prints](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#motion-film)
 
 | Work | What we operated | What we observed |
 | --- | --- | --- |
@@ -31,3 +31,5 @@ The exhibition now takes the visitor from the wheel touching water directly to a
 The hourly counts were checked against the project's Capital Bikeshare station-hour table for March 29, 2025. At 14th Street, 21 returns and 4 departures give +17, then 30 and 4 give +26. At 12th Street, 30 and 29 give +1, then 32 and 44 give −12. These values describe station activity during each hour.
 
 We used Chromium with a desktop mouse and keyboard at 1366 px and emulated touch at 390 and 320 px. In the integrated exhibition all eight contents links resolved, 18 original prints decoded in the complete-print viewer, and the page fit all three widths. The shadow and printmaking adaptations were also tested as isolated works. Viewing-size choices are editorial judgments. Physical phones and human audience responses were outside these checks.
+
+A browser that had visited the previous exhibition briefly combined the new gallery HTML with its cached, eleven-print viewer. Opening the wheel triptych then showed Lamplight. The catalogue now links to an edition-specific entrance. The gallery requests its matching version of each stylesheet and script. The complete viewer in this edition has eighteen prints.
