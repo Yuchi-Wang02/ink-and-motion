@@ -1,85 +1,78 @@
 # Ink & Motion
 
-An art direction skill for turning visual references into illustrations and small interactions.
+A black bob fills the foreground. At the edge of the green mirror, a forehead and two eyes come into view. How little of a face does it take to recognize the same person twice?
 
-[Open the gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Try the skill](#try-the-skill) · [中文](README.zh-CN.md)
-
-## Open-air studies
+An illustrated art-direction skill for Claude, Codex and other visual agents. [Walk through the gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Four applied studies](https://yuchi-wang02.github.io/ink-and-motion/applications/) · [Use the skill](#try-the-skill) · [中文](README.zh-CN.md)
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-room-mobile.webp">
-  <img src="docs/media/readme/open-air-room.webp" alt="A black bob and two glancing eyes in a green mirror. A cream dog curls in the blue shadow under ochre steps. Beside the lit windows of a night bus, a hand closes around a strap.">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/open-air-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/open-air-wide.webp" alt="A black bob and the eyes in a green mirror face the night bus. Below, a swimmer, a sleeping dog and an empty umpire’s chair.">
 </picture>
 </a>
 
-*The mirror’s edge · Under the steps · Night bus*. The bus drawing went into the first mirror prompt. [See the working drawings](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror)
+The fish seller’s hand and the persimmon sit at the same edge of two different counters. Further down the page, follow the grass and the bird towards the sky.
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#market-and-bank">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-afternoon-mobile.webp">
-  <img src="docs/media/readme/open-air-afternoon.webp" alt="A swimmer’s head and coral sandals by the blue pool. A yellow ball on a green court, a jacket on the high chair. Three skies hold a swift, a wingtip and a pale moon.">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/market-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/market-wide.webp" alt="A blue basin of silver fish faces orange persimmons on a blue plate. Below them a tiny figure on a green bank faces a close view of grasses.">
 </picture>
 </a>
 
-*Four at the pool · The night court · Above the eaves*. [Play the six-second sky study](https://yuchi-wang02.github.io/ink-and-motion/works/eaves.html)
-
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/works/eaves.html">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-market-mobile.webp">
-  <img src="docs/media/readme/open-air-market.webp" alt="Silver sardines fill a blue basin, one rests in a hand. A persimmon tips against a table edge. A distant figure and bent grass share a green bank.">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/eaves-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/eaves-wide.webp" alt="Three skies above the eaves. A black swift above a slanting roof, a wing slipping across a narrow pink strip, and a moon above a line of hills.">
 </picture>
 </a>
 
-*Blue at the fish market · Persimmons at the edge · Wind on the bank*
-
-## At the Tidal Basin
+At the lake, watch the space between the two wheels and their docks. One touches. On the facing page, a sliver of paper shows that somebody has pulled away.
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-gestures-mobile.webp">
-  <img src="docs/media/readme/tidal-gestures.webp" alt="Two hands guide bicycles at the docks. A tiny red cyclist slips past a broad lilac tree shadow. A cropped saddle interrupts the blue shore at dusk.">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/basin-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/basin-wide.webp" alt="Docking hands and a branching shadow. A wheel touches the lake, a seat enters the evening sky and two offset impressions of a wheel settle into one.">
 </picture>
 </a>
 
-*At the docks · Through the shade · Last light*. In the docking pair, look at the sliver of paper between the blue bicycle and the empty post.
-
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#hour-and-paper">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-impressions-mobile.webp">
-  <img src="docs/media/readme/tidal-impressions.webp" alt="A cropped vermilion wheel touches lavender water. Three impressions of the same wheel move from rust ink through offset blue-green to an aligned rim.">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/hour-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/hour-wide.webp" alt="One street at two hours with both stations’ net trips. Below it, tracing-paper sprigs, brass dividers and the paper birds rising from a bell.">
 </picture>
 </a>
 
-*Wheel into water · Into register*. [Pull the two inks together](https://yuchi-wang02.github.io/ink-and-motion/plates.html#two-ink-wheel)
-
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#crossings-and-absence">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-paper-mobile.webp">
-  <img src="docs/media/readme/tidal-paper.webp" alt="Six paper studies. A folding street, three spring tracings, a pair of dividers, birds rising from a bell, a bicycle cut from dark ink, and a long row of empty docks.">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/crossings-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/crossings-wide.webp" alt="A rider on woven cloth, a cut-paper curve, and a single drawn line; below, a white bicycle shape in dark ink faces a rank of empty docks.">
 </picture>
 </a>
 
-A street folds forward one hour. A bicycle appears twice more, once as a cutout and once as the long row of docks left empty. [Turn the hour](https://yuchi-wang02.github.io/ink-and-motion/plates.html#paper-hour)
-
-## Two shorter sequences
+The last leaves get quieter. A row of pinpricks is enough to tell you a stamp has gone.
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#white">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/white-tremor-mobile.webp">
-  <img src="docs/media/readme/white-tremor.webp" alt="An empty peg on a blue wall and the perforated edge left by a stamp. A hanging key is followed by the same string bowed upward, downward and finally straight.">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/after-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/after-wide.webp" alt="A small row of perforations faces a peg on a washing line. On the next spread a slanting key faces three plucked-string impressions.">
 </picture>
 </a>
 
-*[What the white holds](https://yuchi-wang02.github.io/ink-and-motion/#white) · [After the tremor](https://yuchi-wang02.github.io/ink-and-motion/#tremor)*
+The night bus drawing went into the first mirror prompt. The notebook pairs the two drawings and shows the revision that gave the reflected eyes a face. [Read the original prompts](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror) · [The illustrated essay](ink-and-motion/references/the-eye-returns.md)
 
-## A change of scale
+## Four ways to use it
 
-“The animal’s coat looks too realistic.” In the first drawing the light catches the black dog’s back. In the next, the stairs take up most of the frame. You may see the shape of the shade before you find the dog asleep inside it.
+A projected picture can wait for an audience to find a face. A movable window can put a fish and a fingertip in the same frame. In a chart the space between two marks may carry a measurement. These studies put the same visual idea to work in four different media.
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps"><img width="465" src="docs/media/readme/change-of-scale.webp" alt="First drawing and selected revision. A black greyhound nearly fills the first picture. In the second, a few cream marks make a sleeping dog beneath the cropped stairs."></a>
+<a href="https://yuchi-wang02.github.io/ink-and-motion/applications/"><img src="ink-and-motion/assets/case/applied-studies.jpg" width="100%" alt="Four working studies. A pool slide from the illustrated talk, a viewfinder on the fish market, a native daylight chart and two maps of Central Park."></a>
 
-**“Crop the steps severely.”** One line from the prompt sent to Gemini. Another drawing answers the same feedback by coming close enough to see an ear hang over a sofa. [Compare the drawings and read the original prompts](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps).
+- [Someone was here — PowerPoint](https://yuchi-wang02.github.io/ink-and-motion/applications/slides/someone-was-here.pptx). An editable gallery talk about how little of a person a picture needs.
+- [The second frame — website](https://yuchi-wang02.github.io/ink-and-motion/applications/viewfinder/). Move the window on an illustration, or bring your own image. Save the full print and your chosen detail as a diptych.
+- [An almanac of daylight — Tableau](https://yuchi-wang02.github.io/ink-and-motion/applications/tableau/daylight.twbx). Read sunrise and sunset against one clock and select a city to follow its changing days.
+- [A park in two shifts — data dashboard](https://yuchi-wang02.github.io/ink-and-motion/applications/dashboard/). Follow squirrel sightings across Central Park and compare observed behaviors in the morning and late afternoon.
+
+[See the finished studies and design decisions](https://yuchi-wang02.github.io/ink-and-motion/applications/)
 
 <a name="install"></a>
 

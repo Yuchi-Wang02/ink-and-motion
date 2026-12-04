@@ -107,3 +107,43 @@
   .series-index, .series-note, .film-leaf, .mast nav, .colophon nav { display: none; }
   .spread-row { break-inside: avoid; }
 }
+
+.last-light { align-items: center; }
+.last-light > :first-child { grid-column: 2 / span 3; }
+.last-light > :last-child { grid-column: 7 / -1; }
+.tab-hint, .margin-note { font: 400 .83rem/1.5 var(--sans); color: var(--quiet); }
+.tab-hint { margin-inline-start: auto; font-style: italic; }
+.margin-note { width: min(100%, 29rem); margin: clamp(1.6rem, 3vw, 2.8rem) 0 0 auto; }
+.margin-note summary { width: fit-content; margin-inline-start: auto; padding: .65rem 0 .65rem .55rem; cursor: pointer; }
+.margin-note summary [lang] { font-family: "Songti SC", "Noto Serif CJK SC", serif; }
+.margin-note p { margin: .55rem 0 .8rem; color: var(--ink); line-height: 1.6; }
+.margin-note > a { display: inline-block; padding: .45rem 0; }
+.string-leaf .three-strings { display: grid; }
+.string-leaf .three-strings img { width: 100%; }
+.string-leaf .three-strings.playing img { grid-column: 2; }
+.string-leaf .string-controls { gap: .85rem; padding-top: .18rem; }
+.string-leaf .string-controls button { font-size: .77rem; }
+.spread-row[id] { scroll-margin-top: 1.2rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .peg-leaf { view-timeline-name: --white-leaves; }
+    .peg-leaf img { animation: white-turn linear both; animation-timeline: --white-leaves; }
+    .peg-leaf > :first-child img { animation-range: exit 10% exit 83%; }
+    .peg-leaf > :last-child img { animation-range: exit 49% exit 99%; }
+    @keyframes white-turn { from { opacity: 1; } to { opacity: .15; } }
+  }
+}
+@media (max-width: 700px) {
+  .last-light > :first-child { grid-column: 1 / span 6; }
+  .last-light > :last-child { grid-column: 3 / -1; }
+  .tab-hint { font-size: .73rem; }
+}
+@media (max-width: 430px) {
+  .scroll-edition .mast { flex-wrap: wrap; justify-content: flex-start; gap: 0 .95rem; }
+  .scroll-edition .mast nav { gap: .6rem; }
+  .scroll-edition .mast nav a { white-space: nowrap; }
+}
+@media print {
+  .margin-note, .hour-ear, .tab-hint, .string-controls { display: none; }
+}

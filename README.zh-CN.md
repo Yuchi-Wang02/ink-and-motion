@@ -1,85 +1,78 @@
 # Ink & Motion
 
-一个美术指导 skill，带你从视觉参考出发，构思插画和小型交互。
+近处是刚剪齐的黑发。顺着绿镜子的下沿，能看见窄窄的一截额头和一双眼睛。你是从哪里认出，这是同一个人？
 
-[走进展厅](https://yuchi-wang02.github.io/ink-and-motion/) · [用自己的图试一次](#用自己的图试一次) · [English](README.md)
-
-## 日常的形状
+这是给 Claude、Codex 等视觉助手使用的美术指导 skill。[进展厅往下看](https://yuchi-wang02.github.io/ink-and-motion/) · [四个应用实例](https://yuchi-wang02.github.io/ink-and-motion/applications/) · [用自己的图试一次](#用自己的图试一次) · [English](README.md)
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-room-mobile.webp">
-  <img src="docs/media/readme/open-air-room.webp" alt="镜沿上露出眼睛，楼梯的影子里蜷着一只小狗。夜车的一排窗还亮着，另一端有一只握着吊环的手。">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/open-air-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/open-air-wide.webp" alt="黑发和镜沿露出的一双眼睛，与夜色中的公交车相对。下排是泳池、阶下的小狗和空裁判椅。">
 </picture>
 </a>
 
-《镜沿》《阶下》《夜车》。画《镜沿》第一稿时，附上的参考就是这幅《夜车》。[看当时的原稿](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror)
+鱼贩的手与一只快到桌沿的柿子，隔着两幅画碰了面。再往下，视线从堤上的草移到掠过屋檐的一截翅尖。
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#market-and-bank">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-afternoon-mobile.webp">
-  <img src="docs/media/readme/open-air-afternoon.webp" alt="水边的一点黑发和一双珊瑚色拖鞋。绿场上落着一颗黄球，高椅上披着外套。下方三片天空里，雨燕、翅尖和低月依次出现。">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/market-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/market-wide.webp" alt="蓝盆里的银鱼与蓝盘上的橙红柿子相对。下一排的绿色河堤上立着一个很小的人，旁页是被风吹弯的草。">
 </picture>
 </a>
 
-《泳池四点》《夜场》《屋檐上》。[播放六秒的三格天空](https://yuchi-wang02.github.io/ink-and-motion/works/eaves.html)
-
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/works/eaves.html">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/open-air-market-mobile.webp">
-  <img src="docs/media/readme/open-air-market.webp" alt="银鱼盛在蓝盆里，一条托在手心。柿子停在桌沿。河堤上的人影很远，伏向一边的草叶近在眼前。">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/eaves-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/eaves-wide.webp" alt="三幅不同宽度的天空。雨燕掠过斜屋檐，一截翅尖擦过窄窄的粉色画幅，最后是山脊上一弯月。">
 </picture>
 </a>
 
-《鱼市的蓝》《桌沿的柿子》《河堤有风》
-
-## 潮汐湖
+到了潮汐湖，可以留意车轮和锁桩之间。左边正好贴住，右边露出了一线白。有人把车取走了。
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-gestures-mobile.webp">
-  <img src="docs/media/readme/tidal-gestures.webp" alt="两只手将车推入或拉离车桩。红衣骑手从大片淡紫树影旁经过。暮色里的湖岸只露出半个车座。">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/basin-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/basin-wide.webp" alt="借与还的手和枝形树影并置。下方的车轮碰到水面，车座从湖岸一角探出，同一只轮子经三次套印逐渐对齐。">
 </picture>
 </a>
 
-《借与还的手势》《树影过隙》《湖畔暮色》。并排看两只前轮，青色车轮与空桩之间露着一线白。
-
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#hour-and-paper">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-impressions-mobile.webp">
-  <img src="docs/media/readme/tidal-impressions.webp" alt="朱红的轮缘挨着淡紫水面，旁边三次套印从赭色、错开的灰青，到两道轮缘落在一起。">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/hour-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/hour-wide.webp" alt="同一条街的两个小时，旁边列出两站各自的净还车数。下排并置透过纸张的花枝、黄铜分规，以及车铃边飞起的纸鸟。">
 </picture>
 </a>
 
-《车轮落进湖面》《两色轮印》。[把两层油墨拉到同一处](https://yuchi-wang02.github.io/ink-and-motion/plates.html#two-ink-wheel)
-
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<a href="https://yuchi-wang02.github.io/ink-and-motion/#crossings-and-absence">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/tidal-paper-mobile.webp">
-  <img src="docs/media/readme/tidal-paper.webp" alt="六张纸上小画，一条折起来的街，三层花枝印迹，一把分规，铃声折成的纸鸟，墨蓝里镂空的车，以及一排空桩。">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/crossings-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/crossings-wide.webp" alt="骑车的人分别穿过挂毯、彩纸和一根细线。下面，墨色里留出一辆纸白的车，对页是一整排沿岸空桩。">
 </picture>
 </a>
 
-轻轻翻开街景，时间往前走一小时。看过墨蓝里镂空的自行车，再回头看湖岸，就会发现那一长排车桩都空着。[翻过一小时](https://yuchi-wang02.github.io/ink-and-motion/plates.html#paper-hour)
-
-## 留下的白 · 余颤
+末尾两组慢下来。一枚邮票已经被撕走，纸上只留下一排细齿。
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#white">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/white-tremor-mobile.webp">
-  <img src="docs/media/readme/white-tremor.webp" alt="木夹投在蓝墙上，邮票留下细小齿痕。一把微斜的钥匙之后，同一根弦先向上、再向下，最后回到一条直线。">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/after-narrow.webp">
+  <img width="100%" src="docs/media/readme/spreads/after-wide.webp" alt="木夹与邮票撕下后留下的齿痕相对。下一组是斜挂的钥匙与一根琴弦逐渐平息的三次印迹。">
 </picture>
 </a>
 
-《[留下的白](https://yuchi-wang02.github.io/ink-and-motion/#white)》《[余颤](https://yuchi-wang02.github.io/ink-and-motion/#tremor)》
+最初画《镜沿》时，喂给 Gemini 的一幅参考是《夜车》。手记里把两幅图放在一起，也留下了镜子里的眼睛怎样慢慢有了一张脸。[翻原稿与真实提示词](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror) · [读艺术手记《回头看一眼》](ink-and-motion/references/the-eye-returns.md)
 
-## 把视点拉远
+## 当这套画法走出画册
 
-「动物质感太写实了。」第一稿把黑狗背上那片亮光画得很细。到《阶下》，楼梯截去了大半，只剩三层台阶和铺开的一片靛蓝。眼睛先认出阴影的形状，才可能找到里面睡着的狗。
+在演讲里，讲者可以停下来，等听众自己找到镜子里的眼睛。在网页里，读者亲手框住鱼和指尖，决定自己想留住的瞬间。画面进入数据作品以后，原先用来暗示距离的一段空白，也可以有精确的刻度。
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps"><img width="465" src="docs/media/readme/change-of-scale.webp" alt="并排的原稿与入选稿。一只是铺满画面的黑色灵缇，另一只只用几笔米白，蜷在台阶底下。"></a>
+<a href="https://yuchi-wang02.github.io/ink-and-motion/applications/"><img src="ink-and-motion/assets/case/applied-studies.jpg" width="100%" alt="四件可以实际使用的作品。泳池演讲幻灯片、鱼市取景网页、日光年鉴 Tableau 图和中央公园的早晚两张地图。"></a>
 
-**“Crop the steps severely.”** 这是实际发给 Gemini 的一句提示，改的是楼梯在画框里留下多少。同一次反馈还有另一幅回应，镜头贴近沙发，让一只长耳朵垂过边沿。[并看几幅改稿与当时的完整提示词](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps)
+- [《有人来过》· 可编辑 PowerPoint](https://yuchi-wang02.github.io/ink-and-motion/applications/slides/someone-was-here.pptx)。一份带讲者备注的看画练习，从夜车、镜沿和泳池里寻找人的痕迹。
+- [《第二个取景框》· 网页](https://yuchi-wang02.github.io/ink-and-motion/applications/viewfinder/)。移动画上的取景框，把全景和选中的局部存成一张对页。也可以放进自己的图试一次。
+- [《日光年鉴》· Tableau 工作簿](https://yuchi-wang02.github.io/ink-and-motion/applications/tableau/daylight.twbx)。把三座城市的日出与日落放到同一把时间尺上，换一座城市，看白昼如何伸长和收拢。
+- [《公园的两班观察》· 交互数据看板](https://yuchi-wang02.github.io/ink-and-motion/applications/dashboard/)。从纽约中央公园的观察记录出发，看松鼠分布在什么地方，并比较早晚两班记录里同一种行为各占多少。
+
+[打开实例展，看成品和每次设计取舍](https://yuchi-wang02.github.io/ink-and-motion/applications/)
 
 <a name="安装"></a>
 

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The second frame · Ink &amp; Motion</title>
+<meta name="description" content="A movable viewfinder for finding a second composition inside a picture. Save the two views as a print.">
+<link rel="stylesheet" href="studio.css">
+<script src="studio.js" defer></script>
+</head>
+<body>
+<header><a class="wordmark" href="../../">Ink &amp; Motion</a><a href="../">Applied studies</a></header>
+<main>
+<section class="intro"><h1>The second <em>frame</em></h1><p>Look at the whole picture. Move the window until a different detail holds your eye.</p></section>
+<noscript><p>The two viewing controls and PNG export require JavaScript. The complete market print is shown below.</p></noscript>
+<div class="workspace">
+ <figure class="source"><div id="mount"><img id="plate" src="fish-counter.webp" width="944" height="1136" alt="A vermilion sleeve and an open hand approach silver fish in a blue basin."><div id="window" hidden></div></div>
+ <figcaption><span>The whole print</span><span id="subject">At the fish counter</span></figcaption></figure>
+ <figure class="selected"><canvas id="cut" width="960" height="720" role="img" aria-label="Selected detail of the fish counter drawing"></canvas>
+ <figcaption><span>Through the window</span><span>4 : 3</span></figcaption></figure>
+</div>
+<form id="tools" hidden>
+ <fieldset class="sources"><legend>Choose a print</legend><div class="switches">
+ <label><input type="radio" name="subject" value="fish" checked> Fish counter</label>
+ <label><input type="radio" name="subject" value="steps"> Under the steps</label>
+ <label class="open-file">Open your image<input type="file" accept="image/jpeg,image/png,image/webp" id="upload"></label>
+ </div><p id="file-status" role="status"></p></fieldset>
+ <fieldset class="position"><legend>Place the window</legend>
+ <label for="xpos">Across</label><input id="xpos" type="range" min="0" max="100" value="48">
+ <label for="ypos">Down</label><input id="ypos" type="range" min="0" max="100" value="42">
+ <label for="span">Size</label><input id="span" type="range" min="14" max="100" value="50">
+ </fieldset>
+ <div class="export"><button id="save" type="button">Save diptych <span aria-hidden="true">↓</span></button><button id="reset" type="button">Reset window</button></div>
+</form>
+<details><summary>Drawing note · 手记</summary><p>In the full market print, the blue basin is the largest shape. Bring the window toward the fingers. A narrow space opens between the fingertips and the nearest fish. Move it a little farther and the hand disappears altogether.</p><p>取景框决定观看距离。左幅一直保留原图，右幅即时呈现你选中的局部，两个视点可以来回比较。</p><p>Images you open are processed in this browser. A saved diptych carries the credit of the selected print. <a href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/docs/applications/viewfinder/notes.md">Study record</a></p></details>
+</main>
+<footer><a href="../../">Gallery</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/ink-and-motion/ASSET-CREDITS.md">Artwork credits</a></footer>
+</body></html>

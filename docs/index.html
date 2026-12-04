@@ -19,27 +19,39 @@
   <meta name="twitter:image" content="https://yuchi-wang02.github.io/ink-and-motion/media/catalogue/mirror-preview.jpg">
   <link rel="stylesheet" href="gallery.css">
   <script>
-    const legacy = location.hash.slice(1);
-    if (!legacy && new URLSearchParams(location.search).get("edition") === "041") {
-      location.replace("plates.html" + location.search);
-    }
     const rooms = {
       'working-proofs.html': ['flower','wheel','hour'],
       'plates.html': ['opening','works','two-ink-wheel','dock-gestures','shadow-passage','motion-film','paper-hour','paper-shore','crossing','twilight','last-print'],
       'studio.html': ['composition','riders','picture-ideas','waterline-intro','waterline','wire','marks','dock-gap','materials','measures','absence','divider-proof','weekend-proof']
     };
-    for (const [page, anchors] of Object.entries(rooms)) {
-      if (anchors.includes(legacy)) location.replace(page + location.search + location.hash);
+    function restoreLegacyLocation() {
+      const anchor = location.hash.slice(1);
+      if (!anchor && new URLSearchParams(location.search).get('edition') === '041') {
+        location.replace('plates.html' + location.search);
+        return;
+      }
+      for (const [page, anchors] of Object.entries(rooms)) {
+        if (anchors.includes(anchor)) {
+          location.replace(page + location.search + location.hash);
+          return;
+        }
+      }
     }
+    restoreLegacyLocation();
+    window.addEventListener('hashchange', restoreLegacyLocation);
   </script>
+  <link rel="stylesheet" href="works/hour.css">
   <link rel="stylesheet" href="scroll-gallery.css">
+  <script src="works/hour.js" defer></script>
+  <script src="gallery.js" defer></script>
+  <noscript><style>.hour-ear, .tab-hint { display: none; }</style></noscript>
   <script src="scroll-gallery.js" defer></script>
 </head>
 <body class="scroll-edition">
 <a class="skip" href="#collections">Skip to the collection</a>
 <header class="mast">
   <a class="wordmark" href="./">Ink &amp; Motion</a>
-  <nav aria-label="Project"><a href="notebook.html">Notebook</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion#try-the-skill">Use the skill</a></nav>
+  <nav aria-label="Project"><a href="applications/">Applied studies</a><a href="notebook.html">Notebook</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion#try-the-skill">Use the skill</a></nav>
 </header>
 <main id="collections">
   <h1 class="sr">Selected works</h1>
@@ -57,14 +69,14 @@
   <figure class="print"><img src="media/open-air/steps.webp" width="1376" height="768" alt="Three ochre steps cast a long indigo shadow. A small cream dog sleeps inside it." loading="lazy" decoding="async"><figcaption><a href="works/steps.html">Under the steps</a> <span lang="zh-Hans">阶下</span></figcaption></figure>
   <figure class="print"><img src="media/open-air/court.webp" width="1292" height="688" alt="A yellow ball beside the white court line, beside a blue jacket on an empty umpire’s chair." loading="lazy" decoding="async"><figcaption><a href="works/court.html">The night court</a> <span lang="zh-Hans">夜场</span></figcaption></figure>
 </div>
-<div class="spread-row at-the-market">
+<div class="spread-row at-the-market" id="market-and-bank">
   <figure class="print"><img src="media/open-air/fish.webp" width="1550" height="905" alt="A basin of silver fish opposite the small drawing of one fish in a hand." loading="lazy" decoding="async"><figcaption><a href="works/fish.html">Blue at the fish market</a> <span lang="zh-Hans">鱼市的蓝</span></figcaption></figure>
   <figure class="print"><img src="media/open-air/fruit.webp" width="1318" height="709" alt="An orange persimmon at a table edge across from fruit on a cropped blue saucer." loading="lazy" decoding="async"><figcaption><a href="works/fruit.html">Persimmons at the edge</a> <span lang="zh-Hans">桌沿的柿子</span></figcaption></figure>
 </div>
 <div class="spread-row skyline">
   <figure class="print"><img src="media/open-air/grass.webp" width="1792" height="592" alt="A red figure at the top of a green bank, beside a close view of bent grass blades." loading="lazy" decoding="async"><figcaption><a href="works/grass.html">Wind on the bank</a> <span lang="zh-Hans">河堤有风</span></figcaption></figure>
 </div>
-<div class="spread-row eaves-and-film">
+<div class="spread-row eaves-and-film" id="three-skies">
   <figure class="print"><img src="media/open-air/swift.webp" width="1720" height="530" alt="Three skies. A swift clears a red roof, a wingtip crosses a strip of pink, and a low moon hangs above distant hills." loading="lazy" decoding="async"><figcaption><a href="works/eaves.html">Above the eaves</a> <span lang="zh-Hans">屋檐上</span></figcaption></figure>
   <figure class="film-leaf">
   <video controls muted playsinline preload="none" width="656" height="460" poster="media/open-air/eaves-first.webp" aria-label="A six-second silent film of a swift, a passing wingtip and a low moon">
@@ -74,7 +86,12 @@
   <figcaption>Silent film <span>6 s</span></figcaption>
 </figure>
 </div>
-<p class="series-note"><a href="notebook.html#mirror">Open-air drawing notes <span aria-hidden="true">↗</span></a></p>
+<details class="margin-note">
+  <summary>Drawing note <span lang="zh-Hans">· 手记</span></summary>
+  <p>The cuff is a little red mark at the edge of the night bus. In the mirror drawing the same red has spread across a whole wall. Against it, a small patch of forehead makes the eyes belong to someone.</p>
+  <p lang="zh-Hans">夜车的红只够染到袖口。到了镜前，这一点红铺成了整面墙。镜沿露出一点额头，两只眼睛才有了归属。</p>
+  <a href="notebook.html#mirror">See the early drawings and directions to Gemini <span aria-hidden="true">↗</span></a>
+</details>
   </section>
 <section class="series tidal" id="tidal-basin" aria-labelledby="tidal-title">
 <header class="series-heading"><h2 id="tidal-title">At the Tidal Basin</h2><span lang="zh-Hans">潮汐湖</span></header>
@@ -87,8 +104,17 @@
   <figure class="print"><img src="media/plates/dusk.webp" width="1376" height="768" alt="A bicycle saddle breaks the lower-right corner of a blue lake. A pale strip of shore separates it from indigo sky." loading="lazy" decoding="async"><figcaption><a href="plates.html#twilight">Saddle at dusk</a> <span lang="zh-Hans">湖畔暮色</span></figcaption></figure>
   <figure class="print"><img src="media/plates/register.webp" width="1440" height="611" alt="Three impressions of one wheel on cream paper: rust, an offset teal rim, then the dark registered wheel." loading="lazy" decoding="async"><figcaption><a href="plates.html#two-ink-wheel">Two inks, one wheel</a> <span lang="zh-Hans">两色轮印</span></figcaption></figure>
 </div>
-<div class="spread-row hour-leaf">
-  <figure class="print"><img src="media/plates/fold.webp" width="1376" height="768" alt="A paper theatre holds the same two stations at different hours, with a pull-tab on the right." loading="lazy" decoding="async"><figcaption><a href="plates.html#paper-hour">Turn one hour</a> <span lang="zh-Hans">翻过一小时</span></figcaption></figure>
+<div class="spread-row hour-leaf" id="hour-and-paper">
+  <figure class="print" id="paper-hour">
+    <div class="hour-sheet">
+      <img src="media/plates/fold.webp" width="1376" height="768" alt="A paper theatre holds the same two stations at different hours, with a pull-tab on the right." loading="lazy" decoding="async">
+      <span class="hour-tab-ink" aria-hidden="true"></span>
+      <div class="hour-pocket" aria-hidden="true"><i data-pocket="time">3–4 pm</i><span>14th <b data-pocket="west">+17</b></span><span>12th <b data-pocket="east">+1</b></span></div>
+      <button type="button" class="hour-ear" aria-label="Pull the tab to show 4–5 pm" aria-controls="hour-reading"><span aria-hidden="true">→</span></button>
+    </div>
+    <figcaption>Turn one hour <span lang="zh-Hans">翻过一小时</span> <small class="tab-hint">Pull the tab</small></figcaption>
+    <span class="sr" id="hour-reading" aria-live="polite">3–4 pm · 14th Street +17 · 12th Street +1</span>
+  </figure>
   <div class="tide-reading">
   <table>
     <caption>Jefferson Drive <span>March 29, 2025</span></caption>
@@ -103,7 +129,7 @@
   <figure class="print"><img src="media/plates/dividers.webp" width="1376" height="768" alt="The points of brass dividers stand over the two ends of a printed street." loading="lazy" decoding="async"><figcaption>Between two stations <span lang="zh-Hans">分规之间</span></figcaption></figure>
   <figure class="print"><img src="media/plates/bell.webp" width="1376" height="768" alt="Little paper birds open along the diagonal leading away from a green bicycle bell." loading="lazy" decoding="async"><figcaption>The sound of a bell <span lang="zh-Hans">铃声的形状</span></figcaption></figure>
 </div>
-<div class="spread-row material-studies">
+<div class="spread-row material-studies" id="crossings-and-absence">
   <figure class="print"><img src="media/plates/weave.webp" width="1376" height="768" alt="A dark cyclist rides along a pale diagonal woven through a deep blue textile." loading="lazy" decoding="async"><figcaption><a href="plates.html#crossing">Woven crossing</a> <span lang="zh-Hans">挂毯上的骑行者</span></figcaption></figure>
   <figure class="print"><img src="media/plates/cut.webp" width="1376" height="768" alt="A vermilion cyclist follows the yellow curve around a flat blue field." loading="lazy" decoding="async"><figcaption><a href="plates.html#crossing">The cut-paper bend</a> <span lang="zh-Hans">彩纸的弯道</span></figcaption></figure>
   <figure class="print"><img src="media/plates/line.webp" width="1376" height="768" alt="A slender pen line crosses an almost-white page from the distant memorial to the bicycle." loading="lazy" decoding="async"><figcaption><a href="plates.html#crossing">One fine line</a> <span lang="zh-Hans">一根细线</span></figcaption></figure>
@@ -112,7 +138,16 @@
   <figure class="print"><img src="media/plates/cutout.webp" width="1377" height="768" alt="The bare paper forms the wheels and frame of a bicycle inside a dark ink field, above tiny docks and a red person." loading="lazy" decoding="async"><figcaption><a href="plates.html#last-print">The missing bicycle</a> <span lang="zh-Hans">空位 · 镂空</span></figcaption></figure>
   <figure class="print"><img src="media/plates/docks.webp" width="1376" height="768" alt="A row of empty docking posts recedes along the edge of the lake. A pointing hand enters at the left." loading="lazy" decoding="async"><figcaption>Along the docks <span lang="zh-Hans">空位 · 湖岸</span></figcaption></figure>
 </div>
-<p class="series-note"><a href="notebook.html#tidal">Tidal Basin drawing notes <span aria-hidden="true">↗</span></a></p>
+<div class="spread-row last-light" id="the-last-light">
+  <figure class="print"><img src="media/plates/type.webp" width="1376" height="768" alt="Two spoked wheels take the place of the O’s in the words BLOOM BY BIKE. One small blossom sits above the letters." loading="lazy" decoding="async"><figcaption>Bloom by bike <span lang="zh-Hans">花期字样</span></figcaption></figure>
+  <figure class="print"><img src="media/plates/beam.webp" width="1232" height="688" alt="Light from a tiny street lamp cuts a long pale wedge into the dark. The light breaks against a bicycle frame." loading="lazy" decoding="async"><figcaption>Lamplight <span lang="zh-Hans">灯下</span></figcaption></figure>
+</div>
+<details class="margin-note">
+  <summary>Drawing note <span lang="zh-Hans">· 手记</span></summary>
+  <p>In one drawing the wheel touches the dock. In the other there is just enough daylight between them to tell which way the hand is moving. On Jefferson Drive, an hour passes between the two folds. At 12th Street the riders return one more bicycle than they take. An hour later they take twelve more than they return.</p>
+  <p lang="zh-Hans">车轮碰上桩，手还扶着车。隔壁那幅轮胎已经离开，露出一线纸白。再看折页里的十二街站，下午三点这一小时净还一辆，下一小时净借十二辆。</p>
+  <a href="notebook.html#tidal">See the first three compositions <span aria-hidden="true">↗</span></a>
+</details>
   </section>
 <section class="series intervals" id="white" aria-labelledby="white-title">
 <header class="series-heading"><h2 id="white-title">What the white holds</h2><span lang="zh-Hans">留下的白</span></header>
@@ -120,15 +155,27 @@
   <figure class="print"><img src="media/intervals/peg.webp" width="263" height="273" alt="A wooden peg grips a clothesline against a patch of blue wall." loading="lazy" decoding="async"><figcaption>On the line <span lang="zh-Hans">木夹</span></figcaption></figure>
   <figure class="print"><img src="media/intervals/stamp.webp" width="189" height="319" alt="A row of pale scallops is all that remains of a postage stamp." loading="lazy" decoding="async"><figcaption>Where the stamp was <span lang="zh-Hans">齿痕</span></figcaption></figure>
 </div>
-<p class="series-note"><a href="works/white.html">Turn the two leaves <span aria-hidden="true">↗</span></a></p>
+<details class="margin-note">
+  <summary>Drawing note <span lang="zh-Hans">· 手记</span></summary>
+  <p>The peg holds its shape against blue. Across the fold, the stamp has already been lifted. A few teeth at the edge let the eye recover its outline.</p>
+  <p lang="zh-Hans">蓝墙上能一眼认出木夹。对页的邮票已经揭走，看见齿痕，再回头看木夹，才发现两边都留下了一圈空。</p>
+  <a href="works/white.html">Open the facing leaves <span aria-hidden="true">↗</span></a>
+</details>
   </section>
 <section class="series intervals" id="tremor" aria-labelledby="tremor-title">
 <header class="series-heading"><h2 id="tremor-title">After the tremor</h2><span lang="zh-Hans">余颤</span></header>
 <div class="spread-row last-leaf">
   <figure class="print"><img src="media/intervals/key.webp" width="298" height="381" alt="A brass key hangs at a slant on a grey-blue door." loading="lazy" decoding="async"><figcaption>At the door <span lang="zh-Hans">门边</span></figcaption></figure>
-  <figure class="print string-leaf"><div class="three-strings"><img src="media/intervals/vib1.webp" width="271" height="165" alt="A plucked string bows above its two fixed ends." loading="lazy" decoding="async"><img src="media/intervals/vib2.webp" width="271" height="164" alt="The same string dips below the resting line." loading="lazy" decoding="async"><img src="media/intervals/vib3.webp" width="270" height="165" alt="The string comes to rest." loading="lazy" decoding="async"></div><figcaption>Three impressions <span lang="zh-Hans">弦印</span></figcaption></figure>
+  <figure class="print string-leaf"><div class="three-strings strings" id="string-impressions"><img src="media/intervals/vib1.webp" width="271" height="165" alt="A plucked string bows above its two fixed ends." loading="lazy" decoding="async"><img src="media/intervals/vib2.webp" width="271" height="164" alt="The same string dips below the resting line." loading="lazy" decoding="async"><img src="media/intervals/vib3.webp" width="270" height="165" alt="The string comes to rest." loading="lazy" decoding="async"></div><figcaption>Three impressions <span lang="zh-Hans">弦印</span></figcaption>
+  <div class="string-controls" hidden><button type="button" data-strings aria-controls="string-impressions">Play the three impressions</button><button type="button" data-together aria-controls="string-impressions" hidden>View together</button></div>
+  <span id="string-state" class="sr" aria-live="polite"></span></figure>
 </div>
-<p class="series-note"><a href="works/tremor.html">Play the three impressions <span aria-hidden="true">↗</span></a></p>
+<details class="margin-note">
+  <summary>Drawing note <span lang="zh-Hans">· 手记</span></summary>
+  <p>The key hangs crooked. Across the page the ends of the string stay pinned while its middle rises, dips and comes to rest. The last drawing can hold for as long as you like.</p>
+  <p lang="zh-Hans">钥匙还斜着。另一边，两端始终钉在原处，弦的中央先拱起，再落下，第三张终于平了。</p>
+  <a href="works/tremor.html">Open the string study <span aria-hidden="true">↗</span></a>
+</details>
   </section>
 </main>
 <footer class="colophon">
