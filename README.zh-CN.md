@@ -1,6 +1,8 @@
 # Ink & Motion
 
-近处是刚剪齐的黑发。顺着绿镜子的下沿，能看见窄窄的一截额头和一双眼睛。你是从哪里认出，这是同一个人？
+这组插画用细墨线勾轮廓，颜色大块平涂，有时让两层颜色稍稍错开，露出版画套印的边。最初的构图参考来自 makemepulse 向法国漫画家墨比斯（Mœbius）致敬的互动作品《Nomadic Tribe》。我们把这种尺度对比用在潮汐湖的树影里。骑手画得越小，横过路面的影子就越显得辽阔。
+
+组图的编排受日本摄影师川内伦子编辑摄影集的方式启发。两个瞬间可以发生在不同地方，一只伸进画面的手，或是对页上再次出现的轮廓，就能把它们连起来。[工作室创作自述](https://www.makemepulse.com/case-study/nomadic-tribe) · [川内伦子谈编书](https://rinkokawauchi.com/unit/wp-content/uploads/2018/01/2010_RK-SSAW-SS.pdf#page=6)
 
 这是给 Claude、Codex 等视觉助手使用的美术指导 skill。[进展厅往下看](https://yuchi-wang02.github.io/ink-and-motion/) · [四个应用实例](https://yuchi-wang02.github.io/ink-and-motion/applications/) · [用自己的图试一次](#用自己的图试一次) · [English](README.md)
 
@@ -29,17 +31,23 @@
 
 到了潮汐湖，可以留意车轮和锁桩之间。左边正好贴住，右边露出了一线白。有人把车取走了。
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<a name="tidal-motion"></a>
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#two-ink-wheel">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/basin-narrow.webp">
-  <img width="100%" src="docs/media/readme/spreads/basin-wide.webp" alt="借与还的手和枝形树影并置。下方的车轮碰到水面，车座从湖岸一角探出，同一只轮子经三次套印逐渐对齐。">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="docs/media/readme/spreads/basin-narrow.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/readme/spreads/basin-wide.webp">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/motion/wheel-narrow.gif">
+  <img width="100%" src="docs/media/readme/motion/wheel-wide.gif" alt="潮汐湖组图。借还车的手势、树影和湖面静置。右下角赭红与灰青的轮印从错位移到套准。">
 </picture>
 </a>
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#hour-and-paper">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/hour-narrow.webp">
-  <img width="100%" src="docs/media/readme/spreads/hour-wide.webp" alt="同一条街的两个小时，旁边列出两站各自的净还车数。下排并置透过纸张的花枝、黄铜分规，以及车铃边飞起的纸鸟。">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="docs/media/readme/spreads/hour-narrow.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/readme/spreads/hour-wide.webp">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/motion/hour-narrow.gif">
+  <img width="100%" src="docs/media/readme/motion/hour-wide.gif" alt="纸拉耳滑动，折页从下午 3–4 点的 +17、+1 换到 4–5 点的 +26、−12。旁边的表与下排三幅插画留在原位。">
 </picture>
 </a>
 

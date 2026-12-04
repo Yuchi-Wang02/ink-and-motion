@@ -1,6 +1,8 @@
 # Ink & Motion
 
-A black bob fills the foreground. At the edge of the green mirror, a forehead and two eyes come into view. How little of a face does it take to recognize the same person twice?
+Our illustrations use fine ink outlines, broad fields of flat color and the slightly offset edges of two-color prints. We studied scale in *Nomadic Tribe*, makemepulse’s tribute to French comics artist Mœbius. In our Tidal Basin drawings, a tiny red rider makes a tree shadow look immense.
+
+Japanese photographer Rinko Kawauchi’s approach to editing photobooks shaped the way we pair drawings. Two moments from different places can share a spread when a gesture or a contour carries from one page to the next. [The studio on Nomadic Tribe](https://www.makemepulse.com/case-study/nomadic-tribe) · [Kawauchi on making books](https://rinkokawauchi.com/unit/wp-content/uploads/2018/01/2010_RK-SSAW-SS.pdf#page=6)
 
 An illustrated art-direction skill for Claude, Codex and other visual agents. [Walk through the gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Four applied studies](https://yuchi-wang02.github.io/ink-and-motion/applications/) · [Use the skill](#try-the-skill) · [中文](README.zh-CN.md)
 
@@ -29,17 +31,23 @@ The fish seller’s hand and the persimmon sit at the same edge of two different
 
 At the lake, watch the space between the two wheels and their docks. One touches. On the facing page, a sliver of paper shows that somebody has pulled away.
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/#tidal-basin">
+<a name="tidal-motion"></a>
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#two-ink-wheel">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/basin-narrow.webp">
-  <img width="100%" src="docs/media/readme/spreads/basin-wide.webp" alt="Docking hands and a branching shadow. A wheel touches the lake, a seat enters the evening sky and two offset impressions of a wheel settle into one.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="docs/media/readme/spreads/basin-narrow.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/readme/spreads/basin-wide.webp">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/motion/wheel-narrow.gif">
+  <img width="100%" src="docs/media/readme/motion/wheel-wide.gif" alt="Tidal Basin spread. The docking hands, tree shadow and lake stay still as the rust and blue-green wheel impressions at lower right move into register.">
 </picture>
 </a>
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#hour-and-paper">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/readme/spreads/hour-narrow.webp">
-  <img width="100%" src="docs/media/readme/spreads/hour-wide.webp" alt="One street at two hours with both stations’ net trips. Below it, tracing-paper sprigs, brass dividers and the paper birds rising from a bell.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="docs/media/readme/spreads/hour-narrow.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/readme/spreads/hour-wide.webp">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/motion/hour-narrow.gif">
+  <img width="100%" src="docs/media/readme/motion/hour-wide.gif" alt="Pulling the paper tab changes the reading from 3–4 pm (+17, +1) to 4–5 pm (+26, −12). The comparison table and the three drawings below stay in place.">
 </picture>
 </a>
 
