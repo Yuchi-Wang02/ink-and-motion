@@ -29,3 +29,7 @@
 Claude 的自定义技能设置可以上传上面的 ZIP；Claude Code 和 Codex 可以把仓库内层的 `ink-and-motion` 文件夹复制到各自的个人技能目录。然后新开一个会话，直接用中文交代本轮只需构思、改稿还是生成图像。[完整安装命令](README.md#install)
 
 初始参考作品 *Nomadic Tribe* 来自 makemepulse。项目在它的尺度关系、细墨线和手势编排上做了独立研究，后续插画由团队指导 Gemini 生成。[作品制作记录与署名](https://www.awwwards.com/nomadic-tribe-by-makemepulse-wins-site-of-the-month-february.html)
+
+## 许可和图像署名
+
+原创技能说明、团队编写的提示词和脚本使用 [MIT 许可](LICENSE)。案例插画、展示动图与第三方原参考的署名及使用范围单列于[图像说明](ink-and-motion/ASSET-CREDITS.md)。

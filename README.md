@@ -53,3 +53,7 @@ mkdir -p ~/.codex/skills && cp -R ink-and-motion/ink-and-motion ~/.codex/skills/
 ```
 
 Start a new session and ask to use `ink-and-motion`. For any other Agent Skills-compatible client, point it at the directory containing [SKILL.md](ink-and-motion/SKILL.md). The skill uses Markdown and local images. Its optional Python helper only restores the two publisher-hosted references. [Agent Skills specification](https://agentskills.io/specification)
+
+## License and credits
+
+The original skill text, project-authored prompts and scripts use the [MIT License](LICENSE). Separate credits and terms apply to the case images, showcase graphics and the publisher’s reference frames. [Visual credits](ink-and-motion/ASSET-CREDITS.md)

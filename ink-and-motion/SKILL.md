@@ -1,5 +1,6 @@
 ---
 name: ink-and-motion
+license: MIT for project-authored text and scripts. Visual credits and separate image-use terms are in ASSET-CREDITS.md.
 description: Art-direct illustrations and small interactions from visual references. Use to continue the Nomadic Tribe-inspired ink-and-paper house style, translate feedback into a controlled image edit, choose motion a drawing can support, or learn a different visual style from examples.
 ---
 
@@ -25,3 +26,5 @@ Start with the reader and the scene. What should someone see first? What should 
 For motion, identify the fixed point, moving edges and final still. For interaction, add the gesture, the state it selects and what the reader learns. If the contours do not meet or a moving layer would expose missing artwork, use a smaller movement, choose a cut or specify the required redraw. A diptych can already communicate a complete action.
 
 For a data story, put verified values, dates and units on the selected states in code or in the charting tool. The generated image supplies the scene. During a continuous drag, distinguish graphical movement from observations that exist only at the endpoints. Check gesture, endpoint and readout in the implemented artifact before describing it as working.
+
+[MIT license and visual credits](ASSET-CREDITS.md)
