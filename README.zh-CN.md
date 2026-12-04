@@ -1,62 +1,47 @@
-# Ink & Motion 绘画与动效指导
+# Ink & Motion
 
-把你选中的底稿交给 Claude 或 Codex，让它指出哪一处抢走了视线、怎样验证局部修改，或把纸上的动作做成真的能用手操作的作品。
+给 Claude、Codex 等视觉代理用的美术指导 skill。适合这样一个时刻：图里已经画出了提示词要求的所有东西，你却说不出它究竟想让人看见什么。
 
-**[翻开互动画册](https://yuchi-wang02.github.io/ink-and-motion/plates.html)** · [下载安装包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip) · [新旧版实测](docs/field-test/README.md) · [English](README.md)
+**[打开构图研究](https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition)** · [下载安装包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip) · [English](README.md)
 
-[![深色油墨里留着一辆纸白的自行车。左下角，红衣人站在很小的一排车桩旁。](docs/media/bicycle-in-ink.jpg)](https://yuchi-wang02.github.io/ink-and-motion/plates.html#absence)
+<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/composition-spread-mobile.jpg">
+  <img alt="同一段骑行有两种画法。左图是樱花岸边的骑手；右图中，岸线像一张纸从水面掀起，成了小骑手脚下的路。" src="docs/media/composition-spread.jpg">
+</picture>
+</a>
 
-最初画“空位”时，画的是一排空车桩。再画一次，一辆车成为墨色里恰好缺掉的形状。翻到末章可以并看两稿。前三章里，车篮的一根线接向远岸，轮毂在套印中保持不动，同一条街上的两站随时段改变。[水线](https://yuchi-wang02.github.io/ink-and-motion/plates.html#waterline) · [印痕](https://yuchi-wang02.github.io/ink-and-motion/plates.html#marks) · [量度](https://yuchi-wang02.github.io/ink-and-motion/plates.html#measures) · [空位](https://yuchi-wang02.github.io/ink-and-motion/plates.html#absence)
+两幅画都在讲华盛顿的春天。前一幅里，骑手沿着湖边的路走。后一幅里，**湖岸从水面掀起来，自己成了那条路**。红衣骑手小到只剩一笔，却让人认出那道翘起的粉色究竟是什么。
 
-## 从手里的问题进去
+## 我们最初卡在哪里
 
-| 你想做什么 | 先玩哪一个 | 可以这样提问 |
-| --- | --- | --- |
-| 只改一幅画里最抢眼的东西 | [拖开花朵前后的对照线](https://yuchi-wang02.github.io/ink-and-motion/#flower) | “指出竞争视线的边缘，选一处修改，告诉我怎样检查已选的骑手有没有被改动。” |
-| 让已有的画动得有理由 | [逐格看三次车轮套印](https://yuchi-wang02.github.io/ink-and-motion/#wheel) | “轮毂固定，哪层墨先走？什么条件下应保留静帧？” |
-| 把叙事交给读者操作 | [拉纸耳，翻过一小时](https://yuchi-wang02.github.io/ink-and-motion/#hour) | “直接做两个真实状态，再试轻触、完整拖动和拉回原位松手。” |
+第一稿画了右上角的花枝、远处的纪念堂、近处停着的红车。把车遮住，湖景仍然完整。后来让镜头贴到背着包的骑手身后，画面有了速度；再把镜头拉远，绿衣骑手和整辆车都能看清。两次调整各有作用，讲的依旧是“有人在樱花季沿湖骑车”。当时觉得画面有模板味，就是从这里来的。三张原稿可以直接对照。[看初稿、近景和远景](https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition)
 
-## 我们怎样实测这个版本
+转向发生在读 *Nomadic Tribe* 的两张原参考时。一张让我们看到，一个孤立的轮廓就能撑住大片颜色；另一张让很小的人物交代周围形体有多大。我们把这两点用在“骑手经过翘起的湖岸”这个动作上。路下面露出的一线天光说明纸边已经离开水面。到了这一步，局部的大小、远景的落点才值得微调。[原始参考](ink-and-motion/references/source-frames.md) · [当时实际提交给 Gemini 的提示词](ink-and-motion/references/prompt-history.md)
 
-同一张原图、同一个夜渡题目。旧版和新版分别写提示词，在两个全新的 Gemini 对话里各生成一次，保留第一次结果。
+**带自己的图开始**
 
-![夜渡船票的两个实测版本，左为旧版，右为新版候选。](docs/field-test/ferry-pair.jpg)
+> 用 Ink & Motion 看这份简报和生成的第一稿。先告诉我它现在讲的是什么，画面里哪两处让你这么判断。为我真正想讲的事提出两个不同的构图。每个构图里，观众会发现什么？如果拿掉一个东西，这个发现还成立吗？选一稿，写成能直接画出来的提示词。
 
-匿名评图时，评审从右图票尖与手掌之间的暗色空隙读出了“还在等票”的动作。左图的窗口更小，纸弯得更可信。另一次用真实浏览器手势测试两份票根网页，发现二者都误判了折返松手。实测页保留了原始提示、出图、能玩的网页以及后续验证。[看实测与不足](docs/field-test/README.md)
+## 同一个思路怎样走进其他作品
 
-## “花太大了”是怎样改到对味的
-
-我们想让眼睛先沿岸线走，再发现小骑车人。第一次要求把花头的宽和高缩到原来的 75%。第二次同时上传底图与带青色边界线的草图，并告诉 Gemini，第一张负责整幅画，第二张只管这一朵花的大小和位置。这样一来，花的右边缘有了可见的目标，已选中的岸线弧度和远处圆顶也有依据可以保住。
-
-![同一幅画的四步对照，依次为底图、按比例缩花的第一稿、标出边界的指引图和选定稿。](docs/media/blossom-edit.gif)
-
-## 安装后试这两句话
-
-> **沿这个画风继续。** 画面换成开演前的地下剧场。给我两个能画出来的构图，说明第一眼和第二眼各看到什么，再为其中一个写 Gemini 提示词。先停在构思。
-
-> **另学一种风格。** 我会附两张新参考。先说三个你能在图上指给我的事实，再用同一个剧场试两种不同的构图。把新风格单独记录。
-
-| 想知道什么 | 打开哪一份 |
+| 作品 | 看哪一处 |
 | --- | --- |
-| 最初喂给 Gemini 哪两张图，它们各教会了什么？ | [两张原始参考图的出处、图像链接与取回方式](ink-and-motion/references/source-frames.md) |
-| 为什么第一批稿像春游明信片，什么时候画面有了自己的想法？ | [十条真实封面与修订提示词](ink-and-motion/references/prompt-history.md) |
-| 哪张值得动，哪张静置反而有力？ | [五幅动效研究和给 Gemini 的复盘问题](ink-and-motion/references/motion-studies.md) |
-| 怎样让手势、纸拉耳和留白真的参与讲故事？ | [第二册五个方向、六幅纸剧场研究](ink-and-motion/references/paper-studies.md) |
-| 除了小花，还能拿哪张图做下一轮的参考？ | [以图选构图](ink-and-motion/references/choose-a-plate.md) · [揭印、车篮和引导图，附三条真实提示词](ink-and-motion/references/print-room.md) |
-| 以后学摄影、排版或另一套画风，怎么重新开始？ | [学习另一种风格](ink-and-motion/references/learn-a-style.md) |
+| [借与还的手势](https://yuchi-wang02.github.io/ink-and-motion/plates.html#dock-gap) | 两辆车都朝着桩。右边车轮与锁桩之间露出的一线纸白，让人读出“已经拉开”。两张静置就够了。 |
+| [翻过一小时](https://yuchi-wang02.github.io/ink-and-motion/plates.html#measures) | 同一棵树、同一排车桩，拉一下就能发现 12 街站从净流入变成净流出。画面给读者一个比较的动作。 |
+| [空位](https://yuchi-wang02.github.io/ink-and-motion/plates.html#absence) | 先看一排空车桩，再看深色油墨里被挖掉的一辆自行车。第二张让缺席的东西决定了整页的形状。 |
+| [湖畔暮色与车篮](https://yuchi-wang02.github.io/ink-and-motion/plates.html#wire) | 桃色远岸碰到篮角，再斜穿网眼。初稿、位置草图和修改稿可以并看，也能看见还有哪一段线没有接上。 |
 
-Claude 的自定义技能设置可以上传上面的 ZIP；Claude Code 和 Codex 可以把仓库内层的 `ink-and-motion` 文件夹复制到各自的个人技能目录。然后新开一个会话，直接用中文交代本轮只需构思、改稿还是生成图像。[完整安装命令](README.md#install)
+换题材时，可以用自己的参考图重新学习形体、尺度和叙事。选定构图后，再决定该保留静帧、做套印，还是让读者操作。挂毯、彩纸、线描、字海报和后续图稿都保留在画册里。[从作品选参考](ink-and-motion/references/choose-a-plate.md) · [学习其他风格](ink-and-motion/references/learn-a-style.md) · [构图工作法](ink-and-motion/references/from-ingredients-to-a-scene.md)
 
-初始参考作品 *Nomadic Tribe* 来自 makemepulse。项目在它的尺度关系、细墨线和手势编排上做了独立研究，后续插画由团队指导 Gemini 生成。[作品制作记录与署名](https://www.awwwards.com/nomadic-tribe-by-makemepulse-wins-site-of-the-month-february.html)
+## 怎样验证
 
-## 外部 skill 实跑
+把改过的 skill 交给新会话，给它一项与单车无关的任务：雨夜闭馆后还书。它提出从还书槽里看书刚离开指尖，也提出从地上的湿脚印倒推人刚来过。两稿让读者发现事情的方式不同。[完整任务、第一张 Gemini 实画与复盘](docs/field-test/composition-transfer.md)
 
-Anthropic 的 frontend-design 和 Emil Kowalski 的 gestures 各自做了同一道船票交互题。Impeccable 和 Ink & Motion 独立评审了同一组手机、桌面截图。Emil 的船票拖到一半时，旧数值会紧挨新时段。这让我们给自己的纸剧场加了一项检查：手指按住时，读者能否把每个数字配回正确的一小时？[外部实跑与迁移实验](docs/field-test/external/README.md) · [试新的纸剧场](https://yuchi-wang02.github.io/ink-and-motion/field-test/external/transfer-theatre.html)
+新旧两版先做了同一道夜渡船票题，在两个新 Gemini 会话里各取第一张结果。我们还实际运行了 Anthropic 的 frontend-design、Emil Kowalski 的 gestures 和 Impeccable。一次浏览器测试里，拖到半程时旧票的 **+5** 紧挨新时段。这个发现变成了 skill 的验收项，随后又在原来的共享单车纸剧场上验证。实验记录保留了各版的长处、误读和复测结果。[新旧版实跑](docs/field-test/README.md) · [三个外部 skill 实跑](docs/field-test/external/README.md) · [七个仓库的调研](docs/design-skill-benchmarks.md)
 
-## 调研怎样用进 skill
+## 安装与署名
 
-我们逐份看了七个 GitHub 仓库的具体说明、实现与展示，并将视觉感知和叙事研究写成实际观察与验收问题。仓库 Star 为调研当天整个仓库的读数。[高星项目调研](docs/design-skill-benchmarks.md) · [视觉感知与叙事](ink-and-motion/references/perception-and-narrative.md) · [动效落地](ink-and-motion/references/motion-to-production.md) · [局部改稿测量](ink-and-motion/references/check-a-local-edit.md)
+在支持自定义技能的 Claude 环境中，可上传开头的 ZIP。Claude Code 或 Codex 可将仓库内层的技能目录复制到个人技能目录；安装后新开会话即可用中文调用。[完整安装命令](README.md#install)
 
-## 许可和图像署名
-
-原创技能说明、团队编写的提示词和脚本使用 [MIT 许可](LICENSE)。案例插画、展示动图与第三方原参考的署名及使用范围单列于[图像说明](ink-and-motion/ASSET-CREDITS.md)。
+原参考作品 *Nomadic Tribe* 来自 makemepulse。原创技能说明、团队编写的提示词和脚本使用 MIT。案例插画、展示图与第三方参考分别署名。[作品制作记录](https://www.awwwards.com/nomadic-tribe-by-makemepulse-wins-site-of-the-month-february.html) · [许可](LICENSE) · [图像署名](ink-and-motion/ASSET-CREDITS.md)

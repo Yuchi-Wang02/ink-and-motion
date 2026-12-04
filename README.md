@@ -1,61 +1,44 @@
 # Ink & Motion
 
-An art-direction skill for Claude, Codex and other Agent Skills clients. Show it a drawing you want to keep. Ask it to fix the reading order, test a local edit, or build a physical interaction that holds up under a real finger.
+An art-direction skill for Claude, Codex and other visual agents. Use it when a drawing contains everything in the brief and you still cannot say what the picture is trying to show.
 
-**[Enter the illustrated reading room](https://yuchi-wang02.github.io/ink-and-motion/plates.html)** · [Install the skill](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip) · [Open the field test](docs/field-test/README.md) · [中文](README.zh-CN.md)
+**[Open the composition study](https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition)** · [Install the skill](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip) · [中文](README.zh-CN.md)
 
-[![A paper-white bicycle is held inside a field of blue-black ink. A red figure waits by the tiny docks below.](docs/media/bicycle-in-ink.jpg)](https://yuchi-wang02.github.io/ink-and-motion/plates.html#absence)
+<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition">
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/media/composition-spread-mobile.jpg">
+  <img alt="Two drawings of the same ride. A cyclist follows a Washington waterfront path in the first. In the second, the shore lifts off the water as a paper road carrying a tiny rider." src="docs/media/composition-spread.jpg">
+</picture>
+</a>
 
-A dock can be drawn as a row of empty posts or as a bicycle-shaped hole in the ink. Open the last spread and compare the two. In the earlier chapters, a basket wire meets the distant shore, a wheel registers across three impressions and two stations change across one hour. [Waterline](https://yuchi-wang02.github.io/ink-and-motion/plates.html#waterline) · [Marks](https://yuchi-wang02.github.io/ink-and-motion/plates.html#marks) · [Measures](https://yuchi-wang02.github.io/ink-and-motion/plates.html#measures) · [Absence](https://yuchi-wang02.github.io/ink-and-motion/plates.html#absence)
+In the first picture the cyclist follows a path beside the water. In the second, the shoreline lifts off the lake and **becomes the road**. The tiny rider on the raised edge tells you how to read that impossible shape.
 
-## Try a decision in the artwork
+## How we got there
 
-| Open the live study | What to do | Ask the skill |
-| --- | --- | --- |
-| [Edit a plate](https://yuchi-wang02.github.io/ink-and-motion/#flower) | Move the curtain across the flower; switch on the marked guide. Track what happens to the shoreline and rider. | “Which edge competes with my subject? Protect one relationship and change one thing.” |
-| [Choreograph the ink](https://yuchi-wang02.github.io/ink-and-motion/#wheel) | Step through the three impressions. The axle should hold its position as the colored ink registers. | “Which pixels can move, what stays still, and where does this animation stop?” |
-| [Ship the interaction](https://yuchi-wang02.github.io/ink-and-motion/#hour) | Pull the tab through an hour. The street stays put while one stop changes direction. Try it with a keyboard, too. | “Build both states. Test a tap, a full pull, and a pull released back at its starting point.” |
+Our first prompt specified the blossoms, the Washington landmark, a shared bicycle, the paper and the engraving. The result could illustrate a spring travel guide. Cover the parked bicycle and the landscape still feels complete. In a later draft we put the viewer just behind a rider with a backpack. Then we pulled the camera back until the entire bicycle was easy to see. Those choices changed the sense of speed and distance. Both frames still told the story of a scenic ride. [See the three actual early pictures](https://yuchi-wang02.github.io/ink-and-motion/plates.html#composition)
 
-## What actually changed in v0.2
+Two reference frames from makemepulse’s *Nomadic Tribe* gave us a different starting point. A solitary shape could hold a broad field of color. A very small figure could give a much larger form its scale. We put those observations to work in one sentence about the lifted shore and its rider. A sliver of daylight beneath the pink edge makes the lift legible. Only once that scene worked did we adjust individual details. [Original references](ink-and-motion/references/source-frames.md) · [Prompts in their actual order](ink-and-motion/references/prompt-history.md)
 
-We gave the previous skill and the candidate the same night-ferry brief. Independent Codex sessions wrote the prompts; fresh Gemini chats received the same reference image. These are their first results, in order.
+**Try it on your own draft**
 
-![Two first-pass night ferry illustrations produced from the same reference, with the orange ticket and the waiting hand.](docs/field-test/ferry-pair.jpg)
+> Use Ink & Motion. Here is my brief and the image it produced. What story does it currently tell? Point to the visible evidence. Give me two different compositions for the story I want. For each, what would the reader discover, and what single removal would make that discovery disappear? Write the next image prompt for the stronger choice.
 
-A masked reviewer found the separation between the ticket and waiting palm easier to read in the candidate. The earlier image gave the stronger booth opening and a more convincing bend in the paper. In a separate working-ticket task, real browser input found a drag reversal both initial builds mishandled. The report includes the actual prompts, first images, playable builds and follow-up run. [Inspect the evidence](docs/field-test/README.md)
+## When the idea changes the picture
 
-## One flower took two revisions
-
-The intended reading was shoreline, then rider, then flower. The first attempt asked Gemini to shrink the flower head to **75% of its current width and height**. On the next pass we supplied two images. The finished drawing governed the art. A rough thumbnail with a teal mark governed only the flower's size and position.
-
-![Four recorded stages of a single edit: the drawing, the numerical request, a rough size guide, and the selected revision.](docs/media/blossom-edit.gif)
-
-[See the original instruction and both results](ink-and-motion/references/prompt-history.md) · [Inspect the marked guide](ink-and-motion/assets/case/gemini_bloom_scale_guide.jpg)
-
-## Try it in one minute
-
-Attach a drawing you have already selected. Ask your agent:
-
-> Use ink-and-motion. The foreground object wins my attention before the person does. Tell me what makes that happen in this image. Write one edit prompt that changes the reading order while preserving the features I chose. Stop at the prompt.
-
-For a new direction, attach two different references and ask:
-
-> Learn these as a separate style. Give me three observations I could point to in the images, then propose two compositions for a scene in a backstage dressing room. Tell me what I would see first in each.
-
-The instructions work with image-capable agents. Image generation uses the generator or browser session you choose. The reference study, prompt writing and comparisons can also be done without running a model API.
-
-## What the case shows
-
-| Open this | Study this decision |
+| In the work | The decision you can inspect |
 | --- | --- |
-| [The two source frames](ink-and-motion/references/source-frames.md) | A blue flower in a green field and tiny figures beside crystals. Includes links to the publisher's original JPEGs and a way to verify the exact inputs. |
-| [Ten cover and revision prompts](ink-and-motion/references/prompt-history.md) | Follow the first rider, the lifted shoreline, the distant dome, two flower edits and the closing plate. |
-| [Five motion studies](ink-and-motion/references/motion-studies.md) | The rim crossed several ripples. The team kept a small contact ripple. The aligned wheel impressions supported a much more precise motion. |
-| [Six paper-theatre studies](ink-and-motion/references/paper-studies.md) | A folded page holds the street fixed while time changes. A bicycle-shaped opening makes an absence visible. |
-| [Choose a plate](ink-and-motion/references/choose-a-plate.md) · [Three new Gemini plates and their prompts](ink-and-motion/references/print-room.md) | Start with a hand, a shoreline, a printed wheel or a later material study. Follow the actual wire-to-shore guide and compare the revised point of contact. |
-| [Learn another style](ink-and-motion/references/learn-a-style.md) | Calibrate on new evidence, make one controlled change, and test the result on another subject. |
+| [Borrowing and returning](https://yuchi-wang02.github.io/ink-and-motion/plates.html#dock-gap) | Two wheels face their docks. A narrow strip of paper between one wheel and its dock makes the action readable. View both figures at rest. |
+| [An hour at the same stations](https://yuchi-wang02.github.io/ink-and-motion/plates.html#measures) | Pull the hour forward. The street remains recognizable while one station changes sign. Hold halfway and check which hour owns each number. |
+| [A missing bicycle](https://yuchi-wang02.github.io/ink-and-motion/plates.html#absence) | A row of empty docks becomes a bicycle-shaped opening in dark ink. The missing object gives the page its outline. |
+| [The evening wire](https://yuchi-wang02.github.io/ink-and-motion/plates.html#wire) | Follow a strip of evening light to the basket. Compare the first drawing, the junction marked on the guide and the line Gemini drew through the mesh. |
 
-The built-in visual study is an independent interpretation of *Nomadic Tribe* by makemepulse. It pairs 21 recorded image prompts with the decisions made after looking at the results. The original prompts retain historical model names and wording. [Making-of and artist credits](https://www.awwwards.com/nomadic-tribe-by-makemepulse-wins-site-of-the-month-february.html)
+For another subject or art form, attach your own references and ask what makes their scenes work. The skill can carry a chosen direction into stills, motion and working controls, or start a separate style study. [Choose among the plates](ink-and-motion/references/choose-a-plate.md) · [Learn a new style](ink-and-motion/references/learn-a-style.md) · [Art-direction workflow](ink-and-motion/references/from-ingredients-to-a-scene.md)
+
+## What we actually tested
+
+A fresh session used the revised composition workflow on an after-hours library return. It proposed two points of view: a book hanging between a fingertip and a chute, and the wet footprints of someone who already left. [See the brief, first Gemini image and observed defect](docs/field-test/composition-transfer.md)
+
+We ran the old and revised skills on a night-ferry brief, sent their prompts to fresh Gemini chats and kept both first images. We also ran Anthropic frontend-design, Emil Kowalski’s gestures and Impeccable on working pages or screenshots. A halfway drag exposed an outgoing **+5** beside an incoming hour. That observation became a browser check in the skill. The reports preserve the outputs, failures and follow-up on the original bicycle artwork. [Matched field test](docs/field-test/README.md) · [Three external skill runs](docs/field-test/external/README.md) · [Seven-repository research notes](docs/design-skill-benchmarks.md)
 
 ## Install
 
@@ -73,14 +56,6 @@ mkdir -p ~/.codex/skills && cp -R ink-and-motion/ink-and-motion ~/.codex/skills/
 
 Start a new session and ask to use `ink-and-motion`. For any other Agent Skills-compatible client, point it at the directory containing [SKILL.md](ink-and-motion/SKILL.md). The installed skill uses Markdown and local images. Optional Python helpers restore the two publisher-hosted references and compare registered revisions. The comparison helper uses Pillow; ordinary prompting has no runtime dependency. [Agent Skills specification](https://agentskills.io/specification)
 
-## We ran other design skills on the same work
+## Sources and license
 
-Anthropic’s frontend-design and Emil Kowalski’s gestures each built a ticket from our ferry brief. Impeccable and Ink & Motion critiqued the same desktop and phone screenshots. Halfway through Emil’s drag, a correct **+5** from the outgoing sheet could be read alongside the incoming hour. That frame changed the acceptance test in this skill. The new paper-theatre run uses the original bicycle illustration and keeps both station values with their hour while the reader holds the tab. [External runs and follow-up](docs/field-test/external/README.md) · [Try the theatre](https://yuchi-wang02.github.io/ink-and-motion/field-test/external/transfer-theatre.html)
-
-## What informed the update
-
-We inspected seven repositories at pinned commits, including Impeccable, UI UX Pro Max, Emil Kowalski’s skills, Remotion and Scrollama. The implementation notes translate perception and narrative research into concrete choices about reading order, grouping and state changes. [Repository study and observed star counts](docs/design-skill-benchmarks.md) · [Perception and narrative](ink-and-motion/references/perception-and-narrative.md) · [Motion handoff](ink-and-motion/references/motion-to-production.md) · [Compare a local edit](ink-and-motion/references/check-a-local-edit.md)
-
-## License and credits
-
-The original skill text, project-authored prompts and scripts use the [MIT License](LICENSE). Separate credits and terms apply to the case images, showcase graphics and the publisher’s reference frames. [Visual credits](ink-and-motion/ASSET-CREDITS.md)
+The built-in ink-and-paper study began with *Nomadic Tribe* by makemepulse. Original skill text, project-authored prompts and scripts use MIT. The case illustrations, visual proofs and publisher reference frames carry their own credits and terms. [Original making-of](https://www.awwwards.com/nomadic-tribe-by-makemepulse-wins-site-of-the-month-february.html) · [MIT license](LICENSE) · [Visual credits](ink-and-motion/ASSET-CREDITS.md)
