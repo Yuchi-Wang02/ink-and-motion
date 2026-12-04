@@ -1,279 +1,78 @@
 <!doctype html>
 <html lang="en">
 <head>
-<script>
-  const exhibitionPaths = ['opening','works','two-ink-wheel','dock-gestures','shadow-passage','motion-film','paper-hour','paper-shore','crossing','twilight','last-print'];
-  const studioPaths = ['composition','riders','picture-ideas','waterline-intro','waterline','wire','marks','dock-gap','materials','measures','absence'];
-  const start = location.hash.slice(1);
-  if (!start || exhibitionPaths.includes(start)) location.replace("plates.html" + (location.search || "?edition=041") + location.hash);
-  else if (studioPaths.includes(start)) location.replace("studio.html" + location.search + location.hash);
-</script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f6f2e8">
-<title>Working proofs · Ink &amp; Motion</title>
-<meta name="description" content="Try three small art-direction decisions. Wipe between two flower edits, register a wheel in three impressions, and pull a paper tab to read an hour.">
-<meta property="og:title" content="Ink &amp; Motion · Working proofs">
-<meta property="og:description" content="Move a paper edge. Reveal the change in the drawing.">
-<meta property="og:image" content="https://yuchi-wang02.github.io/ink-and-motion/media/cover.jpg">
-<script>document.documentElement.classList.add('js');</script>
-<style>
-:root{--paper:#f7f3e9;--ink:#322936;--sub:#625965;--line:#c8beb3;--plum:#5c3847;--red:#9e3e36;--link:#6e3948;--display:"Baskerville","Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:"Helvetica Neue",Arial,sans-serif;--mono:"SFMono-Regular",Consolas,monospace;color-scheme:light}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 var(--sans)}a{color:var(--link);text-underline-offset:.22em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}button,input{font:inherit}button{color:var(--ink)}button,a,input{touch-action:manipulation}button:focus-visible,a:focus-visible,[role=slider]:focus-visible{outline:3px solid #235d76;outline-offset:3px}button{cursor:pointer}h1,h2,h3,p,figure,blockquote{margin:0}img{display:block;width:100%;height:auto}.wrap{width:min(1536px,100%);margin:auto;padding-inline:clamp(18px,4.5vw,80px)}.mast{display:flex;justify-content:space-between;align-items:center;min-height:76px;border-bottom:1px solid var(--ink);gap:16px}.wordmark{font:italic clamp(26px,3.4vw,45px)/1 var(--display);letter-spacing:-.065em;color:var(--ink);text-decoration:none}.mastnav{display:flex;align-items:center;gap:22px}.mastnav a{font-size:14px;text-decoration:none}.mastnav .install{background:var(--ink);border:1px solid var(--ink);color:var(--paper);padding:9px 16px;border-radius:50px}.mastnav .install:hover{background:var(--plum)}
-.spread-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:clamp(18px,2.4vw,36px) 0 10px}.spread-heading h1{font:normal clamp(39px,5.7vw,88px)/1 var(--display);letter-spacing:-.067em}.spread-heading .colophon{font:italic clamp(13px,1.5vw,20px)/1.2 var(--display);color:var(--sub)}
-.study-nav{display:flex;gap:clamp(12px,3.3vw,52px);margin:10px 0 clamp(20px,2.5vw,43px);border-bottom:1px solid var(--line)}.study-nav a{display:inline-flex;align-items:center;min-height:42px;gap:8px;font:600 clamp(13px,1.06vw,16px)/1.2 var(--sans);color:var(--sub);text-decoration:none;padding:0 1px 8px;position:relative}.study-nav a:before{content:"";width:7px;height:7px;border:1px solid var(--sub);border-radius:50%;flex-shrink:0}.study-nav a[aria-current=page]{color:var(--red)}.study-nav a[aria-current=page]:before{background:var(--red);border-color:var(--red)}.study-nav a[aria-current=page]:after{position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--red);content:""}
-.study{margin-bottom:45px}.js .study:not(.active){display:none}.layout{display:grid;grid-template-columns:minmax(0,2.65fr) minmax(221px,1fr);gap:clamp(22px,3vw,50px);align-items:start}.art{aspect-ratio:1280/714;width:100%;position:relative;isolation:isolate;overflow:hidden;border:1px solid #9d8e87;background:#eee5d3}.art>img{width:100%;height:100%;object-fit:fill}.caption{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:10px 0 12px;color:var(--sub);font:13px/1.45 var(--sans)}.count{font:11px/1.5 var(--mono);letter-spacing:.03em;white-space:nowrap}.title{font:500 clamp(32px,4.1vw,64px)/.98 var(--display);letter-spacing:-.06em;max-width:11ch}.lede{margin-top:clamp(12px,1.4vw,22px);font-size:clamp(14px,1.13vw,18px);line-height:1.55;color:#4a414c}.tools{padding-top:clamp(15px,2vw,32px);margin-top:clamp(14px,1.8vw,25px);border-top:1px solid var(--line)}.tool-label{display:block;font:italic 18px/1.25 var(--display);margin-bottom:9px}.choices{display:flex;gap:6px;flex-wrap:wrap}.choices button,.play{font:600 13px/1.15 var(--sans);border:1px solid #a89b96;border-radius:3px;padding:8px 10px;min-height:36px;background:transparent}.choices button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}button:hover{border-color:var(--ink)}.read{font:13px/1.5 var(--sans);color:var(--sub);margin:12px 0 0;min-height:3em}.source{display:inline-block;font:600 13px/1.4 var(--sans);margin-top:15px}.source:after{content:" ↗"}
-.wipe{cursor:ew-resize;touch-action:pan-y;--split:19%}.wipe.dragging{touch-action:none}.wipe .over{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0);user-select:none;pointer-events:none}.wipe:focus-visible{outline-offset:2px}.wipe img{pointer-events:none;user-select:none}.seam{pointer-events:none;position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:var(--paper);box-shadow:1px 0 2px #30273580;transform:translateX(-50%)}.seam b{position:absolute;top:68%;left:0;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;color:var(--paper);background:var(--ink);border:1px solid var(--paper);display:grid;place-items:center;font:normal 20px/1 var(--sans)}.seam b i{font-style:normal;letter-spacing:1px}.corner-label{position:absolute;bottom:11px;background:#f7f3e9eb;color:var(--ink);padding:3px 7px;font:10px/1.4 var(--mono);border:1px solid #675b62a1;pointer-events:none}.corner-label.left{left:11px}.corner-label.right{right:11px}.text-buttons{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px}.text-buttons button{background:transparent;border:0;border-bottom:1px solid #93878b;border-radius:0;padding:2px 0;color:var(--link);font:13px/1.6 var(--sans)}.text-buttons button:hover{border-color:var(--ink)}
-.wheel-stage{background:#fcf6e1;display:grid;align-items:stretch;cursor:ew-resize;touch-action:pan-y}.wheel-stage>img{position:absolute;object-fit:contain;width:100%;height:100%;padding:1.5% 0;user-select:none;pointer-events:none}.wheel-stage:before,.wheel-stage:after{content:"";position:absolute;top:50%;width:5%;height:1px;background:#8e7d68;pointer-events:none}.wheel-stage:before{left:3%}.wheel-stage:after{right:3%}.wheel-index{font:italic 20px/1 var(--display);position:absolute;top:16px;left:18px;color:#65533e;pointer-events:none}.wheel-rule{position:absolute;bottom:5%;left:10%;right:10%;height:2px;background:#9e8b74;pointer-events:none}.wheel-rule i{width:13px;height:13px;border:2px solid var(--paper);border-radius:100%;position:absolute;top:1px;left:var(--pin);transform:translate(-50%,-50%);background:var(--red);box-shadow:0 0 0 1px var(--red)}.play{background:var(--paper);border-radius:30px;margin-top:10px;display:inline-flex;align-items:center;gap:6px}.play:before{content:"▶";font-size:10px}.play[data-playing=true]:before{content:"■"}.play:disabled{opacity:.65}
-.theatre .ear{position:absolute;left:90.2%;top:49.8%;transform:translate(calc(-50% + var(--pull,0px)),-50%);min-width:44px;width:10%;min-height:44px;height:12%;background:transparent;border:none;border-radius:4px 40% 40% 4px;font:italic clamp(16px,2.3vw,32px)/1 var(--display);color:#6a3d43;touch-action:none;cursor:grab}.ear:active{cursor:grabbing}.ear:hover{background:#ead2af50}.theatre[data-late=true] .ear{color:#2a5350}.ledger{position:absolute;left:48.4%;top:50%;transform:translate(-50%,-50%);width:18%;font:500 clamp(10px,1.5vw,23px)/1.15 var(--display);text-align:center;color:#402e36}.ledger span,.ledger b{display:block}.ledger .time{font-weight:normal;white-space:nowrap;font-style:italic;margin-bottom:.4em}.ledger b{font-size:.93em;padding:.08em 0}.theatre:after{content:"";height:2px;width:12%;position:absolute;top:70.5%;left:19%;background:#915346;pointer-events:none}.theatre[data-late=true]:after{left:64.5%;background:#41716e}
-.footer{border-top:1px solid var(--ink);padding:17px 0 27px;display:flex;justify-content:space-between;gap:18px;color:var(--sub);font:13px/1.5 var(--sans)}.footer a{white-space:nowrap}.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}.no-js{padding:12px 0;color:var(--sub)}
-@media (min-width:1550px){.wrap{padding-inline:55px}}
-@media (max-width:850px){.layout{grid-template-columns:minmax(0,2fr) minmax(195px,1fr);gap:19px}.mast{min-height:65px}.tools{padding-top:12px;margin-top:12px}.title{font-size:35px}.lede{font-size:14px}.read{font-size:12px}.ledger{font-size:clamp(10px,1.65vw,18px)}}
-@media (max-width:670px){.wrap{padding-inline:16px}.layout{grid-template-columns:1fr;gap:20px}.mast{min-height:59px}.mastnav{gap:13px}.mastnav a{font-size:12px}.mastnav .install{padding:8px 13px}.spread-heading{padding:17px 0 5px}.spread-heading h1{font-size:44px}.spread-heading .colophon{display:none}.study-nav{gap:0;justify-content:space-between;margin:4px 0 16px}.study-nav a{font-size:12px;min-height:42px;padding:0 1px 5px;gap:5px}.title{font-size:39px;max-width:none}.lede{max-width:48ch;margin-top:8px}.tools{margin-top:12px;padding-top:12px}.read{min-height:0}.source{margin-top:12px}.study{margin-bottom:24px}.footer{font-size:12px;display:block}.footer a{display:block;width:fit-content;margin-top:8px}.caption{font-size:12px;padding:7px 0 9px}.corner-label{bottom:5px;font-size:8px}.corner-label.left{left:5px}.corner-label.right{right:5px}.seam b{width:30px;height:30px}.ledger{font-size:clamp(10px,2.5vw,16px)}.wheel-index{font-size:14px;left:9px;top:9px}}
-@media (prefers-reduced-motion:no-preference){.study-nav a,.choices button,.mastnav a{transition:color .14s,background-color .14s}.theatre:after{transition:left .2s ease-in-out}.wheel-rule i{transition:left .15s ease-out}}
-</style>
-<meta property="og:type" content="website">
-<meta property="og:title" content="At the waterline · Ink &amp; Motion">
-<meta property="og:description" content="An illustrated ride around Washington’s Tidal Basin, in ink, paper and woven thread.">
-<meta property="og:image" content="https://yuchi-wang02.github.io/ink-and-motion/media/catalogue/exhibition-preview.jpg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="A vermilion wheel touches lavender water beside the Ink &amp; Motion wordmark.">
-<meta name="twitter:card" content="summary_large_image">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaf5">
+  <title>Selected works · Ink &amp; Motion</title>
+  <meta name="description" content="Illustrated studies, short films and the art-direction decisions behind them. A glance in a mirror meets a hand on a night bus.">
+  <link rel="canonical" href="https://yuchi-wang02.github.io/ink-and-motion/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yuchi-wang02.github.io/ink-and-motion/">
+  <meta property="og:title" content="Selected works · Ink &amp; Motion">
+  <meta property="og:description" content="Illustrated studies, short films and the art-direction decisions behind them. A glance in a mirror meets a hand on a night bus.">
+  <meta property="og:image" content="https://yuchi-wang02.github.io/ink-and-motion/media/catalogue/mirror-preview.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="A black bob in front of a coral wall and the customer’s eyes at the lower edge of a green mirror.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://yuchi-wang02.github.io/ink-and-motion/media/catalogue/mirror-preview.jpg">
+  <link rel="stylesheet" href="gallery.css">
+  <script>
+    const legacy = location.hash.slice(1);
+    if (!legacy && new URLSearchParams(location.search).get("edition") === "041") {
+      location.replace("plates.html" + location.search);
+    }
+    const rooms = {
+      'working-proofs.html': ['flower','wheel','hour'],
+      'plates.html': ['opening','works','two-ink-wheel','dock-gestures','shadow-passage','motion-film','paper-hour','paper-shore','crossing','twilight','last-print'],
+      'studio.html': ['composition','riders','picture-ideas','waterline-intro','waterline','wire','marks','dock-gap','materials','measures','absence','divider-proof','weekend-proof']
+    };
+    for (const [page, anchors] of Object.entries(rooms)) {
+      if (anchors.includes(legacy)) location.replace(page + location.search + location.hash);
+    }
+  </script>
+  <script src="gallery.js" defer></script>
 </head>
-<body><div class="wrap">
-<header class="mast"><a class="wordmark" href="#flower">Ink &amp; Motion</a>
-<nav class="mastnav" aria-label="Project links"><a href="https://github.com/Yuchi-Wang02/ink-and-motion">GitHub</a><a class="install" href="https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip">Get the skill ↓</a><a href="plates.html?edition=041">Picture room</a></nav></header>
-<main>
-<div class="spread-heading"><h1>Working proofs</h1><span class="colophon">An art-direction sketchbook</span></div>
-<nav class="study-nav" aria-label="Choose a study"><a href="#flower" data-view="flower">Flower edit</a><a href="#wheel" data-view="wheel">Wheel registration</a><a href="#hour" data-view="hour">Paper theatre</a></nav>
-<noscript><p class="no-js">The drawings and notes are available below. Enable JavaScript to operate the proofs.</p></noscript>
-<section class="study active" id="flower" aria-labelledby="flower-title"><div class="layout">
-<figure><div class="art wipe" id="flower-wipe" role="slider" tabindex="0" aria-label="Flower comparison curtain" aria-valuemin="0" aria-valuemax="100" aria-valuenow="19" aria-valuetext="19 percent earlier drawing; selected revision on the right">
-<img src="media/demo-selected.webp" width="1280" height="714" alt="The selected drawing. A small blossom at the left opens a path along a pink shoreline to a tiny cyclist.">
-<img class="over" id="flower-old" src="media/demo-draft.webp" width="1280" height="714" alt="">
-<span class="corner-label left" id="flower-left-label">Before</span><span class="corner-label right" id="flower-right-label">Selected revision</span>
-<span class="seam" aria-hidden="true"><b><i>‹ ›</i></b></span></div>
-<figcaption class="caption"><span>Drag the edge to compare the drawings.</span><span class="count" aria-hidden="true">↔</span></figcaption></figure>
-<div class="notes"><h2 class="title" id="flower-title">Give the rider the first glance.</h2>
-<p class="lede">The foreground blossom kept stealing the eye. Move the seam across the flower, then look for the rider on the pink shore.</p>
-<div class="tools"><span class="tool-label" id="compare-label">On the left</span><div class="choices" role="group" aria-labelledby="compare-label"><button data-flower="draft" aria-pressed="true">Original draft</button><button data-flower="numeric" aria-pressed="false">75% request</button><button data-flower="guide" aria-pressed="false">Size guide</button></div>
-<p class="read" id="flower-note">The large mauve flower sets the starting point for the edit.</p>
-<div class="text-buttons" aria-label="Show a whole drawing"><button id="show-left">Show left only</button><button id="show-right">Show revision only</button></div></div>
-<a class="source" href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/ink-and-motion/references/prompt-history.md">Read the actual edit prompts</a></div></div></section>
-<section class="study" id="wheel" aria-labelledby="wheel-title"><div class="layout">
-<figure><div class="art wheel-stage" id="wheel-stage" role="slider" tabindex="0" aria-label="Wheel impression" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" aria-valuetext="First impression, rust" style="--pin:0%">
-<img id="wheel-print" src="media/demo-wheel-0.webp" width="380" height="290" alt="A rust-red wheel impression above one horizontal rail.">
-<span class="wheel-index" id="wheel-index">Rust impression</span><span class="wheel-rule" aria-hidden="true"><i></i></span></div>
-<figcaption class="caption"><span>Scrub the print from left to right.</span><span class="count" id="wheel-count" aria-hidden="true">1 / 3</span></figcaption></figure>
-<div class="notes"><h2 class="title" id="wheel-title">Keep the hub still.</h2>
-<p class="lede">Three actual impressions share a hub. Watch the colored edges separate and then settle into a single inked rim.</p>
-<div class="tools"><span class="tool-label" id="ink-label">Printing pass</span><div class="choices" role="group" aria-labelledby="ink-label"><button data-pass="0" aria-pressed="true">Rust</button><button data-pass="1" aria-pressed="false">Offset</button><button data-pass="2" aria-pressed="false">Registered</button></div>
-<button class="play" id="play-wheel" data-playing="false">Play once</button><p class="read" id="wheel-note">A pale rust wheel establishes the starting position.</p></div>
-<a class="source" href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/ink-and-motion/references/motion-studies.md">Read the motion study</a></div></div></section>
-<section class="study" id="hour" aria-labelledby="hour-title"><div class="layout">
-<figure><div class="art theatre" id="theatre" data-late="false">
-<img src="media/demo-hour.webp" width="1280" height="714" alt="A folding paper street theatre. The same little tree and dock row appear on both leaves. A paper tab extends from the right edge.">
-<div class="ledger" aria-hidden="true"><span class="time" id="pocket-time">3–4 pm</span><b id="pocket-14">14th +17</b><b id="pocket-12">12th +1</b></div>
-<button class="ear" id="hour-pull" aria-label="Pull the paper tab to show 4–5 pm">→</button></div>
-<figcaption class="caption"><span>Pull or tap the tab on the right edge.</span><span class="count">Mar 29, 2025</span></figcaption></figure>
-<div class="notes"><h2 class="title" id="hour-title">Turn one hour.</h2>
-<p class="lede">Keep the same street in view. An hour later, riders were taking more bikes from 12th Street than they returned.</p>
-<div class="tools"><span class="tool-label" id="time-label">Local time · Jefferson Drive SW</span><div class="choices" role="group" aria-labelledby="time-label"><button data-hour="0" aria-pressed="true">3–4 pm</button><button data-hour="1" aria-pressed="false">4–5 pm</button></div>
-<p class="read" id="hour-note" aria-live="polite" aria-atomic="true">3–4 pm. Net bikes added: 14th Street +17, 12th Street +1. Net means returns minus departures.</p></div><a class="source" href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/ink-and-motion/references/paper-studies.md">Read the paper-theatre study</a></div></div></section>
-</main><footer class="footer"><span>Case drawings made with Gemini. Wipes, registered crops and time changes are implemented here.</span><a href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/docs/field-test/README.md">Try the field test ↗</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/ink-and-motion/ASSET-CREDITS.md">Artwork credits ↗</a></footer>
-</div>
-<script>
-(() => {
-  const byId = id => document.getElementById(id);
-  const all = selector => Array.from(document.querySelectorAll(selector));
-  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const nav = all('[data-view]');
-  const views = nav.map(link => link.dataset.view);
-  const memoryKey = 'ink-and-motion.proof.positions.v1';
-  let saved = {};
-  try { saved = JSON.parse(localStorage.getItem(memoryKey) || '{}') || {}; } catch {}
-  const stages = {
-    draft: ['Original draft', 'Before', 'The large mauve flower sets the starting point for the edit.'],
-    numeric: ['75% request', '75% request', 'The prompt asked for 75% of the previous width and height. Compare the actual result with the selected revision.'],
-    guide: ['Size guide', 'Guide', 'The teal line marks how far into the picture the flower could reach. Show the whole guide to inspect the marked area.']
-  };
-  const impressions = [
-    ['Rust impression', 'A pale rust wheel establishes the starting position.', 'An early rust-red wheel impression above a horizontal rail.'],
-    ['Offset inks', 'A second teal impression leaves a visible colored edge near the rim.', 'A teal print sitting slightly out of register against the rust ink.'],
-    ['Registered wheel', 'The final impression resolves into a crisp dark rim. The rail and wheel hub stay in place.', 'A registered dark-plum bicycle wheel with a clear rim and spokes.']
-  ];
-  const hours = [
-    {time:'3–4 pm', values:['+17', '+1']},
-    {time:'4–5 pm', values:['+26', '−12']}
-  ];
-  const state = {
-    flower: Object.hasOwn(stages, saved.flower) ? saved.flower : 'draft',
-    split: Number.isFinite(saved.split) ? clamp(saved.split, 0, 100) : 19,
-    wheel: Number.isInteger(saved.wheel) ? clamp(saved.wheel, 0, 2) : 0,
-    hour: saved.hour === 1 ? 1 : 0
-  };
-  const save = () => { try { localStorage.setItem(memoryKey, JSON.stringify(state)); } catch {} };
-  const pressed = (selector, key, value) => {
-    all(selector).forEach(button => button.setAttribute('aria-pressed', String(button.dataset[key] === String(value))));
-  };
-  let playing = false, timer = null;
-
-  function applyFlower() {
-    const [, label, note] = stages[state.flower];
-    byId('flower-old').src = 'media/demo-' + state.flower + '.webp';
-    byId('flower-left-label').textContent = label;
-    byId('flower-note').textContent = note;
-    pressed('[data-flower]', 'flower', state.flower);
-    setSplit(state.split);
-  }
-  function setSplit(value) {
-    state.split = clamp(Math.round(value), 0, 100);
-    const wipe = byId('flower-wipe');
-    wipe.style.setProperty('--split', state.split + '%');
-    wipe.setAttribute('aria-valuenow', state.split);
-    wipe.setAttribute('aria-valuetext', state.split + '% ' + stages[state.flower][0] + ', ' + (100-state.split) + '% selected revision');
-    byId('flower-left-label').hidden = state.split < 14;
-    byId('flower-right-label').hidden = state.split > 74;
-  }
-  function setWheel(pass) {
-    state.wheel = clamp(pass, 0, 2);
-    const [name, note, alt] = impressions[state.wheel], stage = byId('wheel-stage');
-    byId('wheel-print').src = 'media/demo-wheel-' + state.wheel + '.webp';
-    byId('wheel-print').alt = alt;
-    byId('wheel-index').textContent = name;
-    byId('wheel-count').textContent = (state.wheel+1) + ' / 3';
-    byId('wheel-note').textContent = note;
-    stage.style.setProperty('--pin', 50 * state.wheel + '%');
-    stage.setAttribute('aria-valuenow', state.wheel + 1);
-    stage.setAttribute('aria-valuetext', name + ', ' + (state.wheel + 1) + ' of 3');
-    pressed('[data-pass]', 'pass', state.wheel);
-  }
-  function setHour(value) {
-    state.hour = value; const current = hours[value];
-    byId('theatre').dataset.late = String(value === 1);
-    byId('pocket-time').textContent = current.time;
-    byId('pocket-14').textContent = '14th ' + current.values[0];
-    byId('pocket-12').textContent = '12th ' + current.values[1];
-    byId('hour-pull').setAttribute('aria-label', 'Pull the paper tab to show ' + hours[1-value].time);
-    byId('hour-pull').textContent = value ? '←' : '→';
-    byId('hour-note').textContent = current.time + '. Net bikes added: 14th Street ' + current.values[0] + ', 12th Street ' + current.values[1] + '. Net means returns minus departures.';
-    pressed('[data-hour]', 'hour', value);
-  }
-  function playLabel() {
-    byId('play-wheel').textContent = motion.matches ? 'Advance one pass' : playing ? 'Stop playback' : 'Play once';
-    byId('play-wheel').dataset.playing = String(playing);
-  }
-  function stopPlayback() {
-    clearTimeout(timer); playing = false; playLabel();
-  }
-  function playback() {
-    if (playing) { stopPlayback(); return; }
-    if (motion.matches) { setWheel((state.wheel+1)%3); save(); return; }
-    playing = true; setWheel(0); playLabel();
-    function advance() {
-      if (!playing) return;
-      setWheel(state.wheel+1); save();
-      if (state.wheel === 2) stopPlayback();
-      else timer = setTimeout(advance, 760);
-    }
-    timer = setTimeout(advance, 760);
-  }
-  function mount(id) {
-    if (!views.includes(id)) id = 'flower';
-    all('.study').forEach(el => { el.classList.toggle('active', el.id === id); });
-    nav.forEach(link => {
-      if (link.dataset.view === id) link.setAttribute('aria-current', 'page');
-      else link.removeAttribute('aria-current');
-    });
-    if (id !== 'wheel') stopPlayback();
-    document.title = nav.find(a => a.dataset.view === id).textContent + ' · Ink & Motion';
-  }
-  function sliderGesture(el, set, read, min, max, step) {
-    let active = null;
-    function at(event) {
-      const r = el.getBoundingClientRect();
-      set(clamp(Math.round((min + (max-min)*(event.clientX-r.left)/r.width)/step)*step, min, max));
-    }
-    el.addEventListener('pointerdown', event => {
-      if (!event.isPrimary || event.button !== 0) return;
-      active = event.pointerId; el.setPointerCapture(active); el.focus({preventScroll:true}); at(event);
-    });
-    el.addEventListener('pointermove', event => { if (active === event.pointerId) at(event); });
-    el.addEventListener('pointerup', event => { if (active !== event.pointerId) return; at(event); active = null; save(); });
-    el.addEventListener('lostpointercapture', () => { if (active !== null) { active = null; save(); } });
-    el.addEventListener('keydown', event => {
-      const keys = {Home:min, End:max, ArrowLeft:read()-step, ArrowDown:read()-step, ArrowRight:read()+step, ArrowUp:read()+step, PageDown:read()-Math.max(step,Math.round((max-min)/10)), PageUp:read()+Math.max(step,Math.round((max-min)/10))};
-      if (!Object.hasOwn(keys, event.key)) return;
-      event.preventDefault(); set(clamp(keys[event.key], min, max)); save();
-    });
-  }
-  nav.forEach(link => link.addEventListener('click', event => {
-    if (event.metaKey || event.shiftKey || event.ctrlKey || event.altKey || event.button !== 0) return;
-    event.preventDefault(); const id=link.dataset.view; if (location.hash !== '#'+id) history.pushState(null, '', '#'+id); mount(id);
-  }));
-  addEventListener('popstate', () => mount(location.hash.slice(1)));
-  addEventListener('hashchange', () => mount(location.hash.slice(1)));
-  addEventListener('pagehide', () => { stopPlayback(); save(); });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) stopPlayback(); });
-  all('[data-flower]').forEach(b => b.addEventListener('click', () => {
-    state.flower=b.dataset.flower; if (state.split<15) state.split=42; applyFlower(); save();
-  }));
-  byId('show-left').onclick = () => { setSplit(100); save(); };
-  byId('show-right').onclick = () => { setSplit(0); save(); };
-  all('[data-pass]').forEach(b => b.addEventListener('click', () => { stopPlayback(); setWheel(Number(b.dataset.pass)); save(); }));
-  all('[data-hour]').forEach(b => b.addEventListener('click', () => { setHour(Number(b.dataset.hour)); save(); }));
-  byId('play-wheel').onclick = playback;
-  sliderGesture(byId('flower-wipe'), setSplit, () => state.split, 0, 100, 1);
-  sliderGesture(byId('wheel-stage'), value => { stopPlayback(); setWheel(value); }, () => state.wheel, 0, 2, 1);
-  const ear = byId('hour-pull');
-  const pullThreshold = 9;
-  let pull = null;
-  let suppressPhysicalClick = false;
-  function clearPull() {
-    pull = null;
-    ear.style.removeProperty('--pull');
-  }
-  ear.addEventListener('pointerdown', event => {
-    if (!event.isPrimary || event.button !== 0) return;
-    suppressPhysicalClick = false;
-    pull = {id:event.pointerId, origin:event.clientX, hour:state.hour, dragged:false};
-    ear.setPointerCapture(event.pointerId);
-  });
-  ear.addEventListener('pointermove', event => {
-    if (!pull || event.pointerId !== pull.id) return;
-    const travel = event.clientX - pull.origin;
-    if (Math.abs(travel) > pullThreshold) pull.dragged = true;
-    if (!motion.matches) ear.style.setProperty('--pull', clamp(travel,-14,14)+'px');
-  });
-  ear.addEventListener('pointerup', event => {
-    if (!pull || event.pointerId !== pull.id) return;
-    const farEnough = Math.abs(event.clientX - pull.origin) > pullThreshold;
-    if (pull.dragged || farEnough) {
-      suppressPhysicalClick = true;
-      setHour(farEnough ? 1 - pull.hour : pull.hour);
-      save();
-    }
-    clearPull();
-  });
-  function cancelPull(event) {
-    if (!pull || event.pointerId !== pull.id) return;
-    suppressPhysicalClick = true;
-    clearPull();
-  }
-  ear.addEventListener('pointercancel', cancelPull);
-  ear.addEventListener('lostpointercapture', cancelPull);
-  ear.addEventListener('click', event => {
-    if (suppressPhysicalClick && event.detail !== 0) {
-      suppressPhysicalClick = false;
-      return;
-    }
-    setHour(1 - state.hour);
-    save();
-  });
-  motion.addEventListener('change', stopPlayback);
-  applyFlower();setWheel(state.wheel);setHour(state.hour);playLabel();mount(location.hash.slice(1));
-})();
-</script>
-</body></html>
+<body>
+<a class="skip" href="#content">Skip to works</a>
+<header class="mast">
+  <a class="wordmark" href="index.html">Ink &amp; Motion</a>
+  <nav aria-label="Gallery"><a href="index.html#collections">Works</a><a href="notebook.html">Notebook</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion#try-the-skill">Use the skill</a></nav>
+</header>
+<main id="content">
+  <section class="opening" aria-label="Two selected works">
+    <figure>
+      <a class="pic" href="works/mirror.html" aria-label="View The mirror’s edge"><img src="media/open-air/glance.webp" width="1568" height="672" alt="Black hair against coral. A small face rises into the lower edge of a green mirror."></a>
+      <figcaption><h1><a class="title-link" href="works/mirror.html">The mirror’s edge</a></h1><a class="text-link" href="notebook.html#mirror">See the revisions</a></figcaption>
+    </figure>
+    <figure class="night">
+      <a class="pic" href="works/night.html" aria-label="See the complete Night bus"><img src="media/open-air/night-hand.webp" width="329" height="703" alt="One pale hand holds a bus strap against a nearly black window."></a>
+      <figcaption><h2><a class="title-link" href="works/night.html">Night bus</a></h2><p class="detail">Detail</p></figcaption>
+    </figure>
+  </section>
+  <section class="film-strip" aria-labelledby="eaves-title">
+    <a class="pic" href="works/eaves.html" aria-label="View all three skies"><img src="media/open-air/swift.webp" width="1720" height="530" alt="Three skies. A swift clears a red roof, a wingtip crosses a strip of pink, and a low moon hangs above distant hills." loading="lazy"></a>
+    <header><h2 id="eaves-title"><a class="title-link" href="works/eaves.html">Above the eaves</a></h2><a class="text-link" data-film href="media/open-air/swift.mp4">Play 6 s</a></header>
+  </section>
+  <section class="shelf" id="collections" aria-labelledby="works-title">
+    <h2 id="works-title">Works</h2>
+    <ol>
+    <li><a href="works/open-air.html"><span class="set-name">Open-air studies</span><span lang="zh-Hans" class="cn">日常的形状</span></a></li>
+    <li><a href="works/white.html"><span class="set-name">What the white holds</span><span lang="zh-Hans" class="cn">留下的白</span></a></li>
+    <li><a href="works/tremor.html"><span class="set-name">After the tremor</span><span lang="zh-Hans" class="cn">余颤</span></a></li>
+    <li><a href="works/tidal.html"><span class="set-name">At the Tidal Basin</span><span lang="zh-Hans" class="cn">潮汐湖</span></a></li>
+    </ol>
+  </section>
+</main>
+<dialog id="film-view" aria-labelledby="film-title">
+  <header><h2 id="film-title">Above the eaves</h2><button type="button" data-close autofocus>Close</button></header>
+  <video controls preload="none" playsinline aria-label="Six-second silent sequence of a swift, a wingtip and a low moon"></video>
+  <button class="film-end" type="button" data-replay hidden>Replay the film</button>
+</dialog>
+<footer class="colophon">
+  <p>Ink &amp; Motion</p>
+  <nav aria-label="Project"><a href="https://github.com/Yuchi-Wang02/ink-and-motion">GitHub</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/README.zh-CN.md" lang="zh-Hans">中文</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/ink-and-motion/ASSET-CREDITS.md">Artwork credits</a></nav>
+</footer>
+</body>
+</html>

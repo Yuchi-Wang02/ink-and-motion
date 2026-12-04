@@ -1,66 +1,79 @@
-<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#opening">
+# Ink & Motion
+
+An art direction skill for turning visual references into illustrations and small interactions.
+
+[Open the gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Try the skill](#try-the-skill) · [中文](README.zh-CN.md)
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/catalogue/at-the-waterline-mobile.jpg">
-  <img alt="Ink & Motion. A vermilion bicycle wheel meets the water. Its ripples travel toward a tiny monument on the far shore. Open the exhibition." src="docs/media/catalogue/at-the-waterline.jpg">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/opening-mobile.webp">
+  <img src="docs/media/readme/opening.webp" alt="A dark bob fills the foreground. Across a coral wall, a pair of eyes just clears the mirror’s edge. In the smaller drawing, a cream dog sleeps in the indigo shadow beneath three ochre steps.">
 </picture>
 </a>
 
-**[Enter the gallery ↗](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041)** · [Use the skill](#install) · [中文](README.zh-CN.md)
+*[The mirror’s edge](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror)* and *[Under the steps](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps)*
 
-*At the waterline.* The rim touches the water. Its hub is clipped by the top edge of the page. The dome of the Jefferson Memorial is a few pen strokes wide on the opposite bank.
+## A change of scale
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#dock-gestures">
-<picture>
-  <source media="(max-width: 620px)" srcset="docs/media/catalogue/three-gestures-mobile.jpg">
-  <img alt="Two hands at the docks, three impressions of a wheel, and a tiny cyclist in an expanse of lilac tree shadow. Open the docking diptych." src="docs/media/catalogue/three-gestures.jpg">
-</picture>
-</a>
+“The animal’s coat looks too realistic.” In the first drawing the light catches the black dog’s back. In the next, the stairs take up most of the frame. You may see the shape of the shade before you find the dog asleep inside it.
 
-At one lock, the rust-colored bicycle meets the dark post. At the other, a strip of bare paper lets the blue bicycle go. Farther down the street the rider is barely larger than a leaf. [Bring the locks closer](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#dock-gestures) · [Peel back the shadow](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#shadow-passage) · [Pull two inks into register](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#two-ink-wheel). [Watch the short film](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#motion-film)
+<a href="https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps"><img width="465" src="docs/media/readme/change-of-scale.webp" alt="First drawing and selected revision. A black greyhound nearly fills the first picture. In the second, a few cream marks make a sleeping dog beneath the cropped stairs."></a>
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#crossing">
-<picture>
-  <source media="(max-width: 620px)" srcset="docs/media/catalogue/shore-to-thread-mobile.jpg">
-  <img alt="A little cyclist rides the lip of a pink paper shore. In the facing woven impression a larger, dark rider crosses one band of peach thread." src="docs/media/catalogue/shore-to-thread.jpg">
-</picture>
-</a>
+**“Crop the steps severely.”** One line from the prompt sent to Gemini. Another drawing answers the same feedback by coming close enough to see an ear hang over a sofa. [Compare the drawings and read the original prompts](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps).
 
-*The lifted shore / Woven crossing.* A pink edge lifts out of the lake and takes the rider with it. In the next print that edge runs through the cloth. The rider changes scale. The line carries on. [See the paper and woven works](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#paper-shore)
+<a name="install"></a>
 
-<p align="right"><a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#last-print"><img width="74%" alt="A tiny red figure waits at the foot of an ink field. A whole bicycle has been cut out of the dark plate. Open the last print." src="docs/media/plates/cutout.webp"></a></p>
+## Try the skill
 
-*Empty dock.* At the end of the ride the bicycle is the color of the paper. [Evening light](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#twilight) · [The last print](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#last-print)
+Bring one draft and one reference image you like. The skill helps you direct the composition, choose a revision and decide what should move. You can use it with the image tool of your choice.
+
+Starting from a reference alone? [Study a new style](ink-and-motion/references/learn-a-style.md) and carry one visual relationship into a subject of your own.
+
+<details>
+<summary>Claude</summary>
+
+Download the [skill ZIP](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip). In **Customize → Skills**, choose **+ → Create skill → Upload a skill**. Upload the ZIP and turn on **ink-and-motion** when it appears in the list. [Claude’s guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+</details>
+
+<details>
+<summary>Claude Code</summary>
+
+Download the [skill ZIP](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip). For a first local install on macOS or Linux, run these commands with the ZIP in your Downloads folder.
+
+```sh
+mkdir -p ~/.claude/skills
+unzip -q ~/Downloads/ink-and-motion.zip -d ~/.claude/skills
+```
+
+Start a new Claude Code session and select `/ink-and-motion`. [Claude Code skill locations](https://code.claude.com/docs/en/skills)
+
+</details>
+
+<details>
+<summary>Codex</summary>
+
+Download the [skill ZIP](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip). For a first local install on macOS or Linux, run these commands with the ZIP in your Downloads folder.
+
+```sh
+mkdir -p ~/.agents/skills
+unzip -q ~/Downloads/ink-and-motion.zip -d ~/.agents/skills
+```
+
+Start a new Codex session and select `$ink-and-motion` in the skill picker. [Codex skill locations](https://developers.openai.com/codex/skills/)
+
+</details>
+
+Attach your two images and try this request.
+
+> Use ink-and-motion on my draft and reference. What do you notice first in each? Give me two thumbnail compositions that change the viewpoint or scale. Tell me what to look for when I compare them.
+
+[Share a trial](https://github.com/Yuchi-Wang02/ink-and-motion/issues/new?title=Trial%20%E2%80%94%20&body=What%20I%20tried%0A%0A%0AThe%20decision%20that%20changed%20the%20drawing%0A%0A) · What did you try, and what changed in the drawing? Images are optional if they’re yours to share.
 
 ## Inside the studio
 
-Ink & Motion is an illustrated ride around Washington’s Tidal Basin and an art-direction skill for Claude, Codex and other visual agents. The studio keeps the drawings, the actual Gemini prompts and the working paper theatre together.
+- **[Read the working notes](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror).** See the night bus drawing that went into the first mirror prompt and the small change that gave the reflected eyes a face.
+- **[Learn another style](ink-and-motion/references/learn-a-style.md).** Pick a reference of your own. What is the biggest shape? Which detail took a second look? Carry that relationship into a new subject.
+- **[See the tests](docs/field-test/README.md).** Two outside skills built the same paper ticket. A third critiqued screenshots. The records include the actual runs and a separate illustration trial with one image per condition. [External skill runs](docs/field-test/external/README.md) · [A new subject after closing](docs/field-test/composition-transfer.md)
 
-Give it a brief, a drawing or a set of finished works. For a new collection, try this:
-
-> These prints belong together. Choose an opening work and show me which shape the eye can follow into the next one. Let me see the uncaptioned sequence before we write the wall text.
-
-[Visit the studio](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#composition) · [Read the original prompts](ink-and-motion/references/prompt-history.md) · [Study another style](ink-and-motion/references/learn-a-style.md)
-
-## Install
-
-**Claude.** Upload the [skill ZIP](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip) through the Skills settings in a Claude environment that supports custom skills. [Claude's guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
-
-**Claude Code or Codex.** Clone the repository and copy its inner skill directory into your personal skills directory. Run the commands for the client you use. The destination should be new.
-
-```sh
-git clone --depth 1 https://github.com/Yuchi-Wang02/ink-and-motion.git
-# Claude Code
-mkdir -p ~/.claude/skills && cp -R ink-and-motion/ink-and-motion ~/.claude/skills/
-# Codex
-mkdir -p ~/.codex/skills && cp -R ink-and-motion/ink-and-motion ~/.codex/skills/
-```
-
-Start a new session and ask to use `ink-and-motion`. For any other Agent Skills-compatible client, point it at the directory containing [SKILL.md](ink-and-motion/SKILL.md). The installed skill uses Markdown and local images. Optional Python helpers restore the two publisher-hosted references and compare registered revisions. The comparison helper uses Pillow; ordinary prompting has no runtime dependency. [Agent Skills specification](https://agentskills.io/specification)
-
-## Field notes
-
-The exhibition draws on an interactive tale, an illustrator’s working sketchbook and the physical folds of an artist’s book. [Sources and observations](docs/exhibition-research.md) · [Opening studies and browser tests](docs/exhibition-test.md)
-
-The earlier studies remain available in the studio. [Seven design repositories](docs/design-skill-benchmarks.md) · [Three external skills put to work](docs/field-test/external/README.md) · [Matched image and interaction tests](docs/field-test/README.md) · [A new subject after closing](docs/field-test/composition-transfer.md)
-
-[Original references](ink-and-motion/references/source-frames.md) · [Visual credits](ink-and-motion/ASSET-CREDITS.md) · [MIT license](LICENSE)
+Project-authored skill text, prompts and scripts are available under the [MIT license](LICENSE). Case illustrations and original reference frames have their own credits and usage terms. [Visual credits](ink-and-motion/ASSET-CREDITS.md) · [Nomadic Tribe source frames](ink-and-motion/references/source-frames.md)

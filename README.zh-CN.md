@@ -1,54 +1,79 @@
-<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#opening">
+# Ink & Motion
+
+一个美术指导 skill，带你从视觉参考出发，构思插画和小型交互。
+
+[走进展厅](https://yuchi-wang02.github.io/ink-and-motion/) · [用自己的图试一次](#用自己的图试一次) · [English](README.md)
+
+<a href="https://yuchi-wang02.github.io/ink-and-motion/">
 <picture>
-  <source media="(max-width: 620px)" srcset="docs/media/catalogue/at-the-waterline-mobile.jpg">
-  <img alt="Ink & Motion。朱红色的车轮碰到水面，水纹横过画幅。对岸的纪念堂只剩一点白。点图进入展厅。" src="docs/media/catalogue/at-the-waterline.jpg">
+  <source media="(max-width: 620px)" srcset="docs/media/readme/opening-mobile.webp">
+  <img src="docs/media/readme/opening.webp" alt="近处是剪短的黑发，隔着珊瑚红墙，镜子的下沿刚刚露出一双眼睛。另一幅小画里，一只米白的小狗蜷在赭色楼梯投下的靛蓝阴影中。">
 </picture>
 </a>
 
-**[走进展厅 ↗](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041)**　 ·　 [使用这个 skill](#安装)　 ·　 [English](README.md)
+[《镜沿》](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror)与[《阶下》](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps)
 
-*《车轮落进湖面》*　轮子近得超出了画框。水面一道细纹往左荡开，对岸的纪念堂小得只剩一个白点。
+## 把视点拉远
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#dock-gestures">
-<picture>
-  <source media="(max-width: 620px)" srcset="docs/media/catalogue/three-gestures-mobile.jpg">
-  <img alt="摊开的纸页上，两只手一还一借，三道轮印由赭红合成墨紫。隔页的树影下有个小小的红衣骑手。点图看《借与还的手势》。" src="docs/media/catalogue/three-gestures.jpg">
-</picture>
-</a>
+「动物质感太写实了。」第一稿把黑狗背上那片亮光画得很细。到《阶下》，楼梯截去了大半，只剩三层台阶和铺开的一片靛蓝。眼睛先认出阴影的形状，才可能找到里面睡着的狗。
 
-左页的赭红色锁头抵着车桩，右页的青色锁头前露着一线纸白。再往树下走，刚才伸手就够得着的人，已经小得像一片落叶。[《借与还的手势》看两把锁](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#dock-gestures) · [《树影过隙》掀开影子](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#shadow-passage) · [《两色轮印》亲手套印](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#two-ink-wheel) · [看三幅画的无声短片](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#motion-film)
+<a href="https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps"><img width="465" src="docs/media/readme/change-of-scale.webp" alt="并排的原稿与入选稿。一只是铺满画面的黑色灵缇，另一只只用几笔米白，蜷在台阶底下。"></a>
 
-<a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#crossing">
-<picture>
-  <source media="(max-width: 620px)" srcset="docs/media/catalogue/shore-to-thread-mobile.jpg">
-  <img alt="一位小小的骑手沿粉色纸岸上行。翻到织物这一面，同一条斜线托着更大的深色骑手。" src="docs/media/catalogue/shore-to-thread.jpg">
-</picture>
-</a>
+**“Crop the steps severely.”** 这是实际发给 Gemini 的一句提示，改的是楼梯在画框里留下多少。同一次反馈还有另一幅回应，镜头贴近沙发，让一只长耳朵垂过边沿。[并看几幅改稿与当时的完整提示词](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#steps)
 
-*《翘起的岸线》与《织物上的骑行》*　粉色的湖岸从水面掀起来，小骑手顺势骑了上去。翻到下一幅，路成了织物里的一道斜纹，骑手的轮廓也重了。[看纸与织物上的作品](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#paper-shore)
+<a name="安装"></a>
 
-<p align="right"><a href="https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#last-print"><img width="74%" alt="深色油墨里，一辆自行车露出整页的纸色。左下角的红衣人仍站在几根空车桩旁。打开尾幅。" src="docs/media/plates/cutout.webp"></a></p>
+## 用自己的图试一次
 
-*《空位》*　骑到最后一页，自行车只留下纸的颜色。[湖畔暮色](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#twilight) · [看最后一幅](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#last-print)
+带一张草稿，再选一张喜欢的参考。这个 skill 能陪你推敲构图、选择改稿方向和决定哪里值得动。需要生成图像时，可以使用自己选的工具。
+
+手里只有一张喜欢的参考图，也可以从[学习一种新风格](ink-and-motion/references/learn-a-style.md)开始，选出一个画面关系，把它用到自己的题材上。
+
+<details>
+<summary>Claude</summary>
+
+下载 [skill 压缩包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip)。打开 **Customize → Skills**，选择 **+ → Create skill → Upload a skill**。上传 ZIP 后，在列表里启用 **ink-and-motion**。[Claude 官方说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+</details>
+
+<details>
+<summary>Claude Code</summary>
+
+下载 [skill 压缩包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip)并保存在 Downloads 文件夹。初次在 macOS 或 Linux 本机安装时运行以下两行。
+
+```sh
+mkdir -p ~/.claude/skills
+unzip -q ~/Downloads/ink-and-motion.zip -d ~/.claude/skills
+```
+
+新开 Claude Code 会话，输入 `/ink-and-motion` 选择这个 skill。[Claude Code 技能目录](https://code.claude.com/docs/en/skills)
+
+</details>
+
+<details>
+<summary>Codex</summary>
+
+下载 [skill 压缩包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip)并保存在 Downloads 文件夹。初次在 macOS 或 Linux 本机安装时运行以下两行。
+
+```sh
+mkdir -p ~/.agents/skills
+unzip -q ~/Downloads/ink-and-motion.zip -d ~/.agents/skills
+```
+
+新开 Codex 会话，输入 `$ink-and-motion`，从列表里选中它。[Codex 技能目录](https://developers.openai.com/codex/skills/)
+
+</details>
+
+附上这两张图，可以从这句开始。
+
+> 用 ink-and-motion 看我的草稿和参考图。你在两张图里第一眼各看到什么？给我两个小构图，分别改变视点或尺度。把它们摆在一起时，我该看哪里来决定留哪一个？
+
+[分享一次试用](https://github.com/Yuchi-Wang02/ink-and-motion/issues/new?title=%E8%AF%95%E7%94%A8%E6%89%8B%E8%AE%B0%20%E2%80%94%20&body=%E6%88%91%E8%AF%95%E4%BA%86%E4%BB%80%E4%B9%88%0A%0A%0A%E5%93%AA%E4%B8%AA%E5%86%B3%E5%AE%9A%E6%94%B9%E5%8F%98%E4%BA%86%E7%94%BB%E9%9D%A2%0A%0A) · 你试了什么，哪个决定改变了画面？如果愿意，也可以附上你有权分享的图。
 
 ## 走进工作室
 
-Ink & Motion 也是一个给 Claude、Codex 等视觉代理使用的美术指导 skill。这里收着华盛顿潮汐湖的骑行图稿、当时发给 Gemini 的提示词，以及可以亲手拉动的纸剧场。
+- **[翻开创作手记](https://yuchi-wang02.github.io/ink-and-motion/notebook.html#mirror)。** 看《夜车》怎样成为镜子初稿的参考，以及为什么后来在镜沿补上窄窄的一截额头。
+- **[学习另一种风格](ink-and-motion/references/learn-a-style.md)。** 换成自己的参考，找出画面里最大的形，以及第二眼才认出来的小东西。给一幅全新的画试一试这样的尺度关系。
+- **[看实测](docs/field-test/README.md)。** 两个外部 skill 各做过一版可以拉动的渡票，第三个看截图给讲评。记录里还保留了每个条件生成一幅图的插画对照。[外部 skill 的实际试用](docs/field-test/external/README.md) · [换一个题材，雨夜还书](docs/field-test/composition-transfer.md)
 
-可以带来一份简报、一张底稿，也可以带一组已经完成的画。为自己的作品编排展览时，可以这样开头：
-
-> 这几张画属于同一组。选一幅开场，再指出画面里哪条线、哪个动作能把目光带进下一幅。先给我看删掉说明文字后的顺序，我们再写展签。
-
-[翻阅构图手记](https://yuchi-wang02.github.io/ink-and-motion/plates.html?edition=041#composition) · [当时实际使用的提示词](ink-and-motion/references/prompt-history.md) · [学习其他风格](ink-and-motion/references/learn-a-style.md)
-
-## 安装
-
-在支持自定义技能的 Claude 环境里上传 [skill 安装包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip)。Claude Code 和 Codex 可以复制仓库内层的 `ink-and-motion` 目录，再开一个会话用中文调用。[安装命令](README.md#install)
-
-## 展览手记
-
-互动绘本怎样让人想翻页，插画家怎样把真实物件接进一幅画，一道书脊上的折痕怎样穿过不同的季节。这些观察和真实试排都收进了手记。[跨平台调研](docs/exhibition-research.md) · [开场试排与浏览器实测](docs/exhibition-test.md)
-
-前几轮研究仍可单独阅读。[七个设计仓库](docs/design-skill-benchmarks.md) · [三个外部 skill 实跑](docs/field-test/external/README.md) · [新旧版实测](docs/field-test/README.md) · [换题验证：雨夜还书](docs/field-test/composition-transfer.md)
-
-[原参考与署名](ink-and-motion/references/source-frames.md) · [图像使用范围](ink-and-motion/ASSET-CREDITS.md) · [MIT 许可](LICENSE)
+项目自写的技能说明、提示词和脚本采用 [MIT 许可](LICENSE)。案例插画和第三方原始参考的使用范围分别列在[图像署名与使用说明](ink-and-motion/ASSET-CREDITS.md)和 [Nomadic Tribe 两幅原始参考](ink-and-motion/references/source-frames.md)中。

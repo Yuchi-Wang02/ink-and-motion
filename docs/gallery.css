@@ -1,0 +1,141 @@
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("media/instrument-serif/InstrumentSerif-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+:root {
+  --paper: #fbfaf5;
+  --ink: #242723;
+  --quiet: #595e57;
+  --rule: #d2d3c8;
+  --serif: "Instrument Serif", "Songti SC", Georgia, serif;
+  --sans: "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main, .mast, .colophon { width: min(87vw, 1190px); margin-inline: auto; }
+.mast, .colophon, .reader-nav, .shelf-title { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.mast { align-items: center; min-height: 92px; border-bottom: 1px solid var(--rule); }
+.wordmark { font: 400 clamp(1.7rem, 2.55vw, 2.4rem)/1 var(--serif); text-decoration: none; white-space: nowrap; }
+.mast nav, .colophon nav { display: flex; align-items: center; flex-wrap: wrap; gap: clamp(.85rem, 2.2vw, 2.3rem); }
+nav a, .wordmark { color: var(--ink); }
+a, button { color: inherit; text-underline-offset: .23em; }
+button { background: transparent; border: 0; font: inherit; cursor: pointer; padding: 0; }
+a:focus-visible, button:focus-visible, summary:focus-visible, video:focus-visible { outline: 2px solid #385b6b; outline-offset: 4px; }
+.mast nav a, .colophon nav a, .reader-nav a { font: 400 .9rem/1.4 var(--sans); text-decoration: none; padding-block: .6rem; }
+a:hover, button:hover, summary:hover { text-decoration: underline; }
+.skip { position: absolute; left: .5rem; top: -10rem; padding: .75rem; z-index: 5; background: var(--paper); }
+.skip:focus { top: .5rem; }
+h1, h2, h3, figure, p { margin: 0; }
+h1, h2, h3, .set-name { font: 400 clamp(2.2rem, 4.55vw, 4.3rem)/1.04 var(--serif); }
+h1, h2, h3 { text-wrap: balance; }
+img { display: block; width: 100%; height: auto; }
+.pic { display: block; text-decoration: none; }
+[hidden] { display: none !important; }
+.opening { display: grid; grid-template-columns: minmax(0, 72fr) minmax(0, 19fr); gap: 9%; align-items: start; padding: clamp(48px, 7vw, 100px) 0 clamp(35px, 4.5vw, 68px); }
+.opening .night { padding-top: clamp(48px, 5.6vw, 78px); }
+.opening h1, .opening h2 { margin-top: .7rem; }
+.opening h2 { font-size: clamp(1.65rem, 3vw, 3rem); }
+.title-link, .text-link { text-decoration: none; }
+.text-link, .detail, .notes summary, .notes p, .book-name { font: .95rem/1.55 var(--sans); color: var(--quiet); }
+.text-link { display: inline-block; padding-block: .45rem; }
+.detail { margin-top: .4rem; }
+.film-strip { display: flex; align-items: center; gap: clamp(1.75rem, 6.4vw, 6rem); padding: clamp(26px, 3.2vw, 52px) 0; border-block: 1px solid var(--rule); }
+.film-strip .pic { width: 47%; }
+.film-strip h2 { font-size: clamp(1.9rem, 3.5vw, 3.3rem); }
+.film-strip .text-link { margin-top: .2rem; }
+.shelf { margin: clamp(64px, 8vw, 118px) 0; }
+.shelf h2 { margin-bottom: 1.15rem; font-size: clamp(2rem, 3.25vw, 3rem); }
+.shelf ol { list-style: none; padding: 0; margin: 0; }
+.shelf li { border-top: 1px solid var(--rule); }
+.shelf li:last-child { border-bottom: 1px solid var(--rule); }
+.shelf li a { display: flex; justify-content: space-between; align-items: baseline; gap: .8rem; padding: 1rem .1rem; text-decoration: none; }
+.shelf li a:hover .set-name, .catalogue a:hover h2 { text-decoration: underline; }
+.set-name { font-size: clamp(1.7rem, 2.85vw, 2.6rem); }
+.cn { color: var(--quiet); font: .95rem/1.4 "Songti SC", "Noto Serif CJK SC", serif; }
+.colophon { border-top: 1px solid var(--rule); padding: 1rem 0 2.2rem; color: var(--quiet); }
+.colophon nav { gap: 1.2rem; }
+.colophon nav a, .colophon p { font-size: .8rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+dialog { padding: clamp(.7rem, 2.8vw, 2.3rem); border: none; max-width: min(94vw, 990px); max-height: 94vh; width: 100%; background: var(--paper); color: var(--ink); }
+dialog::backdrop { background: rgb(22 23 22 / .77); }
+dialog header { display: flex; align-items: center; justify-content: space-between; margin-bottom: .85rem; gap: 1rem; }
+dialog h2 { font-size: 2rem; }
+dialog video { width: 100%; display: block; max-height: 73vh; background: var(--paper); }
+.film-end { display: inline-block; padding: .6rem 0 .2rem; }
+.reader { max-width: 1030px; }
+.reader .book-name { margin: clamp(2rem, 4vw, 4rem) 0 .5rem; }
+.reader .book-name a { text-decoration: none; }
+.reader .book-name a:hover { text-decoration: underline; }
+.reader h1 small { display: inline-block; margin-left: .45em; vertical-align: middle; }
+.reader-art { width: min(100%, 915px); margin: clamp(1.7rem, 3.5vw, 3.5rem) auto; }
+.reader-art img { max-height: 68svh; width: auto; max-width: 100%; margin-inline: auto; object-fit: contain; }
+.reader-art .film-link { display: block; width: fit-content; margin: .6rem auto 0; }
+.reader-nav { flex-wrap: wrap; margin: 1.5rem 0 3.3rem; }
+.reader-nav .sequence { display: flex; align-items: baseline; gap: 1.4rem; flex-wrap: wrap; }
+.notes { border-top: 1px solid var(--rule); padding-top: .7rem; margin-top: 1rem; }
+.notes summary { cursor: pointer; width: fit-content; padding: .4rem .25rem .4rem 0; }
+.notes p { max-width: 58ch; margin: .8rem 0 1rem; color: var(--ink); }
+.notes [lang=zh-Hans] { font-size: .88rem; color: var(--quiet); }
+.catalogue { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(1.5rem, 6vw, 5rem); row-gap: clamp(2rem, 4.5vw, 4rem); margin: 2.5rem 0 4rem; }
+.catalogue a { text-decoration: none; align-self: start; }
+.catalogue a:nth-child(4n+2) { width: 77%; align-self: end; justify-self: end; }
+.catalogue a:nth-child(4n+3) { width: 76%; justify-self: end; }
+.catalogue h2 { font-size: clamp(1.5rem, 2.2vw, 2.3rem); margin-top: .65rem; }
+.spread { width: 90%; display: grid; grid-template-columns: 1fr 1fr; gap: 11%; align-items: center; margin: clamp(2rem, 5vw, 4rem) auto; }
+.spread .peg { width: 88%; }
+.spread .stamp { width: 54%; justify-self: center; }
+.spread .key { width: 70%; justify-self: center; }
+.strings { display: flex; align-items: center; justify-content: center; gap: 3px; }
+.strings img { width: calc((100% - 6px)/3); }
+.strings.playing img { width: 70%; }
+.string-controls { display: flex; gap: 1rem; flex-wrap: wrap; padding-top: .7rem; }
+.string-controls button { min-height: 44px; font-size: .86rem; color: var(--quiet); }
+.tidal-sheet { margin: 2.5rem 0 1rem; }
+.tidal-sheet figcaption { font: .9rem/1.5 var(--sans); color: var(--quiet); margin-top: .6rem; }
+.tidal-links { display: flex; gap: .5rem 1.2rem; flex-wrap: wrap; margin: .6rem 0 2.3rem; font-size: .9rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .leaving .peg { animation: fade-away 260ms ease-in both; }
+  .leaving .stamp { animation: fade-away 250ms 260ms ease-in both; }
+  @keyframes fade-away { to { opacity: 0; } }
+}
+@media (min-width: 1000px) {
+  .opening .night { max-width: 178px; }
+}
+@media (max-width: 650px) {
+  main, .mast, .colophon { width: calc(100% - 2.25rem); }
+  .mast { min-height: 68px; gap: .65rem; }
+  .mast nav { gap: .68rem; }
+  .mast nav a { font-size: .8rem; }
+  .opening { display: block; padding-top: 42px; padding-bottom: 29px; }
+  .opening h1 { margin-top: .42rem; }
+  .opening .night { padding: 0; margin: 1.65rem 0 0 auto; display: grid; width: 78%; align-items: end; grid-template-columns: 1fr 44%; gap: 10%; }
+  .night .pic { grid-column: 2; grid-row: 1; }
+  .night figcaption { grid-column: 1; grid-row: 1; padding-bottom: 16%; text-align: right; }
+  .detail { font-size: .8rem; }
+  .film-strip { display: block; padding: 1.6rem 0; }
+  .film-strip .pic { width: 77%; }
+  .film-strip header { display: flex; align-items: baseline; justify-content: space-between; margin-top: .65rem; gap: .4rem; }
+  .film-strip .text-link { font-size: .87rem; white-space: nowrap; }
+  .colophon { flex-wrap: wrap; }
+  .catalogue { gap: 2rem; grid-template-columns: 1fr; }
+  .catalogue a:nth-child(2n) { width: 72%; justify-self: end; }
+  .catalogue a:nth-child(2n+1) { width: 94%; justify-self: start; }
+  .reader-nav { align-items: flex-start; }
+  .reader-nav .sequence { gap: .75rem; }
+  .reader-nav a { font-size: .83rem; }
+  .spread { width: 100%; gap: 6%; grid-template-columns: 43fr 51fr; }
+  .spread .stamp { width: 68%; }
+  .spread .key { width: 84%; }
+  .string-controls { gap: .55rem; }
+}
+@media (max-width: 365px) {
+  .mast nav { gap: .48rem; }
+  .mast nav a { font-size: .73rem; }
+  .wordmark { font-size: 1.5rem; }
+  .opening .night { width: 84%; }
+}
