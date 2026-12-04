@@ -1,0 +1,23 @@
+{
+  "size": [
+    1280,
+    714
+  ],
+  "edit_box_pixels_xyxy": [
+    0,
+    142,
+    384,
+    607
+  ],
+  "max_channel_threshold_0_255": 24,
+  "inside": {
+    "changed_pixels": 86703,
+    "total_pixels": 178560,
+    "changed_percent": 48.557
+  },
+  "outside": {
+    "changed_pixels": 36811,
+    "total_pixels": 735360,
+    "changed_percent": 5.006
+  }
+}

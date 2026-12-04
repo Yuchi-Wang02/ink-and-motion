@@ -1,3 +1,4 @@
 .DS_Store
 __pycache__/
 ink-and-motion/assets/source-frames/
+dist/

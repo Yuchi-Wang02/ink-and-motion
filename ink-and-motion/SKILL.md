@@ -1,7 +1,7 @@
 ---
 name: ink-and-motion
 license: MIT for project-authored text and scripts. Visual credits and separate image-use terms are in ASSET-CREDITS.md.
-description: Art-direct illustrations and small interactions from visual references. Use to continue the Nomadic Tribe-inspired ink-and-paper house style, translate feedback into a controlled image edit, choose motion a drawing can support, or learn a different visual style from examples.
+description: Art-direct illustrations and small interactions from visual references. Use to continue the Nomadic Tribe-inspired ink-and-paper house style, translate feedback into a controlled image edit, diagnose competing visual cues, design a narrative sequence, build and test a motion interaction, or learn another style from examples.
 ---
 
 # Ink & Motion
@@ -10,9 +10,16 @@ Start with the reader and the scene. What should someone see first? What should 
 
 ## Choose the reference
 
+- **“Which drawing should we start from?”** Use [choose a plate](references/choose-a-plate.md) to match the reader’s question to a specific drawing, from the first wheel and dock studies to the later woven shore, letterform dial and lamp-lit bicycle.
 - **“沿这个风格继续” / “Continue in this style.”** Use the last approved reference for this project. For the built-in house style, open the [drawing notes](references/nomadic-tribe.md). The [source frames](references/source-frames.md) show what the team studied. The [Gemini edit history](references/prompt-history.md) records how it became an original illustration.
 - **“我们来学一个新风格” / “Learn this new style.”** Start a separate [style study](references/learn-a-style.md) with the new references. Derive the palette, line, materials and composition from those images.
 - **“哪个适合动？” / “What would you animate?”** Inspect the actual frame. The [motion studies](references/motion-studies.md) cover contact, registration, layering and stillness. The [paper studies](references/paper-studies.md) cover pull-tabs, negative space and reading two states.
+
+## Critique, tell the story, or ship a working interaction
+
+- **“Why is the wrong thing winning my attention?”** Inspect actual pixels. Name one visible cue, one competing interpretation, one protected relationship and a single edit. Treat the proposed reading order as a hypothesis until someone reads it. Use [perception and narrative](references/perception-and-narrative.md) for grouping, hierarchy, annotation and sequence.
+- **“Revise only this part.”** Use the selected draft and a separate positional guide where helpful. For aligned stills, [check a local edit](references/check-a-local-edit.md) with a change map. A newly drawn scene needs a qualitative comparison instead.
+- **“Build it so I can try it.”** Deliver the working artifact in the requested medium. Use the [motion and production guide](references/motion-to-production.md) to specify endpoints, a fixed anchor, meaningful transitions, non-drag access, cancellation and reduced motion. Exercise the actual controls both ways. On a snapping ticket or pull-tab, also drag out, return to the starting point and release. Preserve the starting state on that reversal and distinguish it from a tap. Report the observed endpoint. If the user asked only for a sketch or prompt, stop there.
 
 ## Direct the next pass
 
@@ -25,6 +32,6 @@ Start with the reader and the scene. What should someone see first? What should 
 
 For motion, identify the fixed point, moving edges and final still. For interaction, add the gesture, the state it selects and what the reader learns. If the contours do not meet or a moving layer would expose missing artwork, use a smaller movement, choose a cut or specify the required redraw. A diptych can already communicate a complete action.
 
-For a data story, put verified values, dates and units on the selected states in code or in the charting tool. The generated image supplies the scene. During a continuous drag, distinguish graphical movement from observations that exist only at the endpoints. Check gesture, endpoint and readout in the implemented artifact before describing it as working.
+For a data story, put verified values, dates and units on the selected states in code or in the charting tool. The generated image supplies the scene. During a continuous drag, distinguish graphical movement from observations that exist only at the endpoints. Pause the actual control at halfway. Read each visible number together with its time or category, including fragments of outgoing labels. Place a destination cue where the gesture ends when the choice is otherwise unclear. Test the paper surface and any separate navigation buttons explicitly. Check the settled reading and the interrupted one before describing the interaction as working.
 
 [MIT license and visual credits](ASSET-CREDITS.md)

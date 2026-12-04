@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f2e8"><title>Evening crossings · Dock field notes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e8;color:#203a32;font:16px Georgia,serif}body:after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}main{max-width:1120px;margin:auto;padding:30px 5vw 40px}.mono,button,.label{font:600 11px/1.4 'Courier New',monospace;letter-spacing:.12em;text-transform:uppercase}header,footer,.head,.row,.controls{display:flex;justify-content:space-between;align-items:center}header{border-bottom:2px solid;padding-bottom:15px}.brand{display:flex;align-items:center;gap:12px}.waves{font:28px/1 Georgia;transform:scaleX(1.3)}h1{font:normal clamp(48px,7.2vw,92px)/1 Georgia;margin:50px 0 10px;letter-spacing:-.065em}p{font:19px/1.5 Georgia;margin:0}.stage{margin:42px 0 28px;filter:drop-shadow(2px 5px 2px #40372125)}.ticket{display:grid;grid-template-columns:40% 1fr 42px;background:#f4dfb4;border:1px solid #b7a481;position:relative;mask:radial-gradient(circle at 0 50%,transparent 8px,#000 9px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 8px,#000 9px) right/51% 100% no-repeat}.plate{background:#bfd1b4;display:flex;flex-direction:column;padding:24px 20px 17px;justify-content:space-between;position:relative;border-right:1px solid #536851}.plate .mono{display:flex;justify-content:space-between;font-size:10px}canvas{width:100%;height:auto;display:block}.body{padding:24px clamp(16px,3vw,38px)}.stub{border-left:2px dashed #b19f7c;writing-mode:vertical-rl;display:grid;place-items:center}.stub span{letter-spacing:.22em}.head{border-bottom:1px solid;padding-bottom:9px}.hour{font:normal clamp(29px,4.5vw,56px)/1.2 Georgia;letter-spacing:-.055em;margin:12px 0 14px;font-variant-numeric:lining-nums tabular-nums}.row{padding:5px 0;font-size:18px}.row b{font:22px 'Courier New',monospace}.net{margin-top:8px;padding-top:9px;border-top:1px solid #ad9e7e}.net strong{font: bold 34px Georgia}.negative{color:#9c391f}.track{margin-top:22px;height:46px;position:relative;background:linear-gradient(#635f4b,#635f4b) center/100% 4px no-repeat}.track:before,.track:after{content:"";position:absolute;top:16px;height:14px;width:2px;background:#635f4b}.track:after{right:0}.tab{position:relative;z-index:1;color:#fff7e2;background:#a74629;border:1px solid #7b321c;box-shadow:1px 2px 0 #947a56;height:45px;width:108px;touch-action:pan-y;cursor:grab;user-select:none;letter-spacing:.08em;transition:transform .15s ease-out}.tab:active{cursor:grabbing}.drag{transition:none}.controls{gap:14px;flex-wrap:wrap}.choices{display:flex;gap:6px}.choices button{background:transparent;color:#203a32;border:1px solid #758578;padding:12px 16px;min-height:44px;cursor:pointer;letter-spacing:.02em}.choices [aria-pressed=true]{background:#233e34;color:#fff9e9}.controls p{font:italic 16px Georgia}.note{border-top:1px solid #9caa97;margin-top:32px;padding:17px 0;display:flex;gap:24px;align-items:baseline}.note p{font-size:17px}.label{white-space:nowrap}button:focus-visible{outline:3px solid #145c90;outline-offset:3px}@media(min-width:1200px){main{padding-inline:32px}}@media(max-width:650px){main{padding:18px 16px}h1{margin-top:30px}.stage{margin:24px 0 18px}.ticket{grid-template-columns:1fr 24px}.plate{grid-column:1;aspect-ratio:15/8;padding:10px 16px;border:0;border-bottom:1px solid #536851;overflow:hidden}
+/* Keep the canvas at its natural 3:2 ratio and crop the lower water at the plate edge. */
+.plate canvas{position:absolute;top:0;left:0}.plate .mono{z-index:1}.plate .mono:last-child{display:none}.body{grid-column:1;padding:15px 20px 18px}.stub{grid-column:2;grid-row:1/3}.hour{font-size:38px;margin:8px 0}.track{margin-top:13px}.controls{align-items:flex-start;flex-direction:column}.note{gap:9px;flex-direction:column;margin-top:19px}header .mono{font-size:10px}.row{padding:2px 0}p{font-size:17px}}@media(prefers-reduced-motion:reduce){.tab{transition:none}}
+</style></head><body><main><header class="mono"><span class="brand"><span class="waves" aria-hidden="true">≋</span> Dock field notes</span><span>Evening watch</span></header>
+<h1>Evening crossings</h1><p>Two hours at the ferry dock. When do departures overtake arrivals?</p>
+<section class="stage" aria-label="Interactive ferry ticket"><div class="ticket"><div class="plate"><div class="mono"><span>Ferry service</span><span>⚓</span></div><canvas width="720" height="480" aria-label="Ink drawing of a passenger ferry beside a timber piling" role="img"></canvas><div class="mono"><span>Dockside profile</span><span>Fig. A</span></div></div>
+<div class="body"><div class="head mono"><span>Dock tally</span><span id="num">01 / 02</span></div><div class="hour" id="hour">18:00–19:00</div><div class="row">Arrivals <b id="arr">8</b></div><div class="row">Departures <b id="dep">3</b></div><div class="row net"><span>Net arrivals</span><strong id="net">+5</strong></div><div class="track"><button class="tab" aria-label="Switch to the second hour">Pull →</button></div></div><div class="stub mono"><span>Ferry dock · Hourly record</span></div></div></section>
+<div class="controls"><p>Slide the ticket tab, or choose an hour.</p><div class="choices" aria-label="Recorded hour" role="group"><button aria-pressed="true">18:00–19:00</button><button aria-pressed="false">19:00–20:00</button></div></div>
+<div class="note"><span class="label">Field note</span><p aria-live="polite" aria-atomic="true" id="note">In the first hour, 8 arrivals minus 3 departures gives +5 net arrivals.</p></div></main>
+<script>
+const c=document.querySelector('canvas'),g=c.getContext('2d');g.scale(2,2);
+const ink='#274c40',paper='#e9e4c6',green='#829f84',red='#a4472e';
+function path(points,fill,line=ink,w=1){g.beginPath();points.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));if(fill){g.closePath();g.fillStyle=fill;g.fill()}if(line){g.lineWidth=w;g.strokeStyle=line;g.stroke()}}
+function box(x,y,w,h,col){g.fillStyle=col;g.fillRect(x,y,w,h)}
+let seed=431;function rand(){seed=(seed*16807)%2147483647;return seed/2147483647}
+g.fillStyle='#d9c994';g.beginPath();g.arc(258,62,23,0,7);g.fill();
+path([[-8,128],[41,109],[65,116],[115,90],[154,109],[191,100],[225,113],[283,88],[323,100],[369,78],[369,138],[-8,138]],'#9eb69b',null);
+for(let i=0;i<120;i++){let x=rand()*360,y=135+rand()*97;path([[x,y],[x+4+rand()*25,y-.7]],null,'#6c9079',.65)}
+// A double-deck ferry, printed broadside above a broken reflection.
+path([[28,145],[300,143],[326,134],[308,156],[285,166],[62,167],[42,161]],ink);
+path([[42,151],[296,149],[316,142]],null,paper,2);
+path([[54,143],[56,120],[82,115],[277,114],[294,141]],paper);
+path([[68,117],[73,102],[101,96],[252,96],[267,114]],paper);
+path([[67,101],[98,94],[254,93],[258,97],[99,99]],ink);
+path([[49,121],[81,114],[279,112],[282,116],[83,118]],ink);
+for(let x=83;x<255;x+=14){box(x,102,9,9,ink);box(x+1,103,2,5,green)}
+for(let x=68;x<278;x+=16){box(x,124,11,12,ink);box(x+1,125,2,7,green)}
+path([[145,94],[142,73],[159,73],[164,94]],red);path([[142,76],[159,76]],null,ink,4);
+path([[180,93],[181,56],[182,93]],ink);path([[182,57],[201,60],[182,65]],red);
+path([[180,68],[219,93]],null,ink,.7);path([[180,69],[166,93]],null,ink,.7)
+for(let i=0;i<55;i++){let x=45+rand()*248,y=170+rand()*17;path([[x,y],[x+rand()*16,y-.4]],null,'#557563',1)}
+for(let x of [11,29]){path([[x,148],[x+1,111],[x+7,109],[x+8,174],[x,177]],ink);path([[x+3,114],[x+3,166]],null,green)}
+path([[0,135],[39,131],[40,137],[0,142]],ink);
+for(let i=0;i<3;i++){let x=50+i*21,y=50-i%2*6;path([[x,y],[x+4,y+1],[x+6,y+4],[x+9,y+1],[x+14,y]],null,ink,.9)}
+const tab=document.querySelector('.tab'), track=tab.parentElement,buttons=[...document.querySelectorAll('.choices button')],$=id=>document.getElementById(id);
+let state=0,gesture=null,visited=false;const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+function width(){return track.clientWidth-tab.offsetWidth}
+function move(x){tab.style.transform='translateX('+x+'px)'}
+function set(n){state=n;visited||=!!n;move(n*width());$('hour').textContent=buttons[n].textContent;$('num').textContent=n?'02 / 02':'01 / 02';$('arr').textContent=n?2:8;$('dep').textContent=n?9:3;$('net').textContent=n?'−7':'+5';$('net').classList.toggle('negative',!!n);tab.textContent=n?'← Return':'Pull →';tab.setAttribute('aria-label',n?'Return to the first hour':'Switch to the second hour');buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===n));$('note').textContent=n?'In 19:00–20:00, 2 arrivals minus 9 departures gives −7. The balance flips from positive to negative in this second hour.':visited?'Back at 18:00–19:00, arrivals lead by 5. In the following hour, departures lead by 7.':'In the first hour, 8 arrivals minus 3 departures gives +5 net arrivals.'}
+function end(n){const id=gesture?.id;gesture=null;tab.classList.remove('drag');if(id!=null&&tab.hasPointerCapture(id))tab.releasePointerCapture(id);set(n)}
+buttons.forEach((b,i)=>b.onclick=()=>end(i));tab.onclick=e=>{if(!e.detail)end(1-state)};
+tab.onpointerdown=e=>{if(gesture||e.button!==0)return;gesture={id:e.pointerId,x:e.clientX,n:state,drag:false};tab.setPointerCapture(e.pointerId);tab.classList.add('drag')};
+tab.onpointermove=e=>{if(gesture?.id!==e.pointerId)return;const dx=e.clientX-gesture.x;gesture.drag||=Math.abs(dx)>5;if(!reduce.matches)move(Math.max(0,Math.min(width(),gesture.n*width()+dx)))};
+tab.onpointerup=e=>{if(gesture?.id!==e.pointerId)return;const dx=e.clientX-gesture.x;end(gesture.drag||Math.abs(dx)>5?Number(gesture.n*width()+dx>width()/2):1-gesture.n)};
+tab.onlostpointercapture=tab.onpointercancel=e=>{if(gesture?.id===e.pointerId)end(gesture.n)};
+tab.onkeydown=e=>{if(e.key==='Escape'&&gesture)end(gesture.n)};
+new ResizeObserver(()=>end(state)).observe(track);
+</script></body></html>

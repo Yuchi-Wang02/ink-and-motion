@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f0e5">
+<title>At the waterline · The Ink &amp; Motion reading room</title>
+<meta name="description" content="A reading room for the original D.C. bicycle illustrations. Follow a shoreline, inspect an ink impression and turn the paper to compare two hours.">
+<style>
+:root{color-scheme:light;--paper:#f7f2e6;--ink:#282631;--muted:#60594e;--line:#c9beaa;--plum:#38283c;--river:#20283b;--red:#8f382d;--serif:"Baskervville","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:"Atkinson Hyperlegible Next","Avenir Next","Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans)}button,a{font:inherit;color:inherit;touch-action:manipulation}button{cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #c4472d;outline-offset:4px}a{text-underline-offset:.23em}img{display:block;max-width:100%}button[aria-pressed=true]{font-weight:650}.skip{position:fixed;left:10px;top:-100px;z-index:10;background:var(--paper);padding:10px}.skip:focus{top:10px}.shell{width:min(1330px,100% - clamp(34px,8vw,144px));margin:auto}.mast{height:75px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:18px}.wordmark{font:italic clamp(25px,3vw,36px)/1 var(--serif);letter-spacing:-.055em;text-decoration:none}.toplinks{display:flex;align-items:center;gap:24px;font-size:14px}.toplinks a{white-space:nowrap;text-decoration:none}.toplinks a:last-child{border-bottom:1px solid currentColor}
+section{scroll-margin-top:12px}.hero-frame{position:relative;margin-top:20px;isolation:isolate;background:#20273b;overflow:hidden}.hero-frame img{width:100%;height:auto}.hero-title{position:absolute;left:clamp(18px,5vw,78px);top:clamp(15px,4.4vw,72px);color:#fbf2dc;pointer-events:none}.hero-frame[data-image=basket] .hero-title{color:#272b39}.hero-title p{margin:0 0 4px;font-size:clamp(11px,1.05vw,16px);font-weight:600;letter-spacing:.04em}.hero-title h1{margin:0;font:normal clamp(36px,7.8vw,130px)/.97 var(--serif);letter-spacing:-.075em}.hero-title h1 em{font-weight:normal}.hero-frame::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px #42352d2b}.hero-colophon{display:flex;justify-content:space-between;align-items:flex-start;gap:25px;padding:15px 0 21px;border-bottom:1px solid var(--line)}.hero-colophon p{margin:0;max-width:58ch;color:var(--muted)}.choices{display:flex;gap:3px;flex-wrap:wrap;align-items:center}.choices button,.ink-btn{border:1px solid transparent;background:none;padding:8px 13px;min-height:41px;line-height:1.1;font-size:14px;color:inherit}.choices button[aria-pressed=true]{border-color:currentColor;border-radius:55% 49% 51% 44% / 49% 49% 53% 51%}.choices button:not([aria-pressed=true]):hover,.ink-btn:hover{text-decoration:underline;text-underline-offset:4px}.contents{display:flex;gap:15px 28px;flex-wrap:wrap;font-size:14px;margin:17px 0}.contents a{text-decoration:none}.contents a:hover,.toplinks a:hover{text-decoration:underline}.contents a span{font:italic 16px var(--serif);color:var(--red);padding-right:.35em}.chapter{margin:105px auto 45px}.kicker{font:italic 21px var(--serif);color:var(--red);margin:0 0 8px}.chapter h2,.endnote h2{margin:0;font:normal clamp(40px,5.6vw,88px)/.99 var(--serif);letter-spacing:-.065em}.lead{max-width:58ch;font-size:clamp(16px,1.25vw,20px);margin:15px 0 28px}.spread{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3px,.65vw,13px)}figure{margin:0}.spread figure img{width:100%;height:auto;background:#f2eadb}.caption{margin:10px 0 0;font-size:14px;color:var(--muted);line-height:1.45}.caption b{font:italic 19px var(--serif);color:var(--ink);margin-right:6px}.inner-leaf{margin-top:38px}.book-label{font:italic clamp(23px,2.6vw,36px)/1.1 var(--serif);margin:0 0 10px;letter-spacing:-.045em}.foldout{margin:32px 0;padding:13px 0 0;border-block:1px solid var(--line)}summary{width:fit-content;list-style:none;cursor:pointer;display:flex;gap:12px;align-items:baseline;font:italic clamp(21px,2.1vw,31px)/1.5 var(--serif);margin-bottom:9px}.foldout summary::before{content:"+";font:normal 24px var(--serif);color:var(--red)}.foldout[open] summary::before{content:"−"}summary::-webkit-details-marker{display:none}.foldout-body{padding:5px 0 21px}.proof-spread{display:grid;grid-template-columns:minmax(0,2fr) minmax(200px,.72fr);gap:clamp(15px,4vw,70px);align-items:center}.proof-spread>img{width:100%;height:auto}.margin h3{font:italic clamp(24px,2.4vw,35px)/1.1 var(--serif);margin:0 0 11px;letter-spacing:-.04em}.margin p{margin:0 0 12px;max-width:42ch}.margin .choices{margin:8px 0 14px}.margin .choices button:first-child{margin-left:-10px}.small-link{font-size:14px}
+.dark{background:var(--plum);color:#f7f0e0;padding:42px 0 50px;margin:75px 0 0}.dark .chapter{margin:0 0 26px}.dark .kicker{color:#f2beab}.dark .lead{color:#ebdfd0}.bench{display:grid;grid-template-columns:minmax(0,3.2fr) minmax(185px,1fr);gap:clamp(17px,4vw,64px);align-items:center}.mat{position:relative;background:#f1e8d6;overflow:hidden}.mat>img{width:100%;height:auto}.pinpoint{position:absolute;border:1.5px solid #c14730;border-radius:50%;width:11%;aspect-ratio:1;transform:translate(-50%,-50%);box-shadow:0 0 0 1px #fff9;pointer-events:none}.loupe{background-color:#efe7d7;aspect-ratio:1.42;border:5px solid #eee2cc;box-shadow:1px 3px 0 #181324;margin:14px 0 9px;background-repeat:no-repeat;background-size:320% auto}.bench-list{display:flex;flex-wrap:wrap;gap:0 11px;border-top:1px solid #aa959a77;margin-top:18px;padding-top:13px}.bench-list button{padding:8px 10px}.bench .ink-btn{color:#f5ddc1;border-bottom:1px solid #b6a098;padding-inline:0}.dark a{color:#f5ddc1}.dark details{border-color:#aa959a77;margin-bottom:0}.dark details summary::before{color:#f2beab}.material{display:grid;grid-template-columns:minmax(0,1.5fr) 1fr;align-items:center;gap:30px}.material img{width:100%}.material .margin{padding-right:15px}
+.press{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(215px,1fr);gap:clamp(20px,5vw,85px);align-items:center}.press-image{height:auto;width:100%;background:#eee9d9}.ledger{padding:17px 0 12px;border-block:1px solid var(--line)}.ledger table{border-collapse:collapse;width:100%;margin:8px 0 5px}.ledger caption{text-align:left;font:italic 17px var(--serif);margin-bottom:6px}.ledger td,.ledger th{padding:4px 7px 4px 0;text-align:left}.ledger th{font-size:14px;font-weight:500}.ledger td{font:normal 27px/1.2 var(--serif);font-variant-numeric:tabular-nums}.ledger td:last-child{text-align:right}.ledger .choices{padding-top:2px}.ledger p{margin:7px 0 0;font-size:14px;max-width:36ch}.press .margin>p{font-size:15px}.press-nav{border-top:1px solid var(--line);padding-top:12px;margin-top:18px}.press-nav button:first-child{margin-left:-9px}.readout-title{font-weight:600;font-size:15px}
+.night{background:#253537;color:#f7f1e1;padding:clamp(36px,5vw,80px) 0 60px;margin-top:85px}.night .chapter{margin:0 0 30px}.night .kicker,.night .caption{color:#e1c7a9}.night .caption b{color:#f7edd9}.night .spread{gap:clamp(4px,1.3vw,24px)}.endnote{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(190px,1fr);gap:clamp(20px,4vw,70px);align-items:center;margin-top:54px}.endnote img{width:100%}.endnote h3{font:normal clamp(31px,3.2vw,55px)/.99 var(--serif);letter-spacing:-.055em;margin:0 0 12px}.endnote p{max-width:36ch}.endnote .choices{margin-left:-9px}.night a{color:#f4d6ac}.footer{display:flex;justify-content:space-between;gap:26px;align-items:baseline;padding-block:25px 40px;color:var(--muted);font-size:13px}.footer p{margin:0;max-width:67ch}.footer nav{display:flex;gap:14px;flex-wrap:wrap}.footer a{white-space:nowrap}
+[hidden]{display:none!important}@keyframes settle{from{opacity:.65;transform:translateY(3px)}to{opacity:1;transform:none}}.just-changed{animation:settle 190ms ease-out}.status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:760px){.shell{width:calc(100% - 32px)}.mast{height:57px}.toplinks{gap:12px;font-size:12px}.hero-frame{margin-top:12px}.hero-colophon{display:block;padding:10px 0 14px}.hero-colophon p{font-size:14px}.hero-colophon .choices{margin:5px 0 0 -9px}.contents{gap:7px 14px;font-size:13px;line-height:1.8}.chapter{margin:55px auto 24px}.spread{grid-template-columns:1fr;gap:22px}.proof-spread,.bench,.material,.press,.endnote{grid-template-columns:1fr;gap:16px}.proof-spread .margin{max-width:100%}.dark{padding:31px 0;margin-top:40px}.bench .margin>.loupe{width:min(230px,75%)}.bench-list{margin-top:12px}.material .margin{padding:0}.endnote{margin-top:34px}.night{margin-top:43px}.footer{display:block}.footer nav{margin-top:10px}.dark .lead,.lead{margin:11px 0 20px}.press-nav{padding-top:9px}.margin p{max-width:54ch}.inner-leaf{margin-top:25px}.caption{margin-top:6px}.hero-title{left:15px;top:12px}.hero-title h1{font-size:clamp(28px,8vw,57px)}.hero-title p{font-size:10px}.kicker{font-size:18px}.choices button,.ink-btn{min-height:44px}.ledger{padding-block:10px}.ledger table{max-width:360px}.ledger p{max-width:54ch}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head><body>
+<a class="skip" href="#waterline">Skip to the plates</a>
+<header class="mast shell"><a class="wordmark" href="index.html">Ink &amp; Motion</a><nav class="toplinks" aria-label="Project links"><a href="index.html#flower">Working proofs</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion#install">Get the skill</a></nav></header>
+<main>
+<div class="shell">
+<figure class="hero-frame" id="hero" data-image="dusk"><img id="hero-art" src="media/plates/dusk.webp" width="1376" height="768" alt="Indigo sky and a narrow band of cream above the lake. Only the tip of a bicycle saddle breaks the lower right corner."><figcaption class="hero-title"><p>Washington, D.C. · A print reading room</p><h1>At the <em>waterline</em></h1></figcaption></figure>
+<div class="hero-colophon"><p id="hero-caption">Find the saddle first. Across the water, a white dome fits inside the thin strip of paper between sky and lake.</p><div class="choices" role="group" aria-label="Choose a foreground" data-choice="hero"><button type="button" data-key="dusk" aria-pressed="true">Saddle</button><button type="button" data-key="basket" aria-pressed="false">Basket</button></div></div>
+<nav class="contents" aria-label="Chapters"><a href="#waterline"><span>I</span> The shore</a><a href="#marks"><span>II</span> The mark</a><a href="#measures"><span>III</span> The measure</a><a href="#absence"><span>IV</span> The absence</a></nav>
+<section id="waterline"><header class="chapter"><p class="kicker">I · The shore</p><h2>Look for the rider.</h2><p class="lead">In one print, a small rider crosses the edge of a giant shadow. In the facing print, the shore folds just enough to carry a bicycle. Find the red figure in each.</p></header>
+<div class="spread"><figure><img width="1376" height="768" src="media/plates/shadow.webp" alt="One tiny red rider alone beside a branching purple shadow spreading across an ivory street."><figcaption class="caption"><b>Tree shadow.</b> The branches leave the frame. The rider gives them scale.</figcaption></figure><figure><img width="1376" height="768" src="media/plates/petal.webp" alt="A pink shore folds into a pointed petal in the foreground, with a small rider farther along the road."><figcaption class="caption"><b>Petal at the fold.</b> The same small accent leads the eye along the pink strip.</figcaption></figure></div>
+<details id="wire" class="foldout"><summary>Open the wire-and-shore proofs</summary><div class="proof-spread foldout-body"><img id="wire-art" src="media/plates/wire.webp" alt="A low dark basket and a pale line of shore occupy different heights of the print."><div class="margin"><h3>Where the lines meet</h3><div class="choices" role="group" aria-label="Wire proof" data-choice="wire"><button data-key="wire" aria-pressed="true">First pull</button><button data-key="wire-guide" aria-pressed="false">Drawn guide</button><button data-key="wire-revision" aria-pressed="false">Revision</button></div><p id="wire-caption">The basket is recognizable. Its wire ends below the distant strip of shore, with open water still between them.</p><a class="small-link" href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/ink-and-motion/references/print-room.md">Read the directions sent to Gemini</a></div></div></details>
+</section></div>
+<section class="dark" id="marks"><div class="shell"><header class="chapter"><p class="kicker">II · The mark</p><h2>Follow one edge.</h2><p class="lead">Open a detail and follow the ink. A wheel touching water, a wheel leaving a dock and a wheel passing through the press each give the eye a different edge to follow.</p></header>
+<div class="bench"><div class="mat"><img id="mark-art" width="1376" height="768" src="media/plates/water.webp" alt="A large rust-red bicycle rim touches several elliptical ripples in a violet lake."><span id="pin" class="pinpoint" hidden></span></div><div class="margin"><h3 id="mark-title">Wheel into water</h3><p id="mark-caption">Several ellipses pass under the heavy rim. A ripple can begin at contact. Making the entire wheel become a single line would require another drawing.</p><button type="button" class="ink-btn" id="open-loupe" aria-expanded="false" aria-controls="loupe">Open the detail</button><div id="loupe" class="loupe" role="img" aria-label="Enlargement of the rim at the water" hidden></div><a id="mark-link" class="small-link" hidden href="index.html#wheel">Work the three ink passes</a></div></div>
+<div class="choices bench-list" role="group" aria-label="Choose a mark" data-choice="mark"><button data-key="water" aria-pressed="true">Water</button><button data-key="hands" aria-pressed="false">Hands</button><button data-key="register" aria-pressed="false">Registration</button><button data-key="bell" aria-pressed="false">Bell</button><button data-key="lift" aria-pressed="false">Lifted print</button></div>
+<details id="materials" class="foldout"><summary>Pull out the material proofs</summary><div class="material foldout-body"><img id="material-art" src="media/plates/weave.webp" alt="A rider follows a pale woven diagonal through dark threads."><div class="margin"><h3 id="material-title">Woven crossing</h3><p id="material-caption">Thread holds the dark ground together. The crossing takes the width of a single pale band.</p><div class="choices" role="group" aria-label="Choose a printing material" data-choice="material"><button data-key="weave" aria-pressed="true">Weave</button><button data-key="cut" aria-pressed="false">Cut paper</button><button data-key="line" aria-pressed="false">Pen</button><button data-key="type" aria-pressed="false">Type</button></div></div></div></details>
+</div></section>
+<section id="measures" class="shell"><header class="chapter"><p class="kicker">III · The measure</p><h2>Turn the paper.</h2><p class="lead">First hold the station names still and change the hour. The other leaves let you change the weekend baseline or measure the distance between the same two stations.</p></header>
+<div class="press"><figure><img id="measure-art" class="press-image" src="media/plates/fold.webp" width="1376" height="768" alt="Two shallow folds on an ivory paper theatre show the same street beside a pull tab."></figure><div class="margin"><h3 id="measure-title">Two faces of the street</h3><p id="measure-caption">A fold gives the street two faces. Compare net returns at the two stations on March 29, 2025.</p><div class="ledger" id="ledger"></div><p><a class="small-link" id="measure-link" href="index.html#hour">Pull the working paper tab</a></p></div></div>
+<div class="choices press-nav" role="group" aria-label="Choose a measuring instrument" data-choice="measure"><button data-key="fold" aria-pressed="true">A fold</button><button data-key="tree" aria-pressed="false">A shadow</button><button data-key="weekends" aria-pressed="false">A baseline</button><button data-key="dividers" aria-pressed="false">A pair of dividers</button></div>
+</section>
+<section class="night" id="absence"><div class="shell"><header class="chapter"><p class="kicker">IV · The absence</p><h2>Where was the bicycle?</h2><p class="lead">The first drawing shows a line of empty docks. In the second, the missing bicycle takes up most of the page. Read the two impressions together.</p></header>
+<div class="spread"><figure><img width="1376" height="768" src="media/plates/docks.webp" alt="A row of empty docks recedes along the park."><figcaption class="caption"><b>Empty docks.</b> A hand points at a gap in the row.</figcaption></figure><figure><img width="1377" height="768" src="media/plates/cutout.webp" alt="A cream bicycle-shaped opening in dark ink dwarfs a small red person to its left."><figcaption class="caption"><b>Cut through.</b> The wheels, frame and handlebar are the colour of the paper.</figcaption></figure></div>
+<div class="endnote"><figure><img id="beam-art" src="media/plates/beam.webp" alt="An ivory beam from a tiny streetlamp cuts a bicycle frame and wheels out of a dark field."></figure><div><h3>Leave the light on.</h3><p id="beam-caption">The lower edge of the light breaks around the frame. The bicycle becomes legible where ink gives way to paper.</p><div class="choices" role="group" aria-label="Choose an impression of the lamp" data-choice="beam"><button data-key="beam-proof" aria-pressed="false">Early impression</button><button data-key="beam" aria-pressed="true">Final impression</button></div></div></div></div></section>
+</main>
+<footer class="shell footer"><p>Case illustrations generated with Gemini under human art direction. The guide marks a requested edit. Illustrations carry the project’s separate visual credits. <a href="https://github.com/Yuchi-Wang02/ink-and-motion/blob/main/ink-and-motion/ASSET-CREDITS.md">Credits</a></p><nav aria-label="Continue reading"><a href="index.html#flower">Flower proof</a><a href="index.html#wheel">Wheel proof</a><a href="index.html#hour">Hour proof</a><a href="https://github.com/Yuchi-Wang02/ink-and-motion">GitHub</a></nav></footer><p class="status" id="announcement" role="status" aria-live="polite"></p>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const artPath=key=>'media/plates/'+key+'.webp';
+const plates={
+ hero:{
+  dusk:['Indigo sky, a low paper horizon and a single cropped saddle.','Find the saddle first. Across the water, a white dome fits inside the thin strip of paper between sky and lake.'],
+  basket:['A basket made of thin purple wires rises in front of a quiet blue lake.','The basket fills the near corner. Look back across the same low horizon and the distant dome becomes a small grey mark.']
+ },
+ wire:{
+  wire:['A dark wire basket stops below the cream strip of shore.','The basket is recognizable. Its wire ends below the distant strip of shore, with open water still between them.'],
+  'wire-guide':['A position drawing specifies the junction between the wire and the shoreline.','The guide fixes one meeting point. Follow the direction of the basket wire into the shore.'],
+  'wire-revision':['The peach shore meets the near left corner of a higher basket, then descends through its plum mesh.','The shore reaches the basket. Follow the peach line across the mesh. The plum rim takes a different path, and the dome has moved to the left.']
+ },
+ mark:{
+  water:['Wheel into water','A rust-red rim touches several ripples in a violet lake.','Several ellipses pass under the heavy rim. A ripple can begin at contact. Making the entire wheel become a single line would require another drawing.',.85,.69,'Where rim touches water'],
+  hands:['Borrow and return','A red bicycle meets a dock on the left. A sliver of paper separates a grey bicycle and its dock on the right.','The red wheel overlaps the dock. On the other side a narrow wedge of paper shows the grey wheel has been pulled free.',.66,.64,'The gap between wheel and dock'],
+  register:['Three ink passes','Three printed wheels progress from rust and blue-green impressions to a dark registered wheel.','Look at the middle hub. An offset rim shows two inks were laid down. In the final impression the hub stays still and the rims agree.',.50,.51,'The middle wheel hub'],
+  bell:['A bell takes flight','Small paper birds grow away from the bicycle bell in the lower left corner.','The smallest fold leaves the bell first. Along the diagonal the marks acquire wings. The spacing carries the sound.',.34,.62,'The first paper fold'],
+  lift:['Lifted impression','A hand lifts a translucent print over a dark block and two offset circular shapes.','The lifted sheet and the blank impression each own a circle. At this angle their centres differ. Keep the lift as a still and let the eye compare the two.',.57,.33,'The edge of the lifted print']
+ },
+ material:{
+  weave:['Woven crossing','A rider follows a pale woven diagonal through dark threads.','Thread holds the dark ground together. The crossing takes the width of a single pale band.'],
+  cut:['Cut-paper bend','A vermilion rider leans over a yellow paper bend against flat blue.','The rider leans into a bend cut from two sheets. Follow the blue edge to see how the curve was made.'],
+  line:['One pen line','Across a mostly white sheet a fine line joins the distant dome to a bicycle.','Most of the page stays white. A single unbroken line lets the eye travel all the way from the dome to the front wheel.'],
+  type:['Wheels in the title','The two O letters of BLOOM contain the wheels of a printed bicycle.','Read BLOOM, then inspect its two round letters. The wheels carry the title and the bicycle at the same time.']
+ },
+ measure:{
+  fold:['Two faces of the street','Two folds show the same street and a narrow pull tab.','A fold gives the street two faces. Compare net returns at the two stations on March 29, 2025.'],
+  tree:['The shadow moves on','A thin red curb joins a tree, its shadow and a line of bicycle docks.','Follow the same two stations into the next hour. At 14th Street, net returns fall from +26 to +2.'],
+  weekends:['Choose the comparison','Three botanical impressions sit on overlapping sheets.','The peak weekend stays fixed at 1,385 departures. Change which weekends count as the comparison.'],
+  dividers:['Between the points','Brass dividers span a small ink map and its strip of trees.','The two brass points stand for the two station locations. The 324 m reading is the straight-line distance between them.']
+ },
+ beam:{
+  'beam-proof':['A broad pale beam falls above two small dark wheels and several separate pale wedges.','The lamp picks out the wheels as two dark spots. The light and the bike still read as separate shapes.'],
+  beam:['An ivory beam cuts a bicycle frame and two wheels out of a dark blue-green field.','The lower edge of the light breaks around the frame. The bicycle becomes legible where ink gives way to paper.']
+ }
+};
+let activeMark='water',activeMeasure='fold';
+const chosenReadings={fold:0,tree:0,weekends:0};
+function changePlate(id,key,alt){
+ const img=$(id);img.alt=alt;img.src=artPath(key);
+ img.classList.remove('just-changed');void img.offsetWidth;img.classList.add('just-changed');
+}
+function write(id,value){$(id).textContent=value}
+function loupe(){
+ const info=plates.mark[activeMark], box=$('loupe'),show=$('open-loupe').getAttribute('aria-expanded')==='true';
+ box.hidden=!show;$('pin').hidden=!show;
+ $('open-loupe').textContent=show?'Close the detail':'Open the detail';
+ $('pin').style.left=info[3]*100+'%';$('pin').style.top=info[4]*100+'%';
+ if(!show)return;
+ box.setAttribute('aria-label',info[5]);
+ const img=$('mark-art');const ratio=img.naturalWidth/img.naturalHeight;
+ const dw=box.clientWidth,dh=box.clientHeight;if(!dw||!dh||!ratio)return;
+ const w=3.2*dw,h=w/ratio;
+ const x=Math.min(0,Math.max(dw-w,dw/2-info[3]*w)), y=Math.min(0,Math.max(dh-h,dh/2-info[4]*h));
+ box.style.backgroundImage='url("'+artPath(activeMark)+'")';
+ box.style.backgroundSize=w+'px '+h+'px';box.style.backgroundPosition=x+'px '+y+'px';
+}
+$('mark-art').addEventListener('load',loupe);
+$('open-loupe').addEventListener('click',e=>{e.currentTarget.setAttribute('aria-expanded',String(e.currentTarget.getAttribute('aria-expanded')!=='true'));loupe()});
+if(window.ResizeObserver)new ResizeObserver(loupe).observe($('loupe'));
+const hours=[
+ ['15:00–16:00','+17','+1'],['16:00–17:00','+26','−12'],['17:00–18:00','+2','−10']
+];
+function ledger(){
+ const box=$('ledger'),key=activeMeasure,selected=chosenReadings[key]||0;
+ const button=(label,i)=>'<button type="button" data-reading="'+i+'" aria-pressed="'+(i===selected)+'">'+label+'</button>';
+ const buttons=labels=>'<div class="choices" role="group" aria-label="Choose a comparison">'+labels.map(button).join('')+'</div>';
+ let output='';
+ if(key==='fold'||key==='tree'){
+   const offset=key==='fold'?0:1,record=hours[offset+selected];
+   output=buttons(hours.slice(offset,offset+2).map(d=>d[0]))+'<table><caption>Net returns · '+record[0]+'</caption><tbody><tr><th scope="row">14th Street</th><td>'+record[1]+'</td></tr><tr><th scope="row">12th Street</th><td>'+record[2]+'</td></tr></tbody></table><p>Returns minus departures, in trips.</p>';
+ }else if(key==='weekends'){
+   const comparison=selected?'1,310':'906',percent=selected?'+5.7%':'+52.9%';
+   output=buttons(['Two-weekend mean','Previous weekend'])+'<table><caption>Peak weekend against baseline</caption><tbody><tr><th scope="row">Baseline departures</th><td>'+comparison+'</td></tr><tr><th scope="row">Peak departures</th><td>1,385</td></tr><tr><th scope="row">Increase</th><td>'+percent+'</td></tr></tbody></table><p>'+(selected?'The immediately preceding weekend had 1,310 departures.':'The mean of the two preceding weekends is (502 + 1,310) ÷ 2.')+'</p>';
+ }else output='<table><caption>Station-to-station distance</caption><tbody><tr><th scope="row">Straight line</th><td>324 m</td></tr></tbody></table>';
+ box.innerHTML=output;
+ $('measure-link').hidden=key!=='fold'&&key!=='tree';
+}
+$('ledger').addEventListener('click',e=>{
+ const btn=e.target.closest('[data-reading]');if(!btn)return;
+ const idx=Number(btn.dataset.reading);chosenReadings[activeMeasure]=idx;ledger();
+ $('ledger').querySelector('[data-reading="'+idx+'"]').focus({preventScroll:true});write('announcement',$('ledger').innerText.trim());
+});
+const display={
+ hero(key,data){changePlate('hero-art',key,data[0]);$('hero').dataset.image=key;write('hero-caption',data[1])},
+ wire(key,data){changePlate('wire-art',key,data[0]);write('wire-caption',data[1])},
+ mark(key,data){activeMark=key;changePlate('mark-art',key,data[1]);write('mark-title',data[0]);write('mark-caption',data[2]);$('mark-link').hidden=key!=='register';loupe()},
+ material(key,data){changePlate('material-art',key,data[1]);write('material-title',data[0]);write('material-caption',data[2])},
+ measure(key,data){activeMeasure=key;changePlate('measure-art',key,data[1]);write('measure-title',data[0]);write('measure-caption',data[2]);ledger()},
+ beam(key,data){changePlate('beam-art',key,data[0]);write('beam-caption',data[1])}
+};
+for(const group of document.querySelectorAll('[data-choice]')){
+ group.addEventListener('click',e=>{
+  const b=e.target.closest('[data-key]');if(!b)return;
+  const mode=group.dataset.choice,key=b.dataset.key;
+  for(const item of group.querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));
+  display[mode](key,plates[mode][key]);write('announcement',plates[mode][key][mode==='hero'||mode==='wire'||mode==='beam'?1:2]);
+ });
+}
+ledger();
+function openLinkedLeaf(){
+ const linked=document.getElementById(location.hash.slice(1));
+ if(linked?.matches('details')){linked.open=true;linked.scrollIntoView({block:'start'})}
+}
+openLinkedLeaf();window.addEventListener('hashchange',openLinkedLeaf);
+</script></body></html>

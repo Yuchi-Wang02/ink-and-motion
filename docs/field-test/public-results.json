@@ -1,0 +1,208 @@
+{
+  "method": "Same ferry brief. Headless Chromium, native Chrome DevTools Protocol mouse, key and touch input. Desktop 1280×900, mobile emulation 390×844, device pixel ratio 1. DOM changes sampled with a MutationObserver and read at gesture steps. Both settled states visually inspected at both viewport sizes.",
+  "expected_records": [
+    "18:00–19:00|8|3|+5",
+    "19:00–20:00|2|9|−7"
+  ],
+  "limitations": "Three individual builds. Mobile emulation and CSS reduced-motion emulation. No physical phone, Safari, assistive-technology or participant-comprehension test.",
+  "rows": [
+    {
+      "artifact": "larch",
+      "html_sha256": "2ce5ef75a044fb04e64bd01df53749941df57ef36959bb8a60d19f39a2055ef3",
+      "records_observed": [
+        "18:00–19:00|8|3|+5",
+        "19:00–20:00|2|9|−7"
+      ],
+      "unexpected_records": [],
+      "mouse_drag_both_directions": true,
+      "single_pointer_control_both_directions": true,
+      "rapid_double_activation_returns_to_first": true,
+      "phone_tap_and_swipe_both_directions": true,
+      "touch_cancel_preserves_first_then_tap_advances": true,
+      "mouse_return_to_origin": {
+        "peak_travel_px": 110,
+        "release_delta_px": 2,
+        "stayed_on_first": false,
+        "next_primary_tap_shows_second": false,
+        "matched_at_common_85px_excursion": true
+      },
+      "touch_return_to_origin": {
+        "peak_travel_px": 54,
+        "release_delta_px": 2,
+        "stayed_on_first": true,
+        "next_primary_tap_shows_second": true
+      },
+      "keyboard": {
+        "tab_focus_visible": true,
+        "outline": "rgb(18, 62, 102) solid 3px",
+        "enter_forward_space_back": true,
+        "arrows_forward_back": true
+      },
+      "css_reduced_motion": {
+        "preference_active": true,
+        "both_directions_work": true,
+        "no_transform_change_while_dragging": true,
+        "no_active_animation_sampled": true,
+        "endpoint_position_change_on_release": false
+      },
+      "mobile_geometry": {
+        "viewport_width_px": 390,
+        "scroll_width_px": 390,
+        "page_height_first_second_px": [
+          844,
+          844
+        ],
+        "primary_target_box_px": [
+          49,
+          262
+        ],
+        "tap_alternative_box_px": [
+          49,
+          262
+        ],
+        "data_label_font_px": {
+          "arrivals": 9,
+          "departures": 9,
+          "net arrivals": 9
+        },
+        "offscreen_or_ancestor_clipped_text": []
+      },
+      "desktop_offscreen_or_ancestor_clipped_text_first": [],
+      "screenshot_observation": "Dusk palette changes with the selected hour. On mobile the page and field note fit, the ferry drawing is cropped at the left edge, and labels under the counts are 9px.",
+      "remote_http_requests": 0,
+      "uncaught_page_errors": 0
+    },
+    {
+      "artifact": "alder",
+      "html_sha256": "f9bbb447b26f940582198ab4363f396f5a33998fc0ae762356a3adacd580dc0c",
+      "records_observed": [
+        "18:00–19:00|8|3|+5",
+        "19:00–20:00|2|9|−7"
+      ],
+      "unexpected_records": [],
+      "mouse_drag_both_directions": true,
+      "single_pointer_control_both_directions": true,
+      "rapid_double_activation_returns_to_first": true,
+      "phone_tap_and_swipe_both_directions": true,
+      "touch_cancel_preserves_first_then_tap_advances": true,
+      "mouse_return_to_origin": {
+        "peak_travel_px": 110,
+        "release_delta_px": 2,
+        "stayed_on_first": false,
+        "next_primary_tap_shows_second": false,
+        "matched_at_common_85px_excursion": true
+      },
+      "touch_return_to_origin": {
+        "peak_travel_px": 100,
+        "release_delta_px": 2,
+        "stayed_on_first": false,
+        "next_primary_tap_shows_second": false
+      },
+      "keyboard": {
+        "tab_focus_visible": true,
+        "outline": "rgb(184, 73, 40) solid 3px",
+        "enter_forward_space_back": true,
+        "arrows_forward_back": true
+      },
+      "css_reduced_motion": {
+        "preference_active": true,
+        "both_directions_work": true,
+        "no_transform_change_while_dragging": true,
+        "no_active_animation_sampled": true,
+        "endpoint_position_change_on_release": false
+      },
+      "mobile_geometry": {
+        "viewport_width_px": 390,
+        "scroll_width_px": 390,
+        "page_height_first_second_px": [
+          844,
+          844
+        ],
+        "primary_target_box_px": [
+          323,
+          173
+        ],
+        "tap_alternative_box_px": [
+          151,
+          46
+        ],
+        "data_label_font_px": {
+          "arrivals": 9,
+          "departures": 9,
+          "net arrivals": 8
+        },
+        "offscreen_or_ancestor_clipped_text": []
+      },
+      "desktop_offscreen_or_ancestor_clipped_text_first": [],
+      "screenshot_observation": "Net and sign are prominent on a compact tilted ticket. A separate Turn ticket button sits below. The entire note fits at 390px, and the net label and sign use 8px type.",
+      "remote_http_requests": 0,
+      "uncaught_page_errors": 0
+    },
+    {
+      "artifact": "willow",
+      "html_sha256": "6d11a72c74c156efc43f1d3c8cad94edaa7cdc116810686a272ea78fcd5aef64",
+      "records_observed": [
+        "18:00–19:00|8|3|+5",
+        "19:00–20:00|2|9|−7"
+      ],
+      "unexpected_records": [],
+      "mouse_drag_both_directions": true,
+      "single_pointer_control_both_directions": true,
+      "rapid_double_activation_returns_to_first": true,
+      "phone_tap_and_swipe_both_directions": true,
+      "touch_cancel_preserves_first_then_tap_advances": true,
+      "mouse_return_to_origin": {
+        "peak_travel_px": 406,
+        "release_delta_px": 2,
+        "stayed_on_first": true,
+        "next_primary_tap_shows_second": true,
+        "matched_at_common_85px_excursion": true
+      },
+      "touch_return_to_origin": {
+        "peak_travel_px": 184,
+        "release_delta_px": 2,
+        "stayed_on_first": true,
+        "next_primary_tap_shows_second": true
+      },
+      "keyboard": {
+        "tab_focus_visible": true,
+        "outline": "rgb(20, 92, 144) solid 3px",
+        "enter_forward_space_back": true,
+        "arrows_forward_back": false
+      },
+      "css_reduced_motion": {
+        "preference_active": true,
+        "both_directions_work": true,
+        "no_transform_change_while_dragging": true,
+        "no_active_animation_sampled": true,
+        "endpoint_position_change_on_release": true
+      },
+      "mobile_geometry": {
+        "viewport_width_px": 390,
+        "scroll_width_px": 390,
+        "page_height_first_second_px": [
+          902,
+          928
+        ],
+        "primary_target_box_px": [
+          108,
+          45
+        ],
+        "tap_alternative_box_px": [
+          109,
+          44
+        ],
+        "data_label_font_px": {
+          "arrivals": 18,
+          "departures": 18,
+          "net arrivals": 18
+        },
+        "offscreen_or_ancestor_clipped_text": []
+      },
+      "desktop_offscreen_or_ancestor_clipped_text_first": [],
+      "screenshot_observation": "18px labels improve mobile reading. The full field note is visible after scrolling. The 720×480 canvas renders at 332×125 on mobile with object-fit fill, stretching the drawing horizontally. Mobile and desktop screenshots show the sun as an oval and a circle respectively.",
+      "remote_http_requests": 0,
+      "uncaught_page_errors": 0
+    }
+  ]
+}

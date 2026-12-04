@@ -1,0 +1,17 @@
+⚠️ DEGRADED: single-context (sub-agent spawn failed because the thread store could not load the review context). I applied the local Impeccable critique rubric directly.
+
+**The ticket makes the first hour easy to understand. Its weakest point is showing the reader how to discover the second.** In both captures, the selected hour is 18:00–19:00. The tally gives 8 arrivals, 3 departures and a bold **+5**. Neither capture shows 19:00–20:00, so the second value, the sign change and the feedback after pulling are unverified.
+
+| Priority | What the screenshots show | Why it matters |
+|---|---|---|
+| **F1 · P1 — The pull has a direction but no labelled destination.** | In both layouts, the rust-colored **PULL →** tab points along a horizontal rule that ends in a bare tick. The text that explains sliding and the buttons that name the hours sit outside the ticket. On desktop, the instruction is at the far left below the illustration, while the choices are at the far right. | A first-time reader can see where to pull. To predict what the pull will reveal, they have to connect three separate elements. The hour buttons provide a clear alternative, but the paper gesture itself leaves the most important fact implicit: the other end represents the next recorded hour. |
+| **F2 · P2 — The hour has more visual emphasis than the quantity being investigated.** | On desktop, the time is the largest type on the ticket. Below it, “Net arrivals” sits at the left edge of the ledger and **+5** at the far right. The phone preserves the same alignment over a shorter distance. | The right-aligned 8, 3 and +5 make the arithmetic easy to check. For a reader scanning for the change of sign, however, identifying what **+5** measures takes a full sweep back across the desktop panel. The plus sign itself is a strength worth keeping. |
+| **F3 · P2 — The phone layout loses some of the illustration’s clarity and the note’s payoff.** | In **a.png**, the ferry occupies a shallow band above the tally. Its cabin windows look flattened and the round sun in **b.png** appears as a wide oval. Both hour buttons fit in the phone capture, but the field note ends at “8 arrivals minus 3 departures…” along the bottom edge. Desktop shows the complete sentence. | The reader gets a less recognizable ferry silhouette and must scroll to finish the explanation. This is a cost to the reading sequence, though the tally and both choices are already in view. The capture establishes the visible cutoff only. |
+
+**Impeccable visual score: 25/32 · Good.** Real-world match scored 4/4. Visible status, control, consistency, recognition, flexibility, visual hierarchy and contextual help each scored 3/4. Error prevention and recovery were unassessed. The two hour choices keep the decision small. Most of the effort lies in matching those choices to positions on the rail.
+
+The review used only **a.png**, then **b.png**. The detector could not parse the PNGs as markup. There was no live interface for browser, overlay, keyboard or drag testing. [Saved critique snapshot](impeccable-snapshot.md).
+
+Questions skipped: one-shot review requested.
+
+**One edit:** Print **18:00–19:00** beneath the rail’s left stop and **19:00–20:00** beneath its right stop, in the ticket’s existing small ledger type. That gives the rust-colored tab a legible destination while preserving the pleasure of pulling a paper ticket to discover the result.

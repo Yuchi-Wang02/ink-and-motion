@@ -1,0 +1,763 @@
+{
+  "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "html_sha256": "265f47da86799b48f3b2991f110184016f26df4b71cd15da4f46c69e11592b72",
+  "focus": [
+    {
+      "tag": "BUTTON",
+      "id": "ticket",
+      "text": "Dock passage Ferry service / evening watchFirst hour18:00\u201319:00Arrivals8Departures3Net arrivals +5\u293eTurn ticket",
+      "name": "Turn ticket to the second hour",
+      "focusVisible": true,
+      "outline": "rgb(0, 95, 204) auto 1px"
+    }
+  ],
+  "stage_outline": "rgb(23, 88, 139) solid 3px",
+  "tests": {
+    "initial": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5 net arrivals."
+      },
+      "events": []
+    },
+    "key-ArrowRight": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5 net arrivals."
+      },
+      "events": []
+    },
+    "key-ArrowLeft": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5 net arrivals."
+      },
+      "events": []
+    },
+    "key-Enter": {
+      "value": {
+        "face": "Second hour",
+        "hour": "19:00\u201320:00",
+        "arr": "2",
+        "dep": "9",
+        "net": "\u22127",
+        "counter": "Hour 2 of 2",
+        "summary": "From 19:00 to 20:00, 2 arrivals minus 9 departures gives \u22127. The sign flips at 19:00, from +5 to \u22127."
+      },
+      "events": [
+        {
+          "type": "click",
+          "x": 0,
+          "kind": "",
+          "net": "\u22127",
+          "animations": 1
+        }
+      ]
+    },
+    "key-Space": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5. In the following hour, the balance falls to \u22127."
+      },
+      "events": [
+        {
+          "type": "click",
+          "x": 0,
+          "kind": "",
+          "net": "+5",
+          "animations": 1
+        }
+      ]
+    },
+    "mouse-stub-click": {
+      "value": {
+        "face": "Second hour",
+        "hour": "19:00\u201320:00",
+        "arr": "2",
+        "dep": "9",
+        "net": "\u22127",
+        "counter": "Hour 2 of 2",
+        "summary": "From 19:00 to 20:00, 2 arrivals minus 9 departures gives \u22127. The sign flips at 19:00, from +5 to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 1123.8341064453125,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 1123.8341064453125,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 1123,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 1
+        }
+      ]
+    },
+    "mouse-stub-next": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5. In the following hour, the balance falls to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 1123.8341064453125,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 1123.8341064453125,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 1123,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 1
+        }
+      ]
+    },
+    "mouse-drag-right": {
+      "value": {
+        "face": "Second hour",
+        "hour": "19:00\u201320:00",
+        "arr": "2",
+        "dep": "9",
+        "net": "\u22127",
+        "counter": "Hour 2 of 2",
+        "summary": "From 19:00 to 20:00, 2 arrivals minus 9 departures gives \u22127. The sign flips at 19:00, from +5 to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 639.9999389648438,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 724.9999389648438,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 724,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 1
+        }
+      ]
+    },
+    "mouse-drag-left": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5. In the following hour, the balance falls to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 639.9999389648438,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 554.9999389648438,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 554,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 1
+        }
+      ]
+    },
+    "mouse-85-return-2": {
+      "value": {
+        "face": "Second hour",
+        "hour": "19:00\u201320:00",
+        "arr": "2",
+        "dep": "9",
+        "net": "\u22127",
+        "counter": "Hour 2 of 2",
+        "summary": "From 19:00 to 20:00, 2 arrivals minus 9 departures gives \u22127. The sign flips at 19:00, from +5 to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 639.9999389648438,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 641.9999389648438,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 641,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 1
+        }
+      ]
+    },
+    "mouse-next-click": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5. In the following hour, the balance falls to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 639.9999389648438,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 639.9999389648438,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 639,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 1
+        }
+      ]
+    },
+    "touch-stub-tap": {
+      "value": {
+        "face": "Second hour",
+        "hour": "19:00\u201320:00",
+        "arr": "2",
+        "dep": "9",
+        "net": "\u22127",
+        "counter": "Hour 2 of 2",
+        "summary": "From 19:00 to 20:00, 2 arrivals minus 9 departures gives \u22127. The sign flips at 19:00, from +5 to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 344.44879150390625,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 344.44879150390625,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 344,
+          "kind": "touch",
+          "net": "\u22127",
+          "animations": 1
+        }
+      ]
+    },
+    "touch-stub-next": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5. In the following hour, the balance falls to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 344.44879150390625,
+          "kind": "touch",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 344.44879150390625,
+          "kind": "touch",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 344,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 1
+        }
+      ]
+    },
+    "touch-drag-right": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5. In the following hour, the balance falls to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 195,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointercancel",
+          "x": 0,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        }
+      ]
+    },
+    "touch-drag-left": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5. In the following hour, the balance falls to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 195,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointercancel",
+          "x": 0,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        }
+      ]
+    },
+    "touch-85-return-2": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5 net arrivals."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 195,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointercancel",
+          "x": 0,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        }
+      ]
+    },
+    "touch-next-tap": {
+      "value": {
+        "face": "Second hour",
+        "hour": "19:00\u201320:00",
+        "arr": "2",
+        "dep": "9",
+        "net": "\u22127",
+        "counter": "Hour 2 of 2",
+        "summary": "From 19:00 to 20:00, 2 arrivals minus 9 departures gives \u22127. The sign flips at 19:00, from +5 to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 195,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 195,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 195,
+          "kind": "touch",
+          "net": "\u22127",
+          "animations": 1
+        }
+      ]
+    },
+    "touch-cancel": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5 net arrivals."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 195,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointercancel",
+          "x": 0,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        }
+      ]
+    },
+    "touch-tap-after-cancel": {
+      "value": {
+        "face": "Second hour",
+        "hour": "19:00\u201320:00",
+        "arr": "2",
+        "dep": "9",
+        "net": "\u22127",
+        "counter": "Hour 2 of 2",
+        "summary": "From 19:00 to 20:00, 2 arrivals minus 9 departures gives \u22127. The sign flips at 19:00, from +5 to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 195,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 195,
+          "kind": "touch",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 195,
+          "kind": "touch",
+          "net": "\u22127",
+          "animations": 1
+        }
+      ]
+    },
+    "reduce-click": {
+      "value": {
+        "face": "Second hour",
+        "hour": "19:00\u201320:00",
+        "arr": "2",
+        "dep": "9",
+        "net": "\u22127",
+        "counter": "Hour 2 of 2",
+        "summary": "From 19:00 to 20:00, 2 arrivals minus 9 departures gives \u22127. The sign flips at 19:00, from +5 to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 639.9999389648438,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 639.9999389648438,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 639,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 0
+        }
+      ]
+    },
+    "reduce-click-back": {
+      "value": {
+        "face": "First hour",
+        "hour": "18:00\u201319:00",
+        "arr": "8",
+        "dep": "3",
+        "net": "+5",
+        "counter": "Hour 1 of 2",
+        "summary": "From 18:00 to 19:00, 8 arrivals minus 3 departures gives +5. In the following hour, the balance falls to \u22127."
+      },
+      "events": [
+        {
+          "type": "pointerdown",
+          "x": 639.9999389648438,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "pointerup",
+          "x": 639.9999389648438,
+          "kind": "mouse",
+          "net": "\u22127",
+          "animations": 0
+        },
+        {
+          "type": "click",
+          "x": 639,
+          "kind": "mouse",
+          "net": "+5",
+          "animations": 0
+        }
+      ]
+    }
+  },
+  "geometry": {
+    "desktop": {
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "fullHeight": 900,
+      "control": {
+        "x": 116.53437805175781,
+        "y": 310.3575744628906,
+        "width": 1046.93115234375,
+        "height": 305.5270690917969
+      },
+      "outside": [],
+      "svgScaleX": 1.0472972972972971,
+      "svgScaleY": 1.0472972972972971
+    },
+    "phone": {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "fullHeight": 844,
+      "control": {
+        "x": 18.80243682861328,
+        "y": 245.5729217529297,
+        "width": 352.3951416015625,
+        "height": 372.25262451171875
+      },
+      "outside": [],
+      "svgScaleX": 0.7111111111111111,
+      "svgScaleY": 0.7111111111111111
+    },
+    "phoneTurned": {
+      "viewport": 397,
+      "scrollWidth": 397,
+      "fullHeight": 859,
+      "control": {
+        "x": 18.80243682861328,
+        "y": 245.5729217529297,
+        "width": 352.3951416015625,
+        "height": 372.25262451171875
+      },
+      "outside": [],
+      "svgScaleX": 0.7111111111111111,
+      "svgScaleY": 0.7111111111111111
+    }
+  },
+  "mobile_flip_geometry": {
+    "before": {
+      "inner": 390,
+      "doc": 390,
+      "client": 390,
+      "visualWidth": 390,
+      "scale": 1,
+      "net": "+5",
+      "anim": 0,
+      "labels": [
+        {
+          "w": 252.93455505371094,
+          "x": 56.13706588745117
+        },
+        {
+          "w": 253.11778259277344,
+          "x": 57.36738204956055
+        },
+        {
+          "w": 351,
+          "x": 19.5
+        }
+      ],
+      "clip": []
+    },
+    "during": {
+      "inner": 397,
+      "doc": 397,
+      "client": 390,
+      "visualWidth": 390,
+      "scale": 1,
+      "net": "\u22127",
+      "anim": 1,
+      "labels": [
+        {
+          "w": 274.3620910644531,
+          "x": 42.52582550048828
+        },
+        {
+          "w": 288.2758483886719,
+          "x": 35.074275970458984
+        },
+        {
+          "w": 351,
+          "x": 19.5
+        }
+      ],
+      "clip": [
+        [
+          "BUTTON",
+          "ticket",
+          397.4565906524658
+        ],
+        [
+          "SPAN",
+          "stub",
+          397.45660400390625
+        ]
+      ]
+    },
+    "end": {
+      "inner": 397,
+      "doc": 397,
+      "client": 390,
+      "visualWidth": 390,
+      "scale": 1,
+      "net": "\u22127",
+      "anim": 0,
+      "labels": [
+        {
+          "w": 252.93455505371094,
+          "x": 56.13706588745117
+        },
+        {
+          "w": 253.11778259277344,
+          "x": 57.36738204956055
+        },
+        {
+          "w": 351,
+          "x": 19.5
+        }
+      ],
+      "clip": []
+    },
+    "later": {
+      "inner": 397,
+      "doc": 397,
+      "client": 390,
+      "visualWidth": 390,
+      "scale": 1,
+      "net": "\u22127",
+      "anim": 0,
+      "labels": [
+        {
+          "w": 252.93455505371094,
+          "x": 56.13706588745117
+        },
+        {
+          "w": 253.11778259277344,
+          "x": 57.36738204956055
+        },
+        {
+          "w": 351,
+          "x": 19.5
+        }
+      ],
+      "clip": []
+    }
+  },
+  "external_resource_requests": []
+}
