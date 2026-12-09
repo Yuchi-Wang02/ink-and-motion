@@ -4,7 +4,7 @@
 
 组图的编排受日本摄影师川内伦子编辑摄影集的方式启发。两个瞬间可以发生在不同地方，一只伸进画面的手，或是对页上再次出现的轮廓，就能把它们连起来。[工作室创作自述](https://www.makemepulse.com/case-study/nomadic-tribe) · [川内伦子谈编书](https://rinkokawauchi.com/unit/wp-content/uploads/2018/01/2010_RK-SSAW-SS.pdf#page=6)
 
-这是给 Claude、Codex 等视觉助手使用的美术指导 skill。[进展厅往下看](https://yuchi-wang02.github.io/ink-and-motion/) · [四个应用实例](https://yuchi-wang02.github.io/ink-and-motion/applications/) · [用自己的图试一次](#用自己的图试一次) · [English](README.md)
+这是给 Claude、Codex 等视觉助手使用的美术指导 skill。[进展厅往下看](https://yuchi-wang02.github.io/ink-and-motion/) · [四个应用实例](https://yuchi-wang02.github.io/ink-and-motion/applications/) · [交给我的 agent 安装](#用自己的图试一次) · [English](README.md)
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
 <picture>
@@ -86,19 +86,47 @@
 
 ## 用自己的图试一次
 
+在你自己的项目里打开 Claude Code 或 Codex。复制下面这段话，贴给你的 agent 并发送。它可以按当前客户端选择安装命令。
+
+```text
+请为你自己在当前项目安装 ink-and-motion，来源是
+https://github.com/Yuchi-Wang02/ink-and-motion
+如果项目里已有同名技能，请验证现有版本。首次安装请运行 README 中对应当前客户端的命令。
+完成后确认能找到技能，并告诉我怎么调用。
+```
+
+<details>
+<summary>查看首次安装到项目的命令</summary>
+
+**Claude Code**
+
+```sh
+npx --yes skills add Yuchi-Wang02/ink-and-motion --skill ink-and-motion --agent claude-code -y
+```
+
+**Codex**
+
+```sh
+npx --yes skills add Yuchi-Wang02/ink-and-motion --skill ink-and-motion --agent codex -y
+```
+
+命令需要 Node.js 和 npm，在当前项目目录中运行。如果客户端提示授权，请确认后继续。在同一项目的新会话里，Claude Code 输入 `/ink-and-motion`，Codex 输入 `$ink-and-motion`。[Skills CLI 说明](https://www.skills.sh/docs/cli)
+
+</details>
+
 带一张草稿，再选一张喜欢的参考。这个 skill 能陪你推敲构图、选择改稿方向和决定哪里值得动。需要生成图像时，可以使用自己选的工具。
 
 手里只有一张喜欢的参考图，也可以从[学习一种新风格](ink-and-motion/references/learn-a-style.md)开始，选出一个画面关系，把它用到自己的题材上。
 
 <details>
-<summary>Claude</summary>
+<summary>Claude 网页版 · 上传 ZIP</summary>
 
-下载 [skill 压缩包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip)。打开 **Customize → Skills**，选择 **+ → Create skill → Upload a skill**。上传 ZIP 后，在列表里启用 **ink-and-motion**。[Claude 官方说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+下载 [skill 压缩包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip)。在 Claude 侧栏打开 **Plugins → Add → Upload plugin**，上传这个 ZIP。如果侧栏显示 **Customize**，使用 **Customize → Skills → + → Create skill → Upload a skill**。[Claude 官方说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 </details>
 
 <details>
-<summary>Claude Code</summary>
+<summary>Claude Code · 从 ZIP 安装到个人目录</summary>
 
 下载 [skill 压缩包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip)并保存在 Downloads 文件夹。初次在 macOS 或 Linux 本机安装时运行以下两行。
 
@@ -112,7 +140,7 @@ unzip -q ~/Downloads/ink-and-motion.zip -d ~/.claude/skills
 </details>
 
 <details>
-<summary>Codex</summary>
+<summary>Codex · 从 ZIP 安装到个人目录</summary>
 
 下载 [skill 压缩包](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip)并保存在 Downloads 文件夹。初次在 macOS 或 Linux 本机安装时运行以下两行。
 

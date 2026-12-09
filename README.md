@@ -4,7 +4,7 @@ Our illustrations use fine ink outlines, broad fields of flat color and the slig
 
 Japanese photographer Rinko Kawauchi’s approach to editing photobooks shaped the way we pair drawings. Two moments from different places can share a spread when a gesture or a contour carries from one page to the next. [The studio on Nomadic Tribe](https://www.makemepulse.com/case-study/nomadic-tribe) · [Kawauchi on making books](https://rinkokawauchi.com/unit/wp-content/uploads/2018/01/2010_RK-SSAW-SS.pdf#page=6)
 
-An illustrated art-direction skill for Claude, Codex and other visual agents. [Walk through the gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Four applied studies](https://yuchi-wang02.github.io/ink-and-motion/applications/) · [Use the skill](#try-the-skill) · [中文](README.zh-CN.md)
+An illustrated art-direction skill for Claude, Codex and other visual agents. [Walk through the gallery](https://yuchi-wang02.github.io/ink-and-motion/) · [Four applied studies](https://yuchi-wang02.github.io/ink-and-motion/applications/) · [Install with your agent](#try-the-skill) · [中文](README.zh-CN.md)
 
 <a href="https://yuchi-wang02.github.io/ink-and-motion/#open-air">
 <picture>
@@ -86,19 +86,47 @@ A projected picture can wait for an audience to find a face. A movable window ca
 
 ## Try the skill
 
+Open your project in Claude Code or Codex. Copy the message below and send it to your agent. It can choose the install command for its own client.
+
+```text
+Install the ink-and-motion skill for your own client in this project from
+https://github.com/Yuchi-Wang02/ink-and-motion
+If this project already has it, verify the existing copy. Otherwise run the install command in the README for your client.
+Confirm you can find the skill and tell me how to invoke it.
+```
+
+<details>
+<summary>First-time project installation commands</summary>
+
+**Claude Code**
+
+```sh
+npx --yes skills add Yuchi-Wang02/ink-and-motion --skill ink-and-motion --agent claude-code -y
+```
+
+**Codex**
+
+```sh
+npx --yes skills add Yuchi-Wang02/ink-and-motion --skill ink-and-motion --agent codex -y
+```
+
+Run the command from the project directory with Node.js and npm available. Your client may ask permission to run it. In a new session in the same project, invoke `/ink-and-motion` in Claude Code or `$ink-and-motion` in Codex. [Skills CLI guide](https://www.skills.sh/docs/cli)
+
+</details>
+
 Bring one draft and one reference image you like. The skill helps you direct the composition, choose a revision and decide what should move. You can use it with the image tool of your choice.
 
 Starting from a reference alone? [Study a new style](ink-and-motion/references/learn-a-style.md) and carry one visual relationship into a subject of your own.
 
 <details>
-<summary>Claude</summary>
+<summary>Claude on the web · Upload the ZIP</summary>
 
-Download the [skill ZIP](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip). In **Customize → Skills**, choose **+ → Create skill → Upload a skill**. Upload the ZIP and turn on **ink-and-motion** when it appears in the list. [Claude’s guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+Download the [skill ZIP](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip). In the Claude sidebar, open **Plugins → Add → Upload plugin** and select the ZIP. If your sidebar shows **Customize**, use **Customize → Skills → + → Create skill → Upload a skill**. [Claude’s guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 </details>
 
 <details>
-<summary>Claude Code</summary>
+<summary>Claude Code · Personal install from ZIP</summary>
 
 Download the [skill ZIP](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip). For a first local install on macOS or Linux, run these commands with the ZIP in your Downloads folder.
 
@@ -112,7 +140,7 @@ Start a new Claude Code session and select `/ink-and-motion`. [Claude Code skill
 </details>
 
 <details>
-<summary>Codex</summary>
+<summary>Codex · Personal install from ZIP</summary>
 
 Download the [skill ZIP](https://github.com/Yuchi-Wang02/ink-and-motion/releases/latest/download/ink-and-motion.zip). For a first local install on macOS or Linux, run these commands with the ZIP in your Downloads folder.
 
